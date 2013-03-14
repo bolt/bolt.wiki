@@ -13,13 +13,13 @@ This string will be gathered the next time a user hit the "Translations > Messag
 
 ## Adding a parametrized string
 
-Use the second argument to pass an hash to the call
+Use the second argument to pass an hash to the function
 
 ```html
-<em>{{ __('%name% has commented about %title%',{'%name':comment.username,'%title':post.title}) }}</em>
+<em>{{ __('%name% has commented about %title%',{'%name%':comment.username, '%title%':post.title}) }}</em>
 ```
 
-The string will also be provided as a translatable string to the user / translator:
+The string will also be provided as a translatable string to the user / translator, and easily translated like this french version:
 
 ```yaml
 "%name% has commented about %title%": "%name% a commenté à propos de %title%"
@@ -31,10 +31,10 @@ In this case, take care of the form to use (singular or plural), and use one of 
 
 ```html
 <a href="#">{{ __('View all %contenttypes% about %search%',
-  {'%contenttypes%:contenttype.name,'%search%':search_string}) }}</a>
+  {'%contenttypes%':contenttype.name,'%search%':search_string}) }}</a>
 
 <a href="#">{{ __('Add a new %contenttype%',
-  {'%contenttype%: contenttype.singular_name}) }}</a>
+  {'%contenttype%': contenttype.singular_name}) }}</a>
 ```
 
 Again, this two sentences will be added to the messages.{locale}.yml for to be translated:
@@ -44,7 +44,7 @@ Again, this two sentences will be added to the messages.{locale}.yml for to be t
 "Add a new %contenttype%": #
 ```
 
-but a new set of string will be generated for each user defined content-types:
+But a new set of string will also be generated for each user defined content-types,and stored in another translation domain, 'contenttypes':
 
 ```yaml
 "View all Pages about %search%": #
@@ -73,8 +73,8 @@ That way, the end user/perfectionist translator can provide an accurate translat
 
 2. in your template, use the app.translator.trans() with your newly created key, like this:
 
-```html
-<div>{{ app.translator.trans('mytemplate.info.block1',{},'infos'}) }}<div>
-```
+    ```html
+    <div>{{ app.translator.trans('mytemplate.info.block1',{},'infos'}) }}<div>
+    ```
 
-You **need** to pass an empty array if you have no parameters, because you need to tell the translator service to look in the 'infos' domain, with is the third parameter.
+    You **need** to pass an empty array if you have no parameters, because you need to tell the translator service to look in the 'infos' domain, with is the third parameter.
