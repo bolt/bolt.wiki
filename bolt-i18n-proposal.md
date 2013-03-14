@@ -6,10 +6,15 @@ This proposal is, at least for now, only about translating bolt, not about provi
 
 ## Proposal
 
-A generic function, __(), will be used to translate a string. It can be called either in php code or in Twig templates.
+The translations are stored in 3 differents 'domains':
+
+* messages: almost all single line, short sentences are to be found here. It's in YAML format, the original english sentence is the key, and the value is the translation 
+* contenttypes: contains additional strings generated for each contenttype
+* infos: this one is for larger block of text, where the key is a keyword, and the sentence can span many lines of text.
+
+For the first two domains, 'messages' and 'contenttypes', a generic function, __(), is used to translate a string. It can be called either in php code or in Twig templates.
 
 The variable parts of a string are marked with placeholders, and the values passed in a array, exactly the same way one call $app['translator']->trans() or $app['translator']->transChoice().
-
 
     //php
     $message = __("User %username% have been created.",array('%username%' => $username));
@@ -84,7 +89,33 @@ use %contenttypes% if it is replaced with $contenttype['name'];
 
 don't use $contenttype when it's the key of the contenttypes array (as used for the slug)
 
+(see [[i18n for twig template writers]] for details)
+
+## Translating big chunk of text
+
+This is where the third domain, 'infos', come into action. This domain store the translations in a YAML file, but the keys are not the sentences, but a chosen keyword, as in about.twig :
+
+```html
+  {{ app.translator.trans('about.bolt',{},'infos')|raw }}
+
+  {{ app.translator.trans('about.licence',{'%paths_app%':paths.app},'infos')|raw }}
+```
+
+The fallback content, when no translation exists, is in the provided en/infos.en.yml file:
+
+```yaml
+about:
+    bolt: |
+        <p>Bolt is a CMS that strives to be simple, fast, straightforward and enjoyable to use. Both for
+            developers and content-editors. Bolt is Open Source, and as such it uses other Open Source
+            components. If you are a developer you're very welcome to help in the further development of Bolt.
+        </p>
+    licence: |
+        <p>All parts of Bolt are free to use under the open-source MIT license. The full licensing text can be
+            found here, in the included <a href="%paths_app%LICENSE.txt">LICENSE.txt</a>.
+        </p>
+```
 
 That's it for now.
 
-More to come soon...
+(Comments welcome)
