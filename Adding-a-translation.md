@@ -7,11 +7,11 @@ If you want to provide a translation for Bolt in your language, your help will b
 
 Step 1: Bolt 1.1
 ----------------
-Do a checkout of 'master', and get it running
+Do a checkout of 'master', and get it running. Any database-type is OK, so choose whatever's most convenient. 
 
 Step 2: Config
 --------------
-Edit config.yml, set the locale to the one you wish to add:
+Edit config.yml, set the locale to the language you wish to add:
 
 <pre>
 # The locale that'll be used by the application. If no locale is set the
@@ -46,7 +46,7 @@ total 40
 
 Step 3: Translating the files
 -----------------------------
-Now the real work can start: translating the files. You can edit the labels in the Bolt interface, but be aware that since these are .yml files, things will break if you 'save' a non-valid file. This means that if you've added a lot of labels and you've 'broken' the yml, that your changes are lost when you click 'save'. 
+Now the real work can start: translating the files. You can edit the labels in the Bolt interface, but be aware that since these are `.yml` files, things will break if you 'save' a non-valid file. This means that if you've added a lot of labels and you've 'broken' the yml, that your changes are lost when you click 'save'. 
 
 What we suggest is this: Edit the files in a standard editor to do the bulk of the work. Save often, check the Bolt backend to see your work in progress. You can use the interface in Bolt to finetune your results. 
 
