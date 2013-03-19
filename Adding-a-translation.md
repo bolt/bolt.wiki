@@ -42,3 +42,16 @@ total 40
 16 -rw-r--r--  1 bob  staff  7443 Mar 19 15:43 messages.pt.yml
 [15:48:55] bob@macmini:bolt $ </pre>
 
+Step 3: Translating the files
+-----------------------------
+Now the real work can start: translating the files. You can edit the labels in the Bolt interface, but be aware that since these are .yml files, things will break if you 'save' a non-valid file. This means that if you've added a lot of labels and you've 'broken' the yml, that your changes are lost when you click 'save'. 
+
+What we suggest is this: Edit the files in a standard editor to do the bulk of the work. Save often, check the Bolt backend to see your work in progress. You can use the interface in Bolt to finetune your results. 
+
+Step 4: Submitting your results
+-------------------------------
+When you're done, you can either do a fork/pull-request, or just email us the new files at info [@] bolt.cm. Whatever's most convenient. 
+
+Thank you for helping us improve! :-)
+
+
