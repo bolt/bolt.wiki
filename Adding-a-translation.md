@@ -52,7 +52,7 @@ What we suggest is this: Edit the files in a standard editor to do the bulk of t
 
 Step 4: Submitting your results
 -------------------------------
-When you're done, you can either do a fork/pull-request, or just email us the new files at info [@] bolt.cm. Whatever's most convenient. 
+When you're done, you can either do a fork/pull-request, or just email us the new files at info [@] bolt.cm. Whatever's most convenient for you. 
 
 Thank you for helping us improve! :-)
 
