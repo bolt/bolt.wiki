@@ -19,7 +19,9 @@ Edit config.yml, set the locale to the one you wish to add:
 locale: pt_BR
 </pre>
 
-Obviously, replace the `pt_BR` with the language you wish to add. Now, when you go to the backend as a 'developer' user, you'll see three new options under 'Settings': 
+Obviously, replace the `pt_BR` with the language/locale you wish to add. Check [here](http://docs.bolt.cm/locales) for the list of common locales. 
+
+Now, when you go to the backend as a 'developer' user, you'll see three new options under 'Settings': 
 
 ![shot1](https://f.cloud.github.com/assets/1833361/276069/69170a0e-90a2-11e2-911a-37d4b6f9e20c.png)
 
@@ -53,5 +55,4 @@ Step 4: Submitting your results
 When you're done, you can either do a fork/pull-request, or just email us the new files at info [@] bolt.cm. Whatever's most convenient. 
 
 Thank you for helping us improve! :-)
-
 
