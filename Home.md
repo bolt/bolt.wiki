@@ -1,5 +1,6 @@
 Welcome to the bolt wiki!
 
-[[bolt i18n proposal]]
-
-[[i18n for twig template writers]]
+* i18n
+  * [[Adding a translation]]
+  * [[bolt i18n proposal]]
+  * [[i18n for twig template writers]]
