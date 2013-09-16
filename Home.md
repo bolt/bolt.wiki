@@ -4,3 +4,6 @@ Welcome to the bolt wiki!
   * [[Adding a translation]]
   * [[bolt i18n proposal]]
   * [[i18n for twig template writers]]
+
+* Discussions
+  * [[Keeping it lightweight and simple]]
