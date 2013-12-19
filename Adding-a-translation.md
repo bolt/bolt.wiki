@@ -1,16 +1,16 @@
 Creating a Bolt translation
 ===========================
 
-Version 1.1 of Bolt will allow localisation of the backend. 
+If you want to provide a translation for the Bolt backend in your language, your help will be greatly appreciated. To make a translation, do the the following:
 
-If you want to provide a translation for Bolt in your language, your help will be greatly appreciated. To make a translation, do the the following:
+Step 1: Install Bolt
+--------------------
+Install Bolt as normal, see [instructions](http://docs.bolt.cm/installation), and get it running. 
+Any database-type is OK, so choose whatever's most convenient. 
 
-Step 1: Bolt 1.1
-----------------
-Do a checkout of 'master', and get it running. Any database-type is OK, so choose whatever's most convenient. 
+Step 2: Select language for backend
+-----------------------------------
 
-Step 2: Config
---------------
 Edit config.yml, set the locale to the language you wish to add:
 
 <pre>
@@ -19,7 +19,7 @@ Edit config.yml, set the locale to the language you wish to add:
 locale: pt_BR
 </pre>
 
-Obviously, replace the `pt_BR` with the language/locale you wish to add. Check [here](http://docs.bolt.cm/locales) for the list of common locales. 
+Obviously, replace the `pt_BR` with the language/locale you wish to add. If necessary, check the list of [common locales](http://docs.bolt.cm/locales). 
 
 Now, when you go to the backend as a 'developer' user, you'll see three new options under 'Settings': 
 
@@ -44,11 +44,32 @@ total 40
 16 -rw-r--r--  1 bob  staff  7443 Mar 19 15:43 messages.pt.yml
 [15:48:55] bob@macmini:bolt $ </pre>
 
-Step 3: Translating the files
------------------------------
+Step 3a: Translating the files
+------------------------------
 Now the real work can start: translating the files. You can edit the labels in the Bolt interface, but be aware that since these are `.yml` files, things will break if you 'save' a non-valid file. This means that if you've added a lot of labels and you've 'broken' the yml, that your changes are lost when you click 'save'. 
 
-What we suggest is this: Edit the files in a standard editor to do the bulk of the work. Save often, check the Bolt backend to see your work in progress. You can use the interface in Bolt to finetune your results. 
+What we suggest is this: Edit the files in a standard editor to do the bulk of the work. Save often, check the Bolt backend to see your work in progress. You can use the interface in Bolt to fine-tune your results. 
+
+Step 3b: Translating the files efficiently
+------------------------------------------
+Translating the files in the Bolt interface is very inefficient since there is no built-in translation
+support, like is common in translation tools like [Virtaal](http://virtaal.translatehouse.org/) or
+[Poedit](http://www.poedit.net/). Unfortunately these tools don't support '.yml' files. However,
+'.po' files are very well supported and you can convert between Bolt's '.yml' files and standard
+'.po' files using the PHP script [yaml2po](https://github.com/hansfn/flatyaml2po).
+
+The workflow becomes:
+
+1. Convert the '.yml' file you want to translate to a '.po' file:
+```
+php yaml2po.php messages.pt.yml messages.pt.po
+```
+2. Translate the '.po' file in your preferred translation tool. We recommend Virtaal.
+3. Convert the now (partly) translated '.po' file to a '.yml' file (overwriting the existing '.yml' file):
+```
+php yaml2po.php -r messages.pt.yml messages.pt.po
+```
+4. In the Bolt interface, open the translation and check the status. Save it, if you want Bolt to insert it's statistics into the '.yml' file.
 
 Step 4: Submitting your results
 -------------------------------
