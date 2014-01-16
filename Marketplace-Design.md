@@ -351,3 +351,22 @@ app/extensions/foobar`).
   systems running Bolt. Shelling out to GPG, for example, is not an option.
 * The Bolt key is the root of our trust chain; it must be provided out-of-band.
   The most feasible way for this is to include it in the Bolt distribution.
+
+### Open Questions / To Be Researched
+
+* Which signing algorithm? Requirements:
+  * State-of-the-art security (cryptographically sound, strong keys)
+  * Proven solutions - no reinventing square wheels, no experiments.
+  * Open-source implementations. No black boxes.
+  * A pure PHP implementation must be available for the signature verification
+    process. Platform-specific solutions are not an option, because the
+    verification must work on all target platforms.
+* Web-based installs: how to get around problematic permission situations.
+  * SSH from PHP - starting point: http://php.net/manual/en/book.ssh2.php. SSH
+    to localhost to impersonate the shell user from within the web server
+    process.
+  * FTP from PHP - http://php.net/manual/en/book.ftp.php. This should do, but
+    we need to decide whether we need a fallback pure-PHP implementation for
+    systems that don't have the FTP extension installed.
+  * Credentials: decide whether to store SSH/FTP credentials in the Bolt config
+    or prompt the user as needed.
