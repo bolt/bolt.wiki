@@ -7,3 +7,6 @@ Welcome to the bolt wiki!
 
 * Discussions
   * [[Keeping it lightweight and simple]]
+
+* Design documents
+  * [[Marketplace design]]
