@@ -1,7 +1,5 @@
 # Bolt Marketplace - Technical Design
 
-Tobias Dammers, 2014-01-15
-
 ## Introduction
 
 For the Bolt 2.0 release, we want to introduce a "Market Place" for Bolt
