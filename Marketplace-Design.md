@@ -306,6 +306,39 @@ successfully update. Strategies are:
    shell user from within PHP, using configured credentials.
 5. chmod 777
 
+Package updates have to be atomic; this is generally the case, but even more
+important in the web-based installation scenario, due to PHP execution
+constraints. Most importantly, Bolt must not break in any way when a package
+installation crashes on RAM limit or execution timeout.
+
+At the same time, we need to make sure that existing configuration files remain
+intact; because of this, we cannot simply swap out the old extension for the
+new one.
+
+To solve this, we'll use the atomicity of the `mv` operation; the procedure
+goes like this:
+
+1. Download foobar.zip, verify.
+2. Unpack foobar.zip to a temporary directory, e.g. `/tmp/foobar/`
+3. Check if `app/extensions/foobar` exists (if it doesn't, a previous install
+   failed and we need to roll back or finish this pending install)
+4. Delete `app/extensions/foobar.old` if it exists
+5. Copy existing extension directory `app/extensions/foobar` to
+   `app/extensions/foobar.new`
+6. Recursively copy `/tmp/foobar` over `app/extensions/foobar`; this will keep
+   the existing configuration file.
+7. Atomically move `app/extensions/foobar` to `app/extensions/foobar.old` and
+   `app/extensions/foobar.new` to `app/extensions/foobar`.
+
+This isn't 100% watertight; if the installation fails between the moves in step
+7, we are left with `app/extensions/foobar.old` and
+`app/extensions/foobar.new`, but no `app/extensions/foobar`. Fortunately, Bolt
+will still work (albeit without the extension), and we detecte the situation.
+We can then ask the user to decide whether the installation should be rolled
+back (`mv app/extensions/foobar.old app/extensions/foobar && rm
+app/extensions/foobar.new`) or finished (`mv app/extensions/foobar.new
+app/extensions/foobar`).
+
 ##### Security considerations
 
 * Communications between the Index Server and any privileged client (i.e.,
