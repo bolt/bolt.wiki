@@ -258,6 +258,24 @@ For administrators:
 
 #### 5. Nut
 
+##### Package installation features
+
+* `app/nut extensions:install http://example.org/bolt-extensions/foobar/extension.yml`
+  (fetch the extension metainformation from the specified URL, verify
+  it, download the extension, verify and install)
+* `app/nut extensions:install marketplace://tdammers/foobar`
+  or shorthand: `app/nut extensions:install tdammers/foobar`
+  (fetch extension metainformation for 'foobar' by developer 'tdammers' from
+  the marketplace, verify it, download the extension, verify and install)
+* `app/nut extensions:delete tdammers/foobar` (delete the 'foobar' extension by
+  developer 'tdammers'.
+* `app/nut extensions:update`
+* `app/nut extensions:list` (display a list of installed packages, including
+  author, name, version, description, validity, download URL, and available
+  updates)
+* `app/nut extensions:search 'search query'` (send a search query to the
+  marketplace index and list the results)
+
 #### 6. Bolt Backend
 
 ##### Integration with the package browser:
