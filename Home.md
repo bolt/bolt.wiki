@@ -12,4 +12,4 @@ Welcome to the bolt wiki!
   * [[Marketplace design]]
 
 * To do list: 
-  * [[Things-to-work-on,-during-Böltcamp]]
+  * [[Things to work on, during Böltcamp]]
