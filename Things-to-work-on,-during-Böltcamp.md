@@ -40,7 +40,7 @@ or user profile.
 
 The Marketplace
 ---------------
-Much more information on this can be found here: 
+Much more information on this can be found here: [[Marketplace design]]
 
 Documentation
 -------------
