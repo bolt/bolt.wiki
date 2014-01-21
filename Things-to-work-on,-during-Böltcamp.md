@@ -46,8 +46,8 @@ Documentation
 -------------
 We have a lot of documentation, and most of it is pretty much up to date. Most
 of the documentation was written by me (Bob) so it can probably improved a lot
-by somebody whose english is better than mine. *cough* Less
-[dunglish](http://en.wikipedia.org/wiki/Dunglish). *cough*
+by somebody whose english is better than mine. \*cough\* Less
+[dunglish](http://en.wikipedia.org/wiki/Dunglish). \*cough\*
 
 The largest part of the documentation is for 'developers': The people who set up
 a Bolt website, and implement the required functionality. The documentation for
