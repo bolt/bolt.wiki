@@ -10,3 +10,6 @@ Welcome to the bolt wiki!
 
 * Design documents
   * [[Marketplace design]]
+
+* To do list: 
+  * [[Things-to-work-on,-during-Böltcamp]]
