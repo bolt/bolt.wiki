@@ -7,7 +7,7 @@ extensions and themes (further referred to as "extensions" unless indicated
 otherwise), comparable to the Android/Apple/... app stores, PHP's Packagist,
 and the plugin repositories for platforms like Drupal or WordPress.
 
-** Inspiration **
+**Inspiration**
 
  * http://www.sache.in/
  * http://flysystem.thephpleague.com/
