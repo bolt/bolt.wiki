@@ -11,6 +11,7 @@ and the plugin repositories for platforms like Drupal or WordPress.
 
  * http://www.sache.in/
  * http://flysystem.thephpleague.com/
+ * [Newscoop PluginsController](https://github.com/sourcefabric/Newscoop/blob/master/newscoop/src/Newscoop/NewscoopBundle/Controller/PluginsController.php)
 
 ## Requirements
 
