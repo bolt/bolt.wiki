@@ -12,6 +12,7 @@ and the plugin repositories for platforms like Drupal or WordPress.
  * http://www.sache.in/
  * http://flysystem.thephpleague.com/
  * [Newscoop PluginsController](https://github.com/sourcefabric/Newscoop/blob/master/newscoop/src/Newscoop/NewscoopBundle/Controller/PluginsController.php)
+ * http://www.edit4u.nl/nieuws/20-joomla-3-2-infographic
 
 ## Requirements
 
