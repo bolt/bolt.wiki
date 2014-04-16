@@ -2,9 +2,11 @@ To try out Bolt 1.6.0, get it from here: http://bolt.cm/distribution. There's a 
 
 To update from the command line, use: 
 
-  curl -O http://bolt.cm/distribution/bolt_1.6-beta.tgz
-  tar -xzf bolt_1.6-beta.tgz
-  chmod -R 777 files/ app/database/ app/cache/ app/config/ theme/
+```sh
+curl -O http://bolt.cm/distribution/bolt_1.6-beta.tgz
+tar -xzf bolt_1.6-beta.tgz
+chmod -R 777 files/ app/database/ app/cache/ app/config/ theme/
+```
 
 There is one breaking change in Bolt 1.6, that might affect you: For contenttypes where no slug was explicitly set, Bolt used to determine the slug of that contenttype primarily by the 'title', and now we use the 'key' in the YML. This is only an issue for you, if you did NOT set your `slug:` explicitly. For example, you're fine if your contenttypes look like this: 
 
