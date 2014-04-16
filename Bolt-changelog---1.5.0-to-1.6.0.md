@@ -1,3 +1,50 @@
+To try out Bolt 1.6.0, get it from here: http://bolt.cm/distribution. There's a `.zip` and. `.tgz` available. 
+
+To update from the command line, use: 
+
+  curl -O http://bolt.cm/distribution/bolt_1.6-beta.tgz
+  tar -xzf bolt_1.6-beta.tgz
+  chmod -R 777 files/ app/database/ app/cache/ app/config/ theme/
+
+There is one breaking change in Bolt 1.6, that might affect you: For contenttypes where no slug was explicitly set, Bolt used to determine the slug of that contenttype primarily by the 'title', and now we use the 'key' in the YML. This is only an issue for you, if you did NOT set your `slug:` explicitly. For example, you're fine if your contenttypes look like this: 
+
+```yml
+entries:
+    name: Entries
+    singular_name: Entry
+    slug: entries
+    fields:
+        title:
+```
+
+If you did _not_ set the slug explicitly, and the 'key' is different than a sluggified version of the 'name', you need to change this. For example, this case is not OK:
+
+```yml
+contenttype1:
+    name: Entries
+    singular_name: Entry
+    fields:
+        title:
+```
+
+In this case, you should set the `slug:` before updating, so that it matches the `name:`. Like this: 
+
+```yml
+contenttype1:
+    name: Entries
+    singular_name: Entry
+    slug: entries
+    fields:
+        title:
+```
+
+If you do this correctly, before the update to 1.6.0, Bolt will _not_ prompt to 'repair the database'. If you forget this step, Bolt might not recognize the tables as their correct names, requiring you to rename the tables manually to access your data. No data will be lost in either case, but we still feel the need to point out that you should make a backup before updating.
+
+
+
+Changelog
+---------
+
  -  (HEAD, origin/master, origin/HEAD, master) Switching from "ssh" to "http" for the base-2104 submodule. See if Travis likes that better. - 2014-04-16, Bob den Otter ([9272591](http://github.com/bolt/bolt/commit/9272591))
  -  Tweaking Travis.yml, see if it works better with submodules - 2014-04-16, Bob den Otter ([ce1d31d](http://github.com/bolt/bolt/commit/ce1d31d))
  -  Bumping version to 1.6.0 beta - 2014-04-16, Bob den Otter ([90b667f](http://github.com/bolt/bolt/commit/90b667f))
