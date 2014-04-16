@@ -1,299 +1,299 @@
- - [9272591](http://github.com/bolt/bolt/commit/9272591) (HEAD, origin/master, origin/HEAD, master) Switching from "ssh" to "http" for the base-2104 submodule. See if Travis likes that better. - 2014-04-16, Bob den Otter 
- - [ce1d31d](http://github.com/bolt/bolt/commit/ce1d31d) Tweaking Travis.yml, see if it works better with submodules - 2014-04-16, Bob den Otter 
- - [90b667f](http://github.com/bolt/bolt/commit/90b667f) Bumping version to 1.6.0 beta - 2014-04-16, Bob den Otter 
- - [c374290](http://github.com/bolt/bolt/commit/c374290) Merge pull request #1125 from rarila/customlistings - 2014-04-16, Bob den Otter 
- - [762f71b](http://github.com/bolt/bolt/commit/762f71b) Merge pull request #1124 from GawainLynch/hotfix/Socialite - 2014-04-16, Bob den Otter 
- - [e7c6e91](http://github.com/bolt/bolt/commit/e7c6e91) Merge pull request #1123 from rixbeck/feature-1120 - 2014-04-16, Bob den Otter 
- - [ebdc269](http://github.com/bolt/bolt/commit/ebdc269) Merge pull request #1122 from rarila/patch-1 - 2014-04-16, Bob den Otter 
- - [862af12](http://github.com/bolt/bolt/commit/862af12) Merge pull request #1116 from SilverClash/master - 2014-04-16, Bob den Otter 
- - [cee8e00](http://github.com/bolt/bolt/commit/cee8e00) Merge pull request #1113 from cdowdy/master - 2014-04-16, Bob den Otter 
- - [ff0b79f](http://github.com/bolt/bolt/commit/ff0b79f) Change a silly Dutch label to english. - 2014-04-16, Bob den Otter 
- - [090c06a](http://github.com/bolt/bolt/commit/090c06a) Custom listing should use slug instead name as filename - 2014-04-16, ralila 
- - [2d4673e](http://github.com/bolt/bolt/commit/2d4673e) One too many - 2014-04-16, Gawain Lynch 
- - [b9e2fdf](http://github.com/bolt/bolt/commit/b9e2fdf) urlencode() href'd attribute strings...  Nothing to see here ;-) - 2014-04-16, Gawain Lynch 
- - [6b30e3d](http://github.com/bolt/bolt/commit/6b30e3d) More flexible Setcontent parameters in twig - 2014-04-16, Rix Beck 
- - [b253559](http://github.com/bolt/bolt/commit/b253559) Merge branch 'upstream/master' - 2014-04-16, Rix Beck 
- - [4f5fa4e](http://github.com/bolt/bolt/commit/4f5fa4e) No grouping in backends contentype listing - 2014-04-16, rarila 
- - [e6f1e81](http://github.com/bolt/bolt/commit/e6f1e81) Adding new Base-2014 theme as a submodule - 2014-04-15, Bob den Otter 
- - [9b82569](http://github.com/bolt/bolt/commit/9b82569) Merge branch 'upstream/master' - 2014-04-15, Rix Beck 
- - [5d2971c](http://github.com/bolt/bolt/commit/5d2971c) Fixed lexical error in translation - 2014-04-15, Silver_Clash 
- - [ee68b23](http://github.com/bolt/bolt/commit/ee68b23) Tweaking allowed types again. See #1114 - 2014-04-14, Bob den Otter 
- - [7d16053](http://github.com/bolt/bolt/commit/7d16053) Tweaking CSS - 2014-04-14, Bob den Otter 
- - [405aa51](http://github.com/bolt/bolt/commit/405aa51) readme update - 2014-04-14, cdowdy 
- - [f0871aa](http://github.com/bolt/bolt/commit/f0871aa) HTML5 Form Validation Attributes - 2014-04-14, cdowdy 
- - [9d9c7fa](http://github.com/bolt/bolt/commit/9d9c7fa) Don't display the 'allowed filetypes' on the Stack. Visual clutter must go. - 2014-04-13, Bob den Otter 
- - [9534de3](http://github.com/bolt/bolt/commit/9534de3) Make more use of \Request object, more consistent, typo's. - 2014-04-13, Bob den Otter 
- - [1705bc4](http://github.com/bolt/bolt/commit/1705bc4) Missed a 'getToken' in 141338adb. - 2014-04-13, Bob den Otter 
- - [e68c39c](http://github.com/bolt/bolt/commit/e68c39c) Only show the 'DB needs repair!' notice when logged on. Fixes #1046. Fixes #1060. - 2014-04-13, Bob den Otter 
- - [ddb7425](http://github.com/bolt/bolt/commit/ddb7425) Make sure the cached config is invalidated whenever the version number changes. - 2014-04-13, Bob den Otter 
- - [31dccd5](http://github.com/bolt/bolt/commit/31dccd5) Bumping version number to 1.6.0 dev - 2014-04-13, Bob den Otter 
- - [141338a](http://github.com/bolt/bolt/commit/141338a) Refactored getToken / checkToken out of lib.php. - 2014-04-13, Bob den Otter 
- - [27c77d1](http://github.com/bolt/bolt/commit/27c77d1) Whitespace only - 2014-04-13, Bob den Otter 
- - [fbd29c3](http://github.com/bolt/bolt/commit/fbd29c3) removed unneeded line. - 2014-04-13, Bob den Otter 
- - [72e48bd](http://github.com/bolt/bolt/commit/72e48bd) Make sure old settings for 'accept_file_types' are not still picked up. - 2014-04-13, Bob den Otter 
- - [3c61ac1](http://github.com/bolt/bolt/commit/3c61ac1) Merge pull request #1104 from GawainLynch/feature/Socilaite - 2014-04-12, Bob den Otter 
- - [74b2dc2](http://github.com/bolt/bolt/commit/74b2dc2) Add asynchronous social media library based on Socialite https://github.com/tmort/Socialite - 2014-04-11, Gawain Lynch 
- - [3411183](http://github.com/bolt/bolt/commit/3411183) Fix a bunch of minor issues related to files and filetypes. Fixes #1062. - 2014-04-11, bobdenotter 
- - [d04a7c0](http://github.com/bolt/bolt/commit/d04a7c0) Added "select all" and "select none" options to category-select. See #1098 - 2014-04-11, bobdenotter 
- - [d97f12e](http://github.com/bolt/bolt/commit/d97f12e) Added "select all" and "select none" options to multiselect. Fixes #1098. - 2014-04-11, bobdenotter 
- - [085c251](http://github.com/bolt/bolt/commit/085c251) Merge branch 'upstream/master' - 2014-04-11, rixbeck 
- - [fbb91dc](http://github.com/bolt/bolt/commit/fbb91dc) Merge pull request #1099 from rixbeck/master-org - 2014-04-10, Bob den Otter 
- - [7958005](http://github.com/bolt/bolt/commit/7958005) PHP sux: Empty argument never be overriden with "" default parameter, so 'new Cache()' won't initializes with correct BOLT_CACHE_DIR - 2014-04-10, Rix Beck 
- - [d340341](http://github.com/bolt/bolt/commit/d340341) CRLF replace - 2014-04-10, Rix Beck 
- - [6f2d796](http://github.com/bolt/bolt/commit/6f2d796) PHP sux: Empty argument never be overriden with "" default parameter, so 'new Cache()' won't initializes with correct BOLT_CACHE_DIR - 2014-04-10, Rix Beck 
- - [b9a0005](http://github.com/bolt/bolt/commit/b9a0005) Added contenttype-based select field to kitchensinks - 2014-04-10, Tobias Dammers 
- - [a4c4e03](http://github.com/bolt/bolt/commit/a4c4e03) Allow key/value contenttype references in select fields. - 2014-04-10, Tobias Dammers 
- - [83da7a9](http://github.com/bolt/bolt/commit/83da7a9) (tag: v1.5.6) Bumping version to 1.5.6 dev - 2014-04-09, bobdenotter 
- - [2a01242](http://github.com/bolt/bolt/commit/2a01242) After duplicating a record, return to the duplicate, not the original. - 2014-04-08, Bob den Otter 
- - [ce31ca9](http://github.com/bolt/bolt/commit/ce31ca9) Initializing an empty set of relations. Ought to fix #1089. - 2014-04-08, bobdenotter 
- - [6a142db](http://github.com/bolt/bolt/commit/6a142db) Test 4. - 2014-04-08, bobdenotter 
- - [c8c7a78](http://github.com/bolt/bolt/commit/c8c7a78) Test. - 2014-04-08, bobdenotter 
- - [c2cb1c7](http://github.com/bolt/bolt/commit/c2cb1c7) Test.. - 2014-04-08, bobdenotter 
- - [bda790c](http://github.com/bolt/bolt/commit/bda790c) test. - 2014-04-08, bobdenotter 
- - [981274d](http://github.com/bolt/bolt/commit/981274d) No such thing as optional brackets. - 2014-04-08, Bob den Otter 
- - [fd661a0](http://github.com/bolt/bolt/commit/fd661a0) Bumping min-php version to 5.3.3. - 2014-04-08, Bob den Otter 
- - [7d63862](http://github.com/bolt/bolt/commit/7d63862) When a route has a 'contenttype' set after the 'contentlink' default route, it is used instead of the custom one. Fixes #1092 - 2014-04-08, Bob den Otter 
- - [c9c8ef1](http://github.com/bolt/bolt/commit/c9c8ef1) Merge pull request #1091 from GawainLynch/feature/RSSFeed_0.3 - 2014-04-08, Bob den Otter 
- - [b6fd4f1](http://github.com/bolt/bolt/commit/b6fd4f1) Implement 'sitewide' RSS feed from a site root that is contenttype selectable - 2014-04-08, Gawain Lynch 
- - [3ff41fb](http://github.com/bolt/bolt/commit/3ff41fb) Update RSSFeed version block - 2014-04-07, Gawain Lynch 
- - [bed75e8](http://github.com/bolt/bolt/commit/bed75e8) Merging PlusOne changes. - 2014-04-06, Bob den Otter 
- - [c5eb341](http://github.com/bolt/bolt/commit/c5eb341) Merging PlusOne changes. - 2014-04-06, Bob den Otter 
- - [b1b0ec6](http://github.com/bolt/bolt/commit/b1b0ec6) Merge pull request #1081 from GawainLynch/hotfix/select - 2014-04-06, Bob den Otter 
- - [6fda9ad](http://github.com/bolt/bolt/commit/6fda9ad) Add 'codemirror' as an 'extraPlugin', whatever that may mean. Hopefully fixes #1082 - 2014-04-06, Bob den Otter 
- - [6e9f368](http://github.com/bolt/bolt/commit/6e9f368) Changing the field definition for "image" to handle longer attributes. Working on #1083. - 2014-04-06, Bob den Otter 
- - [4031aa7](http://github.com/bolt/bolt/commit/4031aa7) Fix contenttype/record breakage introduced in e3997087...  Teamwork! - 2014-04-04, Gawain Lynch 
- - [f0647f4](http://github.com/bolt/bolt/commit/f0647f4) Use the 'key' in contenttypes.yml as slug, if not specifically set. Working on #1071 - 2014-04-04, Bob den Otter 
- - [1f1ff25](http://github.com/bolt/bolt/commit/1f1ff25) Merge pull request #1053 from rixbeck/ext-edit - 2014-04-04, Bob den Otter 
- - [88747a6](http://github.com/bolt/bolt/commit/88747a6) Removing Raptor editor resources - 2014-04-04, Rix Beck 
- - [edca544](http://github.com/bolt/bolt/commit/edca544) Turning off <p> wrapping - 2014-04-04, Rix Beck 
- - [bc9a7b6](http://github.com/bolt/bolt/commit/bc9a7b6) Merge branch 'master' - 2014-04-04, Rix Beck 
- - [b93abd7](http://github.com/bolt/bolt/commit/b93abd7) Merge pull request #1065 from chubakur/master - 2014-04-04, Bob den Otter 
- - [ef13de1](http://github.com/bolt/bolt/commit/ef13de1) Only json_decode if it's a string, not when it's an array. - 2014-04-03, Bob den Otter 
- - [094a80f](http://github.com/bolt/bolt/commit/094a80f) CSS tweak. - 2014-04-03, Bob den Otter 
- - [f3785be](http://github.com/bolt/bolt/commit/f3785be) json_encode fields for displaying in the editor. - 2014-04-03, Bob den Otter 
- - [7f4c017](http://github.com/bolt/bolt/commit/7f4c017) json_encode field, if it's an array. - 2014-04-03, Bob den Otter 
- - [41050e1](http://github.com/bolt/bolt/commit/41050e1) Make sure we get redirected correctly, after creating the first user. - 2014-04-03, Bob den Otter 
- - [6eb933e](http://github.com/bolt/bolt/commit/6eb933e) Bumping version to 1.5.5-dev - 2014-04-03, Bob den Otter 
- - [f0e388a](http://github.com/bolt/bolt/commit/f0e388a) Fixing two quirks after the recent changes with encoding compound fields. - 2014-04-03, Bob den Otter 
- - [c7844ed](http://github.com/bolt/bolt/commit/c7844ed) - wrong url if !BOLT_COMPOSER_INSTALLED - CKEditor swallows any exception in editor::instanceCreated event - 2014-04-03, Rix Beck 
- - [142cf32](http://github.com/bolt/bolt/commit/142cf32) Adjust version numbers - 2014-04-03, Rix Beck 
- - [53bc30d](http://github.com/bolt/bolt/commit/53bc30d) - Completely remove boundled CKEditor - Make inline save as CK plugin - 2014-04-03, Rix Beck 
- - [9a5cf55](http://github.com/bolt/bolt/commit/9a5cf55) Merge branch 'upstream/master' - 2014-04-03, Rix Beck 
- - [6b82166](http://github.com/bolt/bolt/commit/6b82166) Twig_Markup objects in video['html'] did not survive serialization - 2014-04-02, Tobias Dammers 
- - [0cf3118](http://github.com/bolt/bolt/commit/0cf3118) Updated CKeditor to version 4.3.4, with 'floatingspace' included. - 2014-04-02, Bob den Otter 
- - [852d6c2](http://github.com/bolt/bolt/commit/852d6c2) Fixed a silly bug, related to #1070. - 2014-04-02, Tobias Dammers 
- - [9445e58](http://github.com/bolt/bolt/commit/9445e58) Fixed #1070 - 2014-04-02, Tobias Dammers 
- - [768a7e5](http://github.com/bolt/bolt/commit/768a7e5) Merge branch 'upstream/master' - 2014-04-02, Rix Beck 
- - [605cb22](http://github.com/bolt/bolt/commit/605cb22) Fixed image upload - 2014-04-02, Tobias Dammers 
- - [b663d1a](http://github.com/bolt/bolt/commit/b663d1a) Looks like we need this after all! Oops. - 2014-04-02, Bob den Otter 
- - [c801171](http://github.com/bolt/bolt/commit/c801171) Updated CKeditor to version 4.3.3. Removed "MediaEmbed" plugin, added "Media (oEmbed)" - 2014-04-02, Bob den Otter 
- - [43fc1f2](http://github.com/bolt/bolt/commit/43fc1f2) Bumping version to 1.5.4 dev. - 2014-04-02, Bob den Otter 
- - [e179073](http://github.com/bolt/bolt/commit/e179073) Added .svg to allowed filetypes. Fixes #1067, hopefully. - 2014-04-01, Bob den Otter 
- - [d6d8276](http://github.com/bolt/bolt/commit/d6d8276) Merge pull request #1055 from GawainLynch/hotfix/GoogleAnalytics - 2014-04-01, Bob den Otter 
- - [239387c](http://github.com/bolt/bolt/commit/239387c) bad string - 2014-04-01, Andrey Pitko 
- - [ff9c8e6](http://github.com/bolt/bolt/commit/ff9c8e6) Merge branch 'issue#1001' of github.com:chubakur/bolt into issue#1001 - 2014-04-01, Andrey Pitko 
- - [e399708](http://github.com/bolt/bolt/commit/e399708) patch - 2014-04-01, Andrey Pitko 
- - [8f79d43](http://github.com/bolt/bolt/commit/8f79d43) issue#1001 - 2014-04-01, Andrey Pitko 
- - [2ecb460](http://github.com/bolt/bolt/commit/2ecb460) Moved HTML tags from __ params into template - 2014-04-01, Tobias Dammers 
- - [0fa8e1c](http://github.com/bolt/bolt/commit/0fa8e1c) PHP-serialization -> JSON encoding - 2014-04-01, Tobias Dammers 
- - [bd32437](http://github.com/bolt/bolt/commit/bd32437) Added is_array(), because PHP was acting like a moron again. - 2014-04-01, Bob den Otter 
- - [a7157d0](http://github.com/bolt/bolt/commit/a7157d0) Added default values for the $late parameters. - 2014-03-31, Bob den Otter 
- - [1934d13](http://github.com/bolt/bolt/commit/1934d13) Update index.php - 2014-03-31, Bob den Otter 
- - [2312832](http://github.com/bolt/bolt/commit/2312832) Refactored for using Ckeditor by default and any other inline editor - 2014-03-31, Rix Beck 
- - [80c232e](http://github.com/bolt/bolt/commit/80c232e) Bumping version to "1.5.3 dev" - 2014-03-30, Bob den Otter 
- - [f42fa60](http://github.com/bolt/bolt/commit/f42fa60) Fix error with uploading. - 2014-03-30, Bob den Otter 
- - [810c4e8](http://github.com/bolt/bolt/commit/810c4e8) Updated gitignore -> no codekit. - 2014-03-30, Bob den Otter 
- - [e48dea6](http://github.com/bolt/bolt/commit/e48dea6) Bugfix for Chrome/Raptor/Rangy issue - 2014-03-29, Rix Beck 
- - [27384df](http://github.com/bolt/bolt/commit/27384df) period after quote. - 2014-03-29, Bob den Otter 
- - [ec13b86](http://github.com/bolt/bolt/commit/ec13b86) Merge pull request #1056 from GawainLynch/feature/Quotes - 2014-03-29, Bob den Otter 
- - [caa6742](http://github.com/bolt/bolt/commit/caa6742) - fixing addTwigFunction related issue - "Error in Rangy Serializer module" still remains due seems to be a Raptor bug in Chrome - 2014-03-29, Rix Beck 
- - [a5ffd36](http://github.com/bolt/bolt/commit/a5ffd36) bug fixes and refactoring - 2014-03-29, rixbeck 
- - [d4e2305](http://github.com/bolt/bolt/commit/d4e2305) New simple quote - 2014-03-28, Gawain Lynch 
- - [5fb4192](http://github.com/bolt/bolt/commit/5fb4192) Update information in config.yml.dist as URLs have changed - 2014-03-28, Gawain Lynch 
- - [a056d6c](http://github.com/bolt/bolt/commit/a056d6c) Oops. bit too much.. - 2014-03-28, Bob den Otter 
- - [8117519](http://github.com/bolt/bolt/commit/8117519) Making the "allowed" filetypes a bit more clearer and visible.. Fixes #1050. - 2014-03-28, Bob den Otter 
- - [f51f3df](http://github.com/bolt/bolt/commit/f51f3df) Merge branch 'lib.php-cleanup' of github.com:rarila/bolt into rarila-lib.php-cleanup - 2014-03-28, Bob den Otter 
- - [2214a94](http://github.com/bolt/bolt/commit/2214a94) Simple EdIt extension - 2014-03-28, Rix Beck 
- - [c5ffaa5](http://github.com/bolt/bolt/commit/c5ffaa5) PSR style changes and some cleanup for better readability - 2014-03-28, ralila 
- - [e8d6302](http://github.com/bolt/bolt/commit/e8d6302) Don't attempt to redirect after login, when coming from "logout". - 2014-03-28, Bob den Otter 
- - [9c750ed](http://github.com/bolt/bolt/commit/9c750ed) Updating Font Awesome to 3.2.1 _WITH_ support for IE8. - 2014-03-28, Bob den Otter 
- - [61f7126](http://github.com/bolt/bolt/commit/61f7126) Merge pull request #1051 from GawainLynch/feature/RateIt - 2014-03-27, Bob den Otter 
- - [4a03b23](http://github.com/bolt/bolt/commit/4a03b23) without save in bolt - 2014-03-27, Rix Beck 
- - [cc78316](http://github.com/bolt/bolt/commit/cc78316) Merge pull request #1039 from rixbeck/master - 2014-03-27, Bob den Otter 
- - [641023f](http://github.com/bolt/bolt/commit/641023f) Insert JS very late to better cope if jQuery has been pushed down - 2014-03-27, Gawain Lynch 
- - [0fdde6d](http://github.com/bolt/bolt/commit/0fdde6d) Externalise some JS so it can be cached - 2014-03-27, Gawain Lynch 
- - [7ffbc2b](http://github.com/bolt/bolt/commit/7ffbc2b) Fixed: XSS in content edit title - 2014-03-27, Tobias Dammers 
- - [ff05bb6](http://github.com/bolt/bolt/commit/ff05bb6) Fixed: was html-encoding the wrong argument. - 2014-03-27, Tobias Dammers 
- - [b2e3d77](http://github.com/bolt/bolt/commit/b2e3d77) Another XSS leak fixed. - 2014-03-27, Tobias Dammers 
- - [f6a3924](http://github.com/bolt/bolt/commit/f6a3924) Fixed an XSS vuln in backend - 2014-03-27, Tobias Dammers 
- - [95c12d3](http://github.com/bolt/bolt/commit/95c12d3) Security fix: HTML-encode translation parameters - 2014-03-26, Tobias Dammers 
- - [ea6bc2a](http://github.com/bolt/bolt/commit/ea6bc2a) rather trim() - 2014-03-26, rixbeck 
- - [969f27c](http://github.com/bolt/bolt/commit/969f27c) Merge pull request #1042 from GawainLynch/hotfix/paths - 2014-03-26, Bob den Otter 
- - [83ad032](http://github.com/bolt/bolt/commit/83ad032) Embarrassing oversight on extension URI path - 2014-03-26, Gawain Lynch 
- - [652978c](http://github.com/bolt/bolt/commit/652978c) Merge pull request #1040 from ntomka/simple_forms - 2014-03-26, Bob den Otter 
- - [555bbfa](http://github.com/bolt/bolt/commit/555bbfa) Merge pull request #1036 from GawainLynch/hotfix/RateIt - 2014-03-26, Bob den Otter 
- - [6ee786b](http://github.com/bolt/bolt/commit/6ee786b) Init Inplace edit extension - 2014-03-26, Rix Beck 
- - [1f3b839](http://github.com/bolt/bolt/commit/1f3b839) [SimpleForms] - 2014-03-26, Tamás Nagy 
- - [ab1a65c](http://github.com/bolt/bolt/commit/ab1a65c) [SimpleForms] - 2014-03-26, Tamás Nagy 
- - [7751220](http://github.com/bolt/bolt/commit/7751220) theme config file can't be reached if theme_path doesn't begins with '/' in config.yml - 2014-03-26, Rix Beck 
- - [5551b1e](http://github.com/bolt/bolt/commit/5551b1e) Merge pull request #1035 from rixbeck/master - 2014-03-25, Bob den Otter 
- - [6bb13f2](http://github.com/bolt/bolt/commit/6bb13f2) Closing element in wrong variable position - 2014-03-25, Gawain Lynch 
- - [462476f](http://github.com/bolt/bolt/commit/462476f) revert ignores - 2014-03-25, Rix Beck 
- - [1e25773](http://github.com/bolt/bolt/commit/1e25773) wrong parameter order in ltrim breaks functionality - 2014-03-25, Rix Beck 
- - [8c7befb](http://github.com/bolt/bolt/commit/8c7befb) Merge branch 'upstream/master' - 2014-03-25, Rix Beck 
- - [936bfd3](http://github.com/bolt/bolt/commit/936bfd3) Merge pull request #1032 from GawainLynch/hotfix/RateIt - 2014-03-24, Bob den Otter 
- - [5f6b072](http://github.com/bolt/bolt/commit/5f6b072) Address version number confusion in commits - 2014-03-24, Gawain Lynch 
- - [6788a9d](http://github.com/bolt/bolt/commit/6788a9d) [RateIt] Use correct PHP function for checking existence of CSS file - 2014-03-24, Gawain Lynch 
- - [625674e](http://github.com/bolt/bolt/commit/625674e) Merge pull request #1031 from GawainLynch/hotfix/RateIt - 2014-03-24, Bob den Otter 
- - [0a8c8d0](http://github.com/bolt/bolt/commit/0a8c8d0) Add CSS/JS where asked in config - 2014-03-23, Gawain Lynch 
- - [57436d3](http://github.com/bolt/bolt/commit/57436d3) Merge pull request #1029 from GawainLynch/feature/ExtPaths - 2014-03-23, Bob den Otter 
- - [174a750](http://github.com/bolt/bolt/commit/174a750) Actually make extensions path point to app/extensions/ - 2014-03-23, Gawain Lynch 
- - [ab5e44e](http://github.com/bolt/bolt/commit/ab5e44e) Leading space trimmed. - 2014-03-23, Bob den Otter 
- - [9faa5e6](http://github.com/bolt/bolt/commit/9faa5e6) Don't order on things that aren't supposed to be a sort order. Fixes #1022. - 2014-03-23, Bob den Otter 
- - [109d77f](http://github.com/bolt/bolt/commit/109d77f) Make sure overviews in the backend sort on existing columns. Fixes #1026 - 2014-03-23, Bob den Otter 
- - [3618882](http://github.com/bolt/bolt/commit/3618882) Merge pull request #1028 from GawainLynch/hotfix/RateIt - 2014-03-23, Bob den Otter 
- - [6aa7dc6](http://github.com/bolt/bolt/commit/6aa7dc6) (andersonamuller-master) Merge branch 'master' of github.com:andersonamuller/bolt into andersonamuller-master - 2014-03-23, Bob den Otter 
- - [3c74087](http://github.com/bolt/bolt/commit/3c74087) Merge pull request #1017 from rixbeck/composer-installed - 2014-03-23, Bob den Otter 
- - [6c966cb](http://github.com/bolt/bolt/commit/6c966cb) Merge pull request #1030 from GawainLynch/feature/CSSlocation - 2014-03-23, Bob den Otter 
- - [a6030d5](http://github.com/bolt/bolt/commit/a6030d5) Allow JS/CSS to be inserted at the end of the HTML body with an optional parameter to addJavascript() or addCSS() - 2014-03-22, Gawain Lynch 
- - [d3d8c7b](http://github.com/bolt/bolt/commit/d3d8c7b) Add 'extensions' and 'extensionspath' to the paths array. - 2014-03-22, Gawain Lynch 
- - [e668005](http://github.com/bolt/bolt/commit/e668005) Update version block - 2014-03-22, Gawain Lynch 
- - [f16f986](http://github.com/bolt/bolt/commit/f16f986) Only insert JS if contenttype and record ID are valid and defer loading of library until page load is complete - 2014-03-22, Gawain Lynch 
- - [f4b24dd](http://github.com/bolt/bolt/commit/f4b24dd) Make sure relations in contenttypes use a sluggified version. See #1013. - 2014-03-21, Bob den Otter 
- - [3eb9649](http://github.com/bolt/bolt/commit/3eb9649) Removes trailing slash when concatenating paths. - 2014-03-21, Anderson Muller 
- - [fde0606](http://github.com/bolt/bolt/commit/fde0606) Changes the theme path root to be the web root. - 2014-03-21, Anderson Muller 
- - [a28298b](http://github.com/bolt/bolt/commit/a28298b) Use HTML 5 'time' field for time inputs. Fixes #1015. - 2014-03-21, Bob den Otter 
- - [4ba2e85](http://github.com/bolt/bolt/commit/4ba2e85) Tweaking the check for REDIRECT_URL in tumthumb.php. Should fix #1006, hopefully. - 2014-03-21, Bob den Otter 
- - [817e769](http://github.com/bolt/bolt/commit/817e769) Minor tweak for #1010. - 2014-03-21, Bob den Otter 
- - [b8094cf](http://github.com/bolt/bolt/commit/b8094cf) Bumping version number.. - 2014-03-21, Bob den Otter 
- - [7d09ac2](http://github.com/bolt/bolt/commit/7d09ac2) Merge pull request #1010 from GawainLynch/hotfix/Select - 2014-03-21, Bob den Otter 
- - [6bcc8aa](http://github.com/bolt/bolt/commit/6bcc8aa) Tweaking the 'current' filter. You can now also do "contact"|current() for quick checks. - 2014-03-21, Bob den Otter 
- - [6517f45](http://github.com/bolt/bolt/commit/6517f45) 'accept_file_types' should be an array, not something regexy.. - 2014-03-21, Bob den Otter 
- - [98b8f05](http://github.com/bolt/bolt/commit/98b8f05) Bob requested update - 2014-03-21, Gawain Lynch 
- - [2882081](http://github.com/bolt/bolt/commit/2882081) Merge pull request #1016 from SilverClash/master - 2014-03-21, Bob den Otter 
- - [e8f93f8](http://github.com/bolt/bolt/commit/e8f93f8) JSONAccess 5.3 compat - 2014-03-20, Tobias Dammers 
- - [dd540b0](http://github.com/bolt/bolt/commit/dd540b0) tabs? what? - 2014-03-19, rixbeck 
- - [a0fa254](http://github.com/bolt/bolt/commit/a0fa254) Implement feature for redirects users back to page, if page redirect they to login - 2014-03-20, Silver_Clash 
- - [183af05](http://github.com/bolt/bolt/commit/183af05) A unit test for the getExtension function. Just because. - 2014-03-19, Tobias Dammers 
- - [2fbe705](http://github.com/bolt/bolt/commit/2fbe705) Turned off colored output in the default phpunit config. - 2014-03-19, Tobias Dammers 
- - [7888a06](http://github.com/bolt/bolt/commit/7888a06) Filter file uploads by extension - 2014-03-19, Tobias Dammers 
- - [8cc969a](http://github.com/bolt/bolt/commit/8cc969a) Added JSONAccess extension - 2014-03-19, Tobias Dammers 
- - [74e442d](http://github.com/bolt/bolt/commit/74e442d) Whitespace - 2014-03-18, Tobias Dammers 
- - [c2fb7ff](http://github.com/bolt/bolt/commit/c2fb7ff) typo... - 2014-03-18, Rix Beck 
- - [7a57d6b](http://github.com/bolt/bolt/commit/7a57d6b) Wrong paths if BOLT_COMPOSER_INSTALLED - 2014-03-18, Rix Beck 
- - [e927630](http://github.com/bolt/bolt/commit/e927630) Merge pull request #1009 from GawainLynch/hotfix/whitespace - 2014-03-18, Bob den Otter 
- - [a31a4ea](http://github.com/bolt/bolt/commit/a31a4ea) Merge pull request #1012 from rixbeck/master - 2014-03-18, Bob den Otter 
- - [536f9af](http://github.com/bolt/bolt/commit/536f9af) ReferenceError: confirmExit is not defined http://host.d64/bolt-public/view/js/bolt.js Line 178 - 2014-03-18, Rix Beck 
- - [5192522](http://github.com/bolt/bolt/commit/5192522) Use POST for contentactions. - 2014-03-18, Tobias Dammers 
- - [c5d6f4b](http://github.com/bolt/bolt/commit/c5d6f4b) Initialise array before use to prevent unintended default select value - 2014-03-17, Gawain Lynch 
- - [fb9c188](http://github.com/bolt/bolt/commit/fb9c188) Remove garbage whitespace introduced by cron PR - 2014-03-17, Gawain Lynch 
- - [c7c8251](http://github.com/bolt/bolt/commit/c7c8251) Manually reverting the change from #999, because it breaks. - 2014-03-16, Bob den Otter 
- - [5bf9cf1](http://github.com/bolt/bolt/commit/5bf9cf1) Stray ';'. - 2014-03-16, Bob den Otter 
- - [3e9dc33](http://github.com/bolt/bolt/commit/3e9dc33) Merge pull request #994 from GawainLynch/feature/Cron - 2014-03-16, Bob den Otter 
- - [5de6dfe](http://github.com/bolt/bolt/commit/5de6dfe) Manual merge conflict resolution - 2014-03-16, Gawain Lynch 
- - [c258e51](http://github.com/bolt/bolt/commit/c258e51) Merge pull request #1005 from WedgeSama/master - 2014-03-16, Bob den Otter 
- - [b28f65a](http://github.com/bolt/bolt/commit/b28f65a) Merge pull request #1008 from rixbeck/master - 2014-03-16, Bob den Otter 
- - [0529469](http://github.com/bolt/bolt/commit/0529469) Some path correction that corrects exception if Bolt is running under a vendor folder as part of other Composer based project. error: InvalidArgumentException The "/home/bolt/websiteX/app" directory does not exist. - /vendor/symfony/finder/Symfony/Component/Finder/Finder.php:667 /vendor/bolt/bolt/app/classes/lib.php:1515 - 2014-03-15, Rix Beck 
- - [f477b3e](http://github.com/bolt/bolt/commit/f477b3e) [Security] Files browser and editor - 2014-03-15, WedgeSama 
- - [6145252](http://github.com/bolt/bolt/commit/6145252) Merge pull request #1003 from GawainLynch/feature/NewSelect - 2014-03-14, Bob den Otter 
- - [3cea0d1](http://github.com/bolt/bolt/commit/3cea0d1) Let select field type values be those from a specific field on a set of Contenttype records - 2014-03-14, Gawain Lynch 
- - [eee23ec](http://github.com/bolt/bolt/commit/eee23ec) Tweaking simpleforms: Use our own Dumper. - 2014-03-13, Bob den Otter 
- - [3f6fa08](http://github.com/bolt/bolt/commit/3f6fa08) Move "theme_path" waaay down in config.yml.dist. This is not something people should change, unless they know that they're doing. - 2014-03-13, Bob den Otter 
- - [c1cb5bc](http://github.com/bolt/bolt/commit/c1cb5bc) Fix for theme_path setting. Fixes #995. - 2014-03-13, Bob den Otter 
- - [dadb849](http://github.com/bolt/bolt/commit/dadb849) Added clear error message when both name and slug are missing. Same for singular_name and singular_slug. Fixes #998. - 2014-03-13, Bob den Otter 
- - [1382655](http://github.com/bolt/bolt/commit/1382655) Updated Travis.yml, have composer prefer source to bypass GitHub API limits. - 2014-03-13, Bob den Otter 
- - [1a7c48e](http://github.com/bolt/bolt/commit/1a7c48e) Require 'dev-master' for ircmaxell/RandomLib - 2014-03-13, Bob den Otter 
- - [2fd8fb6](http://github.com/bolt/bolt/commit/2fd8fb6) Merge pull request #999 from flrvt/hotfixes - 2014-03-13, Bob den Otter 
- - [9c76825](http://github.com/bolt/bolt/commit/9c76825) Fixes #982 - 2014-03-13, Flor Holvoet 
- - [32d02bd](http://github.com/bolt/bolt/commit/32d02bd) Merge pull request #992 from GawainLynch/hotfix/singular_slug - 2014-03-12, Bob den Otter 
- - [b81d493](http://github.com/bolt/bolt/commit/b81d493) Merge pull request #996 from GawainLynch/feature/ImageAttributes - 2014-03-12, Bob den Otter 
- - [87b018d](http://github.com/bolt/bolt/commit/87b018d) Handle case where template designer uses <img src="/files/{{ record.image }}"> - 2014-03-12, Gawain Lynch 
- - [66b3dfc](http://github.com/bolt/bolt/commit/66b3dfc) Add ability to define attributes for image fields. Only 'title' supported/required now. - 2014-03-12, Gawain Lynch 
- - [d3fb04a](http://github.com/bolt/bolt/commit/d3fb04a) Make hour-of-the-day execution time configurable and default to 03:00 - 2014-03-12, Gawain Lynch 
- - [f1d4f17](http://github.com/bolt/bolt/commit/f1d4f17) Small fix for: "PHP Notice:  Undefined index: singular_slug in app/src/Bolt/Config.php on line 217" - 2014-03-12, Gawain Lynch 
- - [b29338c](http://github.com/bolt/bolt/commit/b29338c) Optionally use OutputInterface for messages back to end user - 2014-03-12, Gawain Lynch 
- - [0734304](http://github.com/bolt/bolt/commit/0734304) use Bolt\Controllers\Cron; - 2014-03-12, Gawain Lynch 
- - [5206176](http://github.com/bolt/bolt/commit/5206176) * Use class constants correctly * Add a constructor * Weekly job: Clear the cache * Weekly job: Trim log files - 2014-03-12, Gawain Lynch 
- - [8c8fade](http://github.com/bolt/bolt/commit/8c8fade) * Use class constants properly * Instantiate CronEvent only once * use Bolt\CronEvent; - 2014-03-12, Gawain Lynch 
- - [c0c9e2f](http://github.com/bolt/bolt/commit/c0c9e2f) Typo - 2014-03-10, Gawain Lynch 
- - [390fb0a](http://github.com/bolt/bolt/commit/390fb0a) Merge branch 'master' of https://github.com/bolt/bolt - 2014-03-10, Bob den Otter 
- - [0b7d003](http://github.com/bolt/bolt/commit/0b7d003) Merge branch 'master' of github.com:odlex/bolt into odlex-master - 2014-03-10, Bob den Otter 
- - [a08db92](http://github.com/bolt/bolt/commit/a08db92) Merge github.com:bolt/bolt into feature/Cron - 2014-03-10, Gawain Lynch 
- - [880e173](http://github.com/bolt/bolt/commit/880e173) Merge pull request #981 from GawainLynch/hostfixes/RegExFix - 2014-03-10, Bob den Otter 
- - [56c7d90](http://github.com/bolt/bolt/commit/56c7d90) PSR-2 Correction - 2014-03-10, odlex 
- - [a04f8da](http://github.com/bolt/bolt/commit/a04f8da) Amended with change suggested by Bob. - 2014-03-10, Gawain Lynch 
- - [795f5e9](http://github.com/bolt/bolt/commit/795f5e9) Manually reverting #979 for now, in order to fix it properly. :-) - 2014-03-10, Bob den Otter 
- - [45d05a6](http://github.com/bolt/bolt/commit/45d05a6) Merge pull request #983 from petsagouris/small-fixes - 2014-03-10, Bob den Otter 
- - [51294b3](http://github.com/bolt/bolt/commit/51294b3) Merge pull request #980 from GawainLynch/hotfixes/RAND - 2014-03-10, Bob den Otter 
- - [70eeb61](http://github.com/bolt/bolt/commit/70eeb61) Merge pull request #979 from rixbeck/master - 2014-03-10, Bob den Otter 
- - [efd3583](http://github.com/bolt/bolt/commit/efd3583) Bolt.js text corrections - 2014-03-10, odlex 
- - [4c93dbe](http://github.com/bolt/bolt/commit/4c93dbe) Add HOWTO explaination in the comments of the dispatcher - 2014-03-10, Gawain Lynch 
- - [56fb5c1](http://github.com/bolt/bolt/commit/56fb5c1) Add cron dispatcher, event class and database table - 2014-03-10, Gawain Lynch 
- - [b4aabb7](http://github.com/bolt/bolt/commit/b4aabb7) Add a cron service provider - 2014-03-10, Gawain Lynch 
- - [e26b1a3](http://github.com/bolt/bolt/commit/e26b1a3) Add a cron Nut job - 2014-03-10, Gawain Lynch 
- - [60c6404](http://github.com/bolt/bolt/commit/60c6404) Tiny class name qualification fixes. - 2014-03-10, George Petsagourakis 
- - [1f55298](http://github.com/bolt/bolt/commit/1f55298) Some minor PHPDoc fixes - 2014-03-10, George Petsagourakis 
- - [47deca1](http://github.com/bolt/bolt/commit/47deca1) Moving upwards some deprecated calls. - 2014-03-10, George Petsagourakis 
- - [bdd3bb7](http://github.com/bolt/bolt/commit/bdd3bb7) Attempt to fix broken insertion of JavaCript in \Bolt\Extensions::insertAfterJs() In an extension, calling the following causes the passed JS to be inserted inside the last <script></script> block: $this->insertSnippet(SnippetLocation::END_OF_BODY, $js ); - 2014-03-08, Gawain Lynch 
- - [44869a8](http://github.com/bolt/bolt/commit/44869a8) Don't escape sortorder if it is for RAND() or RANDOM() - 2014-03-08, Gawain Lynch 
- - [f80d191](http://github.com/bolt/bolt/commit/f80d191) Merge branch 'origin/master' - 2014-03-08, Rix Beck 
- - [8237446](http://github.com/bolt/bolt/commit/8237446) Replace missing code in Authenticate extension. Fixes #944 - 2014-03-08, Bob den Otter 
- - [a91bab6](http://github.com/bolt/bolt/commit/a91bab6) Merge pull request #977 from GawainLynch/features/RateIt - 2014-03-08, Bob den Otter 
- - [1628b31](http://github.com/bolt/bolt/commit/1628b31) * Only give feedback to end user on a rating * Only set readonly on a rating that is successfully recieved - 2014-03-08, Gawain Lynch 
- - [c99ca1e](http://github.com/bolt/bolt/commit/c99ca1e) Set cookie on rating submission and lock rating bar if cookie is set (page refresh, etc) - 2014-03-08, Gawain Lynch 
- - [9976990](http://github.com/bolt/bolt/commit/9976990) Added RateIt extension based on the jQuery RateIt library.  See: http://rateit.codeplex.com/ - 2014-03-07, Gawain Lynch 
- - [99920b0](http://github.com/bolt/bolt/commit/99920b0) Extension limitation with fileupload - 2014-03-07, odlex 
- - [9ea73a0](http://github.com/bolt/bolt/commit/9ea73a0) axonomy default value - 2014-03-07, odlex 
- - [c9065ea](http://github.com/bolt/bolt/commit/c9065ea) Merge pull request #971 from ntomka/thumb_patch - 2014-03-06, Bob den Otter 
- - [fee82fd](http://github.com/bolt/bolt/commit/fee82fd) Merge pull request #970 from doertedev/master - 2014-03-06, Bob den Otter 
- - [2cf5222](http://github.com/bolt/bolt/commit/2cf5222) Fixing two "aborts". - 2014-03-05, Bob den Otter 
- - [22c6c63](http://github.com/bolt/bolt/commit/22c6c63) Fix for #937 - 2014-03-05, Tamás Nagy 
- - [390b7a4](http://github.com/bolt/bolt/commit/390b7a4) That's what you get from not having tests. - 2014-03-05, @doerteDev (Stefan Staudenmeyer) 
- - [8c630ff](http://github.com/bolt/bolt/commit/8c630ff) Merge pull request #968 from doertedev/master - 2014-03-04, Bob den Otter 
- - [e1e6e8f](http://github.com/bolt/bolt/commit/e1e6e8f) Added a check to the menu's current-Twigfilter. - 2014-03-04, @doerteDev (Stefan Staudenmeyer) 
- - [45b18ca](http://github.com/bolt/bolt/commit/45b18ca) Escape the sortorder properly. Fixes #955. - 2014-03-03, Bob den Otter 
- - [c37a2e8](http://github.com/bolt/bolt/commit/c37a2e8) Removing half-baked PHPQuery extension. Fixes #960. - 2014-03-03, Bob den Otter 
- - [f0e979c](http://github.com/bolt/bolt/commit/f0e979c) Merge pull request #962 from richardhinkamp/fix-warnings - 2014-03-03, Bob den Otter 
- - [c84f221](http://github.com/bolt/bolt/commit/c84f221) Fix typo - 2014-03-02, Richard Hinkamp 
- - [bc2f0bb](http://github.com/bolt/bolt/commit/bc2f0bb) Revert unintended change - 2014-03-02, Richard Hinkamp 
- - [4be5b43](http://github.com/bolt/bolt/commit/4be5b43) Fix warnings / errors with debug_error_level: 32767 (E_ALL) - 2014-03-02, Richard Hinkamp 
- - [72bde4c](http://github.com/bolt/bolt/commit/72bde4c) Clarify ''content_lenght" for RSS a bit. See #959 - 2014-03-02, Bob den Otter 
- - [76929a5](http://github.com/bolt/bolt/commit/76929a5) Merge pull request #961 from GawainLynch/master - 2014-03-02, Bob den Otter 
- - [c65a176](http://github.com/bolt/bolt/commit/c65a176) Ensure 'ignore_contenttype' config option is set if not specified in config.yml.  This avoids an error especially liekly to hit existing installs - 2014-03-02, Gawain Lynch 
- - [263e885](http://github.com/bolt/bolt/commit/263e885) Merge pull request #958 from GawainLynch/master - 2014-03-01, Bob den Otter 
- - [f5da25a](http://github.com/bolt/bolt/commit/f5da25a) Layout and readme changes as requested by Bob. - 2014-03-01, Gawain Lynch 
- - [ad5711f](http://github.com/bolt/bolt/commit/ad5711f) Add an extension to display Twitter feeds in site templates - 2014-03-01, Gawain Lynch 
- - [76bdd83](http://github.com/bolt/bolt/commit/76bdd83) Merge pull request #952 from andersonamuller/patch-1 - 2014-03-01, Bob den Otter 
- - [a6e0b82](http://github.com/bolt/bolt/commit/a6e0b82) Merge pull request #951 from GawainLynch/master - 2014-03-01, Bob den Otter 
- - [b1a6669](http://github.com/bolt/bolt/commit/b1a6669) Merge pull request #950 from tschreiner/master - 2014-03-01, Bob den Otter 
- - [39c26f7](http://github.com/bolt/bolt/commit/39c26f7) Merge pull request #947 from helderco/bolt-in-vendor - 2014-03-01, Bob den Otter 
- - [5c8c977](http://github.com/bolt/bolt/commit/5c8c977) Merge pull request #957 from GawainLynch/master - 2014-03-01, Bob den Otter 
- - [00d9473](http://github.com/bolt/bolt/commit/00d9473) Fix thumbnail issue introduced in pull #937 - 2014-03-01, Gawain Lynch 
- - [464ecd7](http://github.com/bolt/bolt/commit/464ecd7) Merge pull request #956 from GawainLynch/master - 2014-03-01, Bob den Otter 
- - [4dde890](http://github.com/bolt/bolt/commit/4dde890) Pinterest 'Pin it' button extension - 2014-03-01, Gawain Lynch 
- - [da2c4b7](http://github.com/bolt/bolt/commit/da2c4b7) Set the frontend pager ul class to 'pagination' so it works with Foundation 5 - 2014-03-01, Gawain Lynch 
- - [c8ea986](http://github.com/bolt/bolt/commit/c8ea986) Pinterest 'Pin it' button extension - 2014-03-01, Gawain Lynch 
- - [7cbdced](http://github.com/bolt/bolt/commit/7cbdced) Merge pull request #949 from marcharding/master - 2014-02-28, Bob den Otter 
- - [ebdecc7](http://github.com/bolt/bolt/commit/ebdecc7) Adds type comparison in Bolt\Config::get() - 2014-02-28, Anderson Müller 
- - [81a6fbe](http://github.com/bolt/bolt/commit/81a6fbe)  Set the frontend pager <ul> class to 'pagination' so it works with Foundation 5 - 2014-02-28, Gawain Lynch 
- - [85b7b6c](http://github.com/bolt/bolt/commit/85b7b6c) Add caching for dynamic requests - 2014-02-28, tschreiner 
- - [a17a946](http://github.com/bolt/bolt/commit/a17a946) Remove trailing ; to fix <= ie 8 - 2014-02-28, Marc Harding 
- - [219cea9](http://github.com/bolt/bolt/commit/219cea9) Fix issue with $config in paths(). - 2014-02-27, Helder Correia 
- - [fd8254f](http://github.com/bolt/bolt/commit/fd8254f) Get themes dir from config. - 2014-02-27, Helder Correia 
- - [940c6c7](http://github.com/bolt/bolt/commit/940c6c7) Fix some paths using relative realpaths() instead of the constants in bootstrap. - 2014-02-27, Helder Correia 
- - [1abfaa8](http://github.com/bolt/bolt/commit/1abfaa8) Merge pull request #941 from richardhinkamp/edit-extensions-config-composer - 2014-02-27, Bob den Otter 
- - [f068d0a](http://github.com/bolt/bolt/commit/f068d0a) Can edit config files for extensions in composer config dir - 2014-02-26, Richard Hinkamp 
- - [0cecd86](http://github.com/bolt/bolt/commit/0cecd86) Merge pull request #937 from andersonamuller/master - 2014-02-26, Bob den Otter 
- - [4ca96e1](http://github.com/bolt/bolt/commit/4ca96e1) Merge pull request #939 from richardhinkamp/sitemap-ignore-contenttype - 2014-02-26, Bob den Otter 
- - [3fdac64](http://github.com/bolt/bolt/commit/3fdac64) Merge pull request #938 from richardhinkamp/extension-config-composer - 2014-02-26, Bob den Otter 
- - [2c21d3c](http://github.com/bolt/bolt/commit/2c21d3c) Explanation that slug is used to define what to ignore - 2014-02-26, Richard Hinkamp 
- - [aa43ad4](http://github.com/bolt/bolt/commit/aa43ad4) Can ignore complete contenttype in sitemap - 2014-02-26, Richard Hinkamp 
- - [369f0d2](http://github.com/bolt/bolt/commit/369f0d2) When Bolt is installed with Composer, look for config in config/ExtensionName.yml so it exists in the config dir outside the Bolt dir - 2014-02-26, Richard Hinkamp 
- - [0640bca](http://github.com/bolt/bolt/commit/0640bca) Tries to make the cache directory configurable. - 2014-02-26, Anderson Müller 
- - [5826466](http://github.com/bolt/bolt/commit/5826466) Merge pull request #931 from bungcip/id-translation - 2014-02-25, Bob den Otter 
- - [0ce52a4](http://github.com/bolt/bolt/commit/0ce52a4) Merge pull request #932 from rixbeck/master - 2014-02-25, Bob den Otter 
- - [eeaffbf](http://github.com/bolt/bolt/commit/eeaffbf) Typo in namespace Bolt/DataCollector/BoltDataCollector.php - 2014-02-23, Rix Beck 
- - [311e1ff](http://github.com/bolt/bolt/commit/311e1ff) translate some long message - 2014-02-23, Gigih Aji Ibrahim 
- - [bfdd216](http://github.com/bolt/bolt/commit/bfdd216) more indonesia translation - 2014-02-23, Gigih Aji Ibrahim 
- - [fd928f5](http://github.com/bolt/bolt/commit/fd928f5) update to new bolt version - 2014-02-03, Gigih Aji Ibrahim 
- - [0623d53](http://github.com/bolt/bolt/commit/0623d53) intial attempt to translate bolt in bahasa indonesia. - 2013-10-25, Gigih Aji Ibrahim 
+ -  (HEAD, origin/master, origin/HEAD, master) Switching from "ssh" to "http" for the base-2104 submodule. See if Travis likes that better. - 2014-04-16, Bob den Otter ([9272591](http://github.com/bolt/bolt/commit/9272591))
+ -  Tweaking Travis.yml, see if it works better with submodules - 2014-04-16, Bob den Otter ([ce1d31d](http://github.com/bolt/bolt/commit/ce1d31d))
+ -  Bumping version to 1.6.0 beta - 2014-04-16, Bob den Otter ([90b667f](http://github.com/bolt/bolt/commit/90b667f))
+ -  Merge pull request #1125 from rarila/customlistings - 2014-04-16, Bob den Otter ([c374290](http://github.com/bolt/bolt/commit/c374290))
+ -  Merge pull request #1124 from GawainLynch/hotfix/Socialite - 2014-04-16, Bob den Otter ([762f71b](http://github.com/bolt/bolt/commit/762f71b))
+ -  Merge pull request #1123 from rixbeck/feature-1120 - 2014-04-16, Bob den Otter ([e7c6e91](http://github.com/bolt/bolt/commit/e7c6e91))
+ -  Merge pull request #1122 from rarila/patch-1 - 2014-04-16, Bob den Otter ([ebdc269](http://github.com/bolt/bolt/commit/ebdc269))
+ -  Merge pull request #1116 from SilverClash/master - 2014-04-16, Bob den Otter ([862af12](http://github.com/bolt/bolt/commit/862af12))
+ -  Merge pull request #1113 from cdowdy/master - 2014-04-16, Bob den Otter ([cee8e00](http://github.com/bolt/bolt/commit/cee8e00))
+ -  Change a silly Dutch label to english. - 2014-04-16, Bob den Otter ([ff0b79f](http://github.com/bolt/bolt/commit/ff0b79f))
+ -  Custom listing should use slug instead name as filename - 2014-04-16, ralila ([090c06a](http://github.com/bolt/bolt/commit/090c06a))
+ -  One too many - 2014-04-16, Gawain Lynch ([2d4673e](http://github.com/bolt/bolt/commit/2d4673e))
+ -  urlencode() href'd attribute strings...  Nothing to see here ;-) - 2014-04-16, Gawain Lynch ([b9e2fdf](http://github.com/bolt/bolt/commit/b9e2fdf))
+ -  More flexible Setcontent parameters in twig - 2014-04-16, Rix Beck ([6b30e3d](http://github.com/bolt/bolt/commit/6b30e3d))
+ -  Merge branch 'upstream/master' - 2014-04-16, Rix Beck ([b253559](http://github.com/bolt/bolt/commit/b253559))
+ -  No grouping in backends contentype listing - 2014-04-16, rarila ([4f5fa4e](http://github.com/bolt/bolt/commit/4f5fa4e))
+ -  Adding new Base-2014 theme as a submodule - 2014-04-15, Bob den Otter ([e6f1e81](http://github.com/bolt/bolt/commit/e6f1e81))
+ -  Merge branch 'upstream/master' - 2014-04-15, Rix Beck ([9b82569](http://github.com/bolt/bolt/commit/9b82569))
+ -  Fixed lexical error in translation - 2014-04-15, Silver_Clash ([5d2971c](http://github.com/bolt/bolt/commit/5d2971c))
+ -  Tweaking allowed types again. See #1114 - 2014-04-14, Bob den Otter ([ee68b23](http://github.com/bolt/bolt/commit/ee68b23))
+ -  Tweaking CSS - 2014-04-14, Bob den Otter ([7d16053](http://github.com/bolt/bolt/commit/7d16053))
+ -  readme update - 2014-04-14, cdowdy ([405aa51](http://github.com/bolt/bolt/commit/405aa51))
+ -  HTML5 Form Validation Attributes - 2014-04-14, cdowdy ([f0871aa](http://github.com/bolt/bolt/commit/f0871aa))
+ -  Don't display the 'allowed filetypes' on the Stack. Visual clutter must go. - 2014-04-13, Bob den Otter ([9d9c7fa](http://github.com/bolt/bolt/commit/9d9c7fa))
+ -  Make more use of \Request object, more consistent, typo's. - 2014-04-13, Bob den Otter ([9534de3](http://github.com/bolt/bolt/commit/9534de3))
+ -  Missed a 'getToken' in 141338adb. - 2014-04-13, Bob den Otter ([1705bc4](http://github.com/bolt/bolt/commit/1705bc4))
+ -  Only show the 'DB needs repair!' notice when logged on. Fixes #1046. Fixes #1060. - 2014-04-13, Bob den Otter ([e68c39c](http://github.com/bolt/bolt/commit/e68c39c))
+ -  Make sure the cached config is invalidated whenever the version number changes. - 2014-04-13, Bob den Otter ([ddb7425](http://github.com/bolt/bolt/commit/ddb7425))
+ -  Bumping version number to 1.6.0 dev - 2014-04-13, Bob den Otter ([31dccd5](http://github.com/bolt/bolt/commit/31dccd5))
+ -  Refactored getToken / checkToken out of lib.php. - 2014-04-13, Bob den Otter ([141338a](http://github.com/bolt/bolt/commit/141338a))
+ -  Whitespace only - 2014-04-13, Bob den Otter ([27c77d1](http://github.com/bolt/bolt/commit/27c77d1))
+ -  removed unneeded line. - 2014-04-13, Bob den Otter ([fbd29c3](http://github.com/bolt/bolt/commit/fbd29c3))
+ -  Make sure old settings for 'accept_file_types' are not still picked up. - 2014-04-13, Bob den Otter ([72e48bd](http://github.com/bolt/bolt/commit/72e48bd))
+ -  Merge pull request #1104 from GawainLynch/feature/Socilaite - 2014-04-12, Bob den Otter ([3c61ac1](http://github.com/bolt/bolt/commit/3c61ac1))
+ -  Add asynchronous social media library based on Socialite https://github.com/tmort/Socialite - 2014-04-11, Gawain Lynch ([74b2dc2](http://github.com/bolt/bolt/commit/74b2dc2))
+ -  Fix a bunch of minor issues related to files and filetypes. Fixes #1062. - 2014-04-11, bobdenotter ([3411183](http://github.com/bolt/bolt/commit/3411183))
+ -  Added "select all" and "select none" options to category-select. See #1098 - 2014-04-11, bobdenotter ([d04a7c0](http://github.com/bolt/bolt/commit/d04a7c0))
+ -  Added "select all" and "select none" options to multiselect. Fixes #1098. - 2014-04-11, bobdenotter ([d97f12e](http://github.com/bolt/bolt/commit/d97f12e))
+ -  Merge branch 'upstream/master' - 2014-04-11, rixbeck ([085c251](http://github.com/bolt/bolt/commit/085c251))
+ -  Merge pull request #1099 from rixbeck/master-org - 2014-04-10, Bob den Otter ([fbb91dc](http://github.com/bolt/bolt/commit/fbb91dc))
+ -  PHP sux: Empty argument never be overriden with "" default parameter, so 'new Cache()' won't initializes with correct BOLT_CACHE_DIR - 2014-04-10, Rix Beck ([7958005](http://github.com/bolt/bolt/commit/7958005))
+ -  CRLF replace - 2014-04-10, Rix Beck ([d340341](http://github.com/bolt/bolt/commit/d340341))
+ -  PHP sux: Empty argument never be overriden with "" default parameter, so 'new Cache()' won't initializes with correct BOLT_CACHE_DIR - 2014-04-10, Rix Beck ([6f2d796](http://github.com/bolt/bolt/commit/6f2d796))
+ -  Added contenttype-based select field to kitchensinks - 2014-04-10, Tobias Dammers ([b9a0005](http://github.com/bolt/bolt/commit/b9a0005))
+ -  Allow key/value contenttype references in select fields. - 2014-04-10, Tobias Dammers ([a4c4e03](http://github.com/bolt/bolt/commit/a4c4e03))
+ -  (tag: v1.5.6) Bumping version to 1.5.6 dev - 2014-04-09, bobdenotter ([83da7a9](http://github.com/bolt/bolt/commit/83da7a9))
+ -  After duplicating a record, return to the duplicate, not the original. - 2014-04-08, Bob den Otter ([2a01242](http://github.com/bolt/bolt/commit/2a01242))
+ -  Initializing an empty set of relations. Ought to fix #1089. - 2014-04-08, bobdenotter ([ce31ca9](http://github.com/bolt/bolt/commit/ce31ca9))
+ -  Test 4. - 2014-04-08, bobdenotter ([6a142db](http://github.com/bolt/bolt/commit/6a142db))
+ -  Test. - 2014-04-08, bobdenotter ([c8c7a78](http://github.com/bolt/bolt/commit/c8c7a78))
+ -  Test.. - 2014-04-08, bobdenotter ([c2cb1c7](http://github.com/bolt/bolt/commit/c2cb1c7))
+ -  test. - 2014-04-08, bobdenotter ([bda790c](http://github.com/bolt/bolt/commit/bda790c))
+ -  No such thing as optional brackets. - 2014-04-08, Bob den Otter ([981274d](http://github.com/bolt/bolt/commit/981274d))
+ -  Bumping min-php version to 5.3.3. - 2014-04-08, Bob den Otter ([fd661a0](http://github.com/bolt/bolt/commit/fd661a0))
+ -  When a route has a 'contenttype' set after the 'contentlink' default route, it is used instead of the custom one. Fixes #1092 - 2014-04-08, Bob den Otter ([7d63862](http://github.com/bolt/bolt/commit/7d63862))
+ -  Merge pull request #1091 from GawainLynch/feature/RSSFeed_0.3 - 2014-04-08, Bob den Otter ([c9c8ef1](http://github.com/bolt/bolt/commit/c9c8ef1))
+ -  Implement 'sitewide' RSS feed from a site root that is contenttype selectable - 2014-04-08, Gawain Lynch ([b6fd4f1](http://github.com/bolt/bolt/commit/b6fd4f1))
+ -  Update RSSFeed version block - 2014-04-07, Gawain Lynch ([3ff41fb](http://github.com/bolt/bolt/commit/3ff41fb))
+ -  Merging PlusOne changes. - 2014-04-06, Bob den Otter ([bed75e8](http://github.com/bolt/bolt/commit/bed75e8))
+ -  Merging PlusOne changes. - 2014-04-06, Bob den Otter ([c5eb341](http://github.com/bolt/bolt/commit/c5eb341))
+ -  Merge pull request #1081 from GawainLynch/hotfix/select - 2014-04-06, Bob den Otter ([b1b0ec6](http://github.com/bolt/bolt/commit/b1b0ec6))
+ -  Add 'codemirror' as an 'extraPlugin', whatever that may mean. Hopefully fixes #1082 - 2014-04-06, Bob den Otter ([6fda9ad](http://github.com/bolt/bolt/commit/6fda9ad))
+ -  Changing the field definition for "image" to handle longer attributes. Working on #1083. - 2014-04-06, Bob den Otter ([6e9f368](http://github.com/bolt/bolt/commit/6e9f368))
+ -  Fix contenttype/record breakage introduced in e3997087...  Teamwork! - 2014-04-04, Gawain Lynch ([4031aa7](http://github.com/bolt/bolt/commit/4031aa7))
+ -  Use the 'key' in contenttypes.yml as slug, if not specifically set. Working on #1071 - 2014-04-04, Bob den Otter ([f0647f4](http://github.com/bolt/bolt/commit/f0647f4))
+ -  Merge pull request #1053 from rixbeck/ext-edit - 2014-04-04, Bob den Otter ([1f1ff25](http://github.com/bolt/bolt/commit/1f1ff25))
+ -  Removing Raptor editor resources - 2014-04-04, Rix Beck ([88747a6](http://github.com/bolt/bolt/commit/88747a6))
+ -  Turning off <p> wrapping - 2014-04-04, Rix Beck ([edca544](http://github.com/bolt/bolt/commit/edca544))
+ -  Merge branch 'master' - 2014-04-04, Rix Beck ([bc9a7b6](http://github.com/bolt/bolt/commit/bc9a7b6))
+ -  Merge pull request #1065 from chubakur/master - 2014-04-04, Bob den Otter ([b93abd7](http://github.com/bolt/bolt/commit/b93abd7))
+ -  Only json_decode if it's a string, not when it's an array. - 2014-04-03, Bob den Otter ([ef13de1](http://github.com/bolt/bolt/commit/ef13de1))
+ -  CSS tweak. - 2014-04-03, Bob den Otter ([094a80f](http://github.com/bolt/bolt/commit/094a80f))
+ -  json_encode fields for displaying in the editor. - 2014-04-03, Bob den Otter ([f3785be](http://github.com/bolt/bolt/commit/f3785be))
+ -  json_encode field, if it's an array. - 2014-04-03, Bob den Otter ([7f4c017](http://github.com/bolt/bolt/commit/7f4c017))
+ -  Make sure we get redirected correctly, after creating the first user. - 2014-04-03, Bob den Otter ([41050e1](http://github.com/bolt/bolt/commit/41050e1))
+ -  Bumping version to 1.5.5-dev - 2014-04-03, Bob den Otter ([6eb933e](http://github.com/bolt/bolt/commit/6eb933e))
+ -  Fixing two quirks after the recent changes with encoding compound fields. - 2014-04-03, Bob den Otter ([f0e388a](http://github.com/bolt/bolt/commit/f0e388a))
+ -  - wrong url if !BOLT_COMPOSER_INSTALLED - CKEditor swallows any exception in editor::instanceCreated event - 2014-04-03, Rix Beck ([c7844ed](http://github.com/bolt/bolt/commit/c7844ed))
+ -  Adjust version numbers - 2014-04-03, Rix Beck ([142cf32](http://github.com/bolt/bolt/commit/142cf32))
+ -  - Completely remove boundled CKEditor - Make inline save as CK plugin - 2014-04-03, Rix Beck ([53bc30d](http://github.com/bolt/bolt/commit/53bc30d))
+ -  Merge branch 'upstream/master' - 2014-04-03, Rix Beck ([9a5cf55](http://github.com/bolt/bolt/commit/9a5cf55))
+ -  Twig_Markup objects in video['html'] did not survive serialization - 2014-04-02, Tobias Dammers ([6b82166](http://github.com/bolt/bolt/commit/6b82166))
+ -  Updated CKeditor to version 4.3.4, with 'floatingspace' included. - 2014-04-02, Bob den Otter ([0cf3118](http://github.com/bolt/bolt/commit/0cf3118))
+ -  Fixed a silly bug, related to #1070. - 2014-04-02, Tobias Dammers ([852d6c2](http://github.com/bolt/bolt/commit/852d6c2))
+ -  Fixed #1070 - 2014-04-02, Tobias Dammers ([9445e58](http://github.com/bolt/bolt/commit/9445e58))
+ -  Merge branch 'upstream/master' - 2014-04-02, Rix Beck ([768a7e5](http://github.com/bolt/bolt/commit/768a7e5))
+ -  Fixed image upload - 2014-04-02, Tobias Dammers ([605cb22](http://github.com/bolt/bolt/commit/605cb22))
+ -  Looks like we need this after all! Oops. - 2014-04-02, Bob den Otter ([b663d1a](http://github.com/bolt/bolt/commit/b663d1a))
+ -  Updated CKeditor to version 4.3.3. Removed "MediaEmbed" plugin, added "Media (oEmbed)" - 2014-04-02, Bob den Otter ([c801171](http://github.com/bolt/bolt/commit/c801171))
+ -  Bumping version to 1.5.4 dev. - 2014-04-02, Bob den Otter ([43fc1f2](http://github.com/bolt/bolt/commit/43fc1f2))
+ -  Added .svg to allowed filetypes. Fixes #1067, hopefully. - 2014-04-01, Bob den Otter ([e179073](http://github.com/bolt/bolt/commit/e179073))
+ -  Merge pull request #1055 from GawainLynch/hotfix/GoogleAnalytics - 2014-04-01, Bob den Otter ([d6d8276](http://github.com/bolt/bolt/commit/d6d8276))
+ -  bad string - 2014-04-01, Andrey Pitko ([239387c](http://github.com/bolt/bolt/commit/239387c))
+ -  Merge branch 'issue#1001' of github.com:chubakur/bolt into issue#1001 - 2014-04-01, Andrey Pitko ([ff9c8e6](http://github.com/bolt/bolt/commit/ff9c8e6))
+ -  patch - 2014-04-01, Andrey Pitko ([e399708](http://github.com/bolt/bolt/commit/e399708))
+ -  issue#1001 - 2014-04-01, Andrey Pitko ([8f79d43](http://github.com/bolt/bolt/commit/8f79d43))
+ -  Moved HTML tags from __ params into template - 2014-04-01, Tobias Dammers ([2ecb460](http://github.com/bolt/bolt/commit/2ecb460))
+ -  PHP-serialization -> JSON encoding - 2014-04-01, Tobias Dammers ([0fa8e1c](http://github.com/bolt/bolt/commit/0fa8e1c))
+ -  Added is_array(), because PHP was acting like a moron again. - 2014-04-01, Bob den Otter ([bd32437](http://github.com/bolt/bolt/commit/bd32437))
+ -  Added default values for the $late parameters. - 2014-03-31, Bob den Otter ([a7157d0](http://github.com/bolt/bolt/commit/a7157d0))
+ -  Update index.php - 2014-03-31, Bob den Otter ([1934d13](http://github.com/bolt/bolt/commit/1934d13))
+ -  Refactored for using Ckeditor by default and any other inline editor - 2014-03-31, Rix Beck ([2312832](http://github.com/bolt/bolt/commit/2312832))
+ -  Bumping version to "1.5.3 dev" - 2014-03-30, Bob den Otter ([80c232e](http://github.com/bolt/bolt/commit/80c232e))
+ -  Fix error with uploading. - 2014-03-30, Bob den Otter ([f42fa60](http://github.com/bolt/bolt/commit/f42fa60))
+ -  Updated gitignore -> no codekit. - 2014-03-30, Bob den Otter ([810c4e8](http://github.com/bolt/bolt/commit/810c4e8))
+ -  Bugfix for Chrome/Raptor/Rangy issue - 2014-03-29, Rix Beck ([e48dea6](http://github.com/bolt/bolt/commit/e48dea6))
+ -  period after quote. - 2014-03-29, Bob den Otter ([27384df](http://github.com/bolt/bolt/commit/27384df))
+ -  Merge pull request #1056 from GawainLynch/feature/Quotes - 2014-03-29, Bob den Otter ([ec13b86](http://github.com/bolt/bolt/commit/ec13b86))
+ -  - fixing addTwigFunction related issue - "Error in Rangy Serializer module" still remains due seems to be a Raptor bug in Chrome - 2014-03-29, Rix Beck ([caa6742](http://github.com/bolt/bolt/commit/caa6742))
+ -  bug fixes and refactoring - 2014-03-29, rixbeck ([a5ffd36](http://github.com/bolt/bolt/commit/a5ffd36))
+ -  New simple quote - 2014-03-28, Gawain Lynch ([d4e2305](http://github.com/bolt/bolt/commit/d4e2305))
+ -  Update information in config.yml.dist as URLs have changed - 2014-03-28, Gawain Lynch ([5fb4192](http://github.com/bolt/bolt/commit/5fb4192))
+ -  Oops. bit too much.. - 2014-03-28, Bob den Otter ([a056d6c](http://github.com/bolt/bolt/commit/a056d6c))
+ -  Making the "allowed" filetypes a bit more clearer and visible.. Fixes #1050. - 2014-03-28, Bob den Otter ([8117519](http://github.com/bolt/bolt/commit/8117519))
+ -  Merge branch 'lib.php-cleanup' of github.com:rarila/bolt into rarila-lib.php-cleanup - 2014-03-28, Bob den Otter ([f51f3df](http://github.com/bolt/bolt/commit/f51f3df))
+ -  Simple EdIt extension - 2014-03-28, Rix Beck ([2214a94](http://github.com/bolt/bolt/commit/2214a94))
+ -  PSR style changes and some cleanup for better readability - 2014-03-28, ralila ([c5ffaa5](http://github.com/bolt/bolt/commit/c5ffaa5))
+ -  Don't attempt to redirect after login, when coming from "logout". - 2014-03-28, Bob den Otter ([e8d6302](http://github.com/bolt/bolt/commit/e8d6302))
+ -  Updating Font Awesome to 3.2.1 _WITH_ support for IE8. - 2014-03-28, Bob den Otter ([9c750ed](http://github.com/bolt/bolt/commit/9c750ed))
+ -  Merge pull request #1051 from GawainLynch/feature/RateIt - 2014-03-27, Bob den Otter ([61f7126](http://github.com/bolt/bolt/commit/61f7126))
+ -  without save in bolt - 2014-03-27, Rix Beck ([4a03b23](http://github.com/bolt/bolt/commit/4a03b23))
+ -  Merge pull request #1039 from rixbeck/master - 2014-03-27, Bob den Otter ([cc78316](http://github.com/bolt/bolt/commit/cc78316))
+ -  Insert JS very late to better cope if jQuery has been pushed down - 2014-03-27, Gawain Lynch ([641023f](http://github.com/bolt/bolt/commit/641023f))
+ -  Externalise some JS so it can be cached - 2014-03-27, Gawain Lynch ([0fdde6d](http://github.com/bolt/bolt/commit/0fdde6d))
+ -  Fixed: XSS in content edit title - 2014-03-27, Tobias Dammers ([7ffbc2b](http://github.com/bolt/bolt/commit/7ffbc2b))
+ -  Fixed: was html-encoding the wrong argument. - 2014-03-27, Tobias Dammers ([ff05bb6](http://github.com/bolt/bolt/commit/ff05bb6))
+ -  Another XSS leak fixed. - 2014-03-27, Tobias Dammers ([b2e3d77](http://github.com/bolt/bolt/commit/b2e3d77))
+ -  Fixed an XSS vuln in backend - 2014-03-27, Tobias Dammers ([f6a3924](http://github.com/bolt/bolt/commit/f6a3924))
+ -  Security fix: HTML-encode translation parameters - 2014-03-26, Tobias Dammers ([95c12d3](http://github.com/bolt/bolt/commit/95c12d3))
+ -  rather trim() - 2014-03-26, rixbeck ([ea6bc2a](http://github.com/bolt/bolt/commit/ea6bc2a))
+ -  Merge pull request #1042 from GawainLynch/hotfix/paths - 2014-03-26, Bob den Otter ([969f27c](http://github.com/bolt/bolt/commit/969f27c))
+ -  Embarrassing oversight on extension URI path - 2014-03-26, Gawain Lynch ([83ad032](http://github.com/bolt/bolt/commit/83ad032))
+ -  Merge pull request #1040 from ntomka/simple_forms - 2014-03-26, Bob den Otter ([652978c](http://github.com/bolt/bolt/commit/652978c))
+ -  Merge pull request #1036 from GawainLynch/hotfix/RateIt - 2014-03-26, Bob den Otter ([555bbfa](http://github.com/bolt/bolt/commit/555bbfa))
+ -  Init Inplace edit extension - 2014-03-26, Rix Beck ([6ee786b](http://github.com/bolt/bolt/commit/6ee786b))
+ -  [SimpleForms] - 2014-03-26, Tamás Nagy ([1f3b839](http://github.com/bolt/bolt/commit/1f3b839))
+ -  [SimpleForms] - 2014-03-26, Tamás Nagy ([ab1a65c](http://github.com/bolt/bolt/commit/ab1a65c))
+ -  theme config file can't be reached if theme_path doesn't begins with '/' in config.yml - 2014-03-26, Rix Beck ([7751220](http://github.com/bolt/bolt/commit/7751220))
+ -  Merge pull request #1035 from rixbeck/master - 2014-03-25, Bob den Otter ([5551b1e](http://github.com/bolt/bolt/commit/5551b1e))
+ -  Closing element in wrong variable position - 2014-03-25, Gawain Lynch ([6bb13f2](http://github.com/bolt/bolt/commit/6bb13f2))
+ -  revert ignores - 2014-03-25, Rix Beck ([462476f](http://github.com/bolt/bolt/commit/462476f))
+ -  wrong parameter order in ltrim breaks functionality - 2014-03-25, Rix Beck ([1e25773](http://github.com/bolt/bolt/commit/1e25773))
+ -  Merge branch 'upstream/master' - 2014-03-25, Rix Beck ([8c7befb](http://github.com/bolt/bolt/commit/8c7befb))
+ -  Merge pull request #1032 from GawainLynch/hotfix/RateIt - 2014-03-24, Bob den Otter ([936bfd3](http://github.com/bolt/bolt/commit/936bfd3))
+ -  Address version number confusion in commits - 2014-03-24, Gawain Lynch ([5f6b072](http://github.com/bolt/bolt/commit/5f6b072))
+ -  [RateIt] Use correct PHP function for checking existence of CSS file - 2014-03-24, Gawain Lynch ([6788a9d](http://github.com/bolt/bolt/commit/6788a9d))
+ -  Merge pull request #1031 from GawainLynch/hotfix/RateIt - 2014-03-24, Bob den Otter ([625674e](http://github.com/bolt/bolt/commit/625674e))
+ -  Add CSS/JS where asked in config - 2014-03-23, Gawain Lynch ([0a8c8d0](http://github.com/bolt/bolt/commit/0a8c8d0))
+ -  Merge pull request #1029 from GawainLynch/feature/ExtPaths - 2014-03-23, Bob den Otter ([57436d3](http://github.com/bolt/bolt/commit/57436d3))
+ -  Actually make extensions path point to app/extensions/ - 2014-03-23, Gawain Lynch ([174a750](http://github.com/bolt/bolt/commit/174a750))
+ -  Leading space trimmed. - 2014-03-23, Bob den Otter ([ab5e44e](http://github.com/bolt/bolt/commit/ab5e44e))
+ -  Don't order on things that aren't supposed to be a sort order. Fixes #1022. - 2014-03-23, Bob den Otter ([9faa5e6](http://github.com/bolt/bolt/commit/9faa5e6))
+ -  Make sure overviews in the backend sort on existing columns. Fixes #1026 - 2014-03-23, Bob den Otter ([109d77f](http://github.com/bolt/bolt/commit/109d77f))
+ -  Merge pull request #1028 from GawainLynch/hotfix/RateIt - 2014-03-23, Bob den Otter ([3618882](http://github.com/bolt/bolt/commit/3618882))
+ -  (andersonamuller-master) Merge branch 'master' of github.com:andersonamuller/bolt into andersonamuller-master - 2014-03-23, Bob den Otter ([6aa7dc6](http://github.com/bolt/bolt/commit/6aa7dc6))
+ -  Merge pull request #1017 from rixbeck/composer-installed - 2014-03-23, Bob den Otter ([3c74087](http://github.com/bolt/bolt/commit/3c74087))
+ -  Merge pull request #1030 from GawainLynch/feature/CSSlocation - 2014-03-23, Bob den Otter ([6c966cb](http://github.com/bolt/bolt/commit/6c966cb))
+ -  Allow JS/CSS to be inserted at the end of the HTML body with an optional parameter to addJavascript() or addCSS() - 2014-03-22, Gawain Lynch ([a6030d5](http://github.com/bolt/bolt/commit/a6030d5))
+ -  Add 'extensions' and 'extensionspath' to the paths array. - 2014-03-22, Gawain Lynch ([d3d8c7b](http://github.com/bolt/bolt/commit/d3d8c7b))
+ -  Update version block - 2014-03-22, Gawain Lynch ([e668005](http://github.com/bolt/bolt/commit/e668005))
+ -  Only insert JS if contenttype and record ID are valid and defer loading of library until page load is complete - 2014-03-22, Gawain Lynch ([f16f986](http://github.com/bolt/bolt/commit/f16f986))
+ -  Make sure relations in contenttypes use a sluggified version. See #1013. - 2014-03-21, Bob den Otter ([f4b24dd](http://github.com/bolt/bolt/commit/f4b24dd))
+ -  Removes trailing slash when concatenating paths. - 2014-03-21, Anderson Muller ([3eb9649](http://github.com/bolt/bolt/commit/3eb9649))
+ -  Changes the theme path root to be the web root. - 2014-03-21, Anderson Muller ([fde0606](http://github.com/bolt/bolt/commit/fde0606))
+ -  Use HTML 5 'time' field for time inputs. Fixes #1015. - 2014-03-21, Bob den Otter ([a28298b](http://github.com/bolt/bolt/commit/a28298b))
+ -  Tweaking the check for REDIRECT_URL in tumthumb.php. Should fix #1006, hopefully. - 2014-03-21, Bob den Otter ([4ba2e85](http://github.com/bolt/bolt/commit/4ba2e85))
+ -  Minor tweak for #1010. - 2014-03-21, Bob den Otter ([817e769](http://github.com/bolt/bolt/commit/817e769))
+ -  Bumping version number.. - 2014-03-21, Bob den Otter ([b8094cf](http://github.com/bolt/bolt/commit/b8094cf))
+ -  Merge pull request #1010 from GawainLynch/hotfix/Select - 2014-03-21, Bob den Otter ([7d09ac2](http://github.com/bolt/bolt/commit/7d09ac2))
+ -  Tweaking the 'current' filter. You can now also do "contact"|current() for quick checks. - 2014-03-21, Bob den Otter ([6bcc8aa](http://github.com/bolt/bolt/commit/6bcc8aa))
+ -  'accept_file_types' should be an array, not something regexy.. - 2014-03-21, Bob den Otter ([6517f45](http://github.com/bolt/bolt/commit/6517f45))
+ -  Bob requested update - 2014-03-21, Gawain Lynch ([98b8f05](http://github.com/bolt/bolt/commit/98b8f05))
+ -  Merge pull request #1016 from SilverClash/master - 2014-03-21, Bob den Otter ([2882081](http://github.com/bolt/bolt/commit/2882081))
+ -  JSONAccess 5.3 compat - 2014-03-20, Tobias Dammers ([e8f93f8](http://github.com/bolt/bolt/commit/e8f93f8))
+ -  tabs? what? - 2014-03-19, rixbeck ([dd540b0](http://github.com/bolt/bolt/commit/dd540b0))
+ -  Implement feature for redirects users back to page, if page redirect they to login - 2014-03-20, Silver_Clash ([a0fa254](http://github.com/bolt/bolt/commit/a0fa254))
+ -  A unit test for the getExtension function. Just because. - 2014-03-19, Tobias Dammers ([183af05](http://github.com/bolt/bolt/commit/183af05))
+ -  Turned off colored output in the default phpunit config. - 2014-03-19, Tobias Dammers ([2fbe705](http://github.com/bolt/bolt/commit/2fbe705))
+ -  Filter file uploads by extension - 2014-03-19, Tobias Dammers ([7888a06](http://github.com/bolt/bolt/commit/7888a06))
+ -  Added JSONAccess extension - 2014-03-19, Tobias Dammers ([8cc969a](http://github.com/bolt/bolt/commit/8cc969a))
+ -  Whitespace - 2014-03-18, Tobias Dammers ([74e442d](http://github.com/bolt/bolt/commit/74e442d))
+ -  typo... - 2014-03-18, Rix Beck ([c2fb7ff](http://github.com/bolt/bolt/commit/c2fb7ff))
+ -  Wrong paths if BOLT_COMPOSER_INSTALLED - 2014-03-18, Rix Beck ([7a57d6b](http://github.com/bolt/bolt/commit/7a57d6b))
+ -  Merge pull request #1009 from GawainLynch/hotfix/whitespace - 2014-03-18, Bob den Otter ([e927630](http://github.com/bolt/bolt/commit/e927630))
+ -  Merge pull request #1012 from rixbeck/master - 2014-03-18, Bob den Otter ([a31a4ea](http://github.com/bolt/bolt/commit/a31a4ea))
+ -  ReferenceError: confirmExit is not defined http://host.d64/bolt-public/view/js/bolt.js Line 178 - 2014-03-18, Rix Beck ([536f9af](http://github.com/bolt/bolt/commit/536f9af))
+ -  Use POST for contentactions. - 2014-03-18, Tobias Dammers ([5192522](http://github.com/bolt/bolt/commit/5192522))
+ -  Initialise array before use to prevent unintended default select value - 2014-03-17, Gawain Lynch ([c5d6f4b](http://github.com/bolt/bolt/commit/c5d6f4b))
+ -  Remove garbage whitespace introduced by cron PR - 2014-03-17, Gawain Lynch ([fb9c188](http://github.com/bolt/bolt/commit/fb9c188))
+ -  Manually reverting the change from #999, because it breaks. - 2014-03-16, Bob den Otter ([c7c8251](http://github.com/bolt/bolt/commit/c7c8251))
+ -  Stray ';'. - 2014-03-16, Bob den Otter ([5bf9cf1](http://github.com/bolt/bolt/commit/5bf9cf1))
+ -  Merge pull request #994 from GawainLynch/feature/Cron - 2014-03-16, Bob den Otter ([3e9dc33](http://github.com/bolt/bolt/commit/3e9dc33))
+ -  Manual merge conflict resolution - 2014-03-16, Gawain Lynch ([5de6dfe](http://github.com/bolt/bolt/commit/5de6dfe))
+ -  Merge pull request #1005 from WedgeSama/master - 2014-03-16, Bob den Otter ([c258e51](http://github.com/bolt/bolt/commit/c258e51))
+ -  Merge pull request #1008 from rixbeck/master - 2014-03-16, Bob den Otter ([b28f65a](http://github.com/bolt/bolt/commit/b28f65a))
+ -  Some path correction that corrects exception if Bolt is running under a vendor folder as part of other Composer based project. error: InvalidArgumentException The "/home/bolt/websiteX/app" directory does not exist. - /vendor/symfony/finder/Symfony/Component/Finder/Finder.php:667 /vendor/bolt/bolt/app/classes/lib.php:1515 - 2014-03-15, Rix Beck ([0529469](http://github.com/bolt/bolt/commit/0529469))
+ -  [Security] Files browser and editor - 2014-03-15, WedgeSama ([f477b3e](http://github.com/bolt/bolt/commit/f477b3e))
+ -  Merge pull request #1003 from GawainLynch/feature/NewSelect - 2014-03-14, Bob den Otter ([6145252](http://github.com/bolt/bolt/commit/6145252))
+ -  Let select field type values be those from a specific field on a set of Contenttype records - 2014-03-14, Gawain Lynch ([3cea0d1](http://github.com/bolt/bolt/commit/3cea0d1))
+ -  Tweaking simpleforms: Use our own Dumper. - 2014-03-13, Bob den Otter ([eee23ec](http://github.com/bolt/bolt/commit/eee23ec))
+ -  Move "theme_path" waaay down in config.yml.dist. This is not something people should change, unless they know that they're doing. - 2014-03-13, Bob den Otter ([3f6fa08](http://github.com/bolt/bolt/commit/3f6fa08))
+ -  Fix for theme_path setting. Fixes #995. - 2014-03-13, Bob den Otter ([c1cb5bc](http://github.com/bolt/bolt/commit/c1cb5bc))
+ -  Added clear error message when both name and slug are missing. Same for singular_name and singular_slug. Fixes #998. - 2014-03-13, Bob den Otter ([dadb849](http://github.com/bolt/bolt/commit/dadb849))
+ -  Updated Travis.yml, have composer prefer source to bypass GitHub API limits. - 2014-03-13, Bob den Otter ([1382655](http://github.com/bolt/bolt/commit/1382655))
+ -  Require 'dev-master' for ircmaxell/RandomLib - 2014-03-13, Bob den Otter ([1a7c48e](http://github.com/bolt/bolt/commit/1a7c48e))
+ -  Merge pull request #999 from flrvt/hotfixes - 2014-03-13, Bob den Otter ([2fd8fb6](http://github.com/bolt/bolt/commit/2fd8fb6))
+ -  Fixes #982 - 2014-03-13, Flor Holvoet ([9c76825](http://github.com/bolt/bolt/commit/9c76825))
+ -  Merge pull request #992 from GawainLynch/hotfix/singular_slug - 2014-03-12, Bob den Otter ([32d02bd](http://github.com/bolt/bolt/commit/32d02bd))
+ -  Merge pull request #996 from GawainLynch/feature/ImageAttributes - 2014-03-12, Bob den Otter ([b81d493](http://github.com/bolt/bolt/commit/b81d493))
+ -  Handle case where template designer uses <img src="/files/{{ record.image }}"> - 2014-03-12, Gawain Lynch ([87b018d](http://github.com/bolt/bolt/commit/87b018d))
+ -  Add ability to define attributes for image fields. Only 'title' supported/required now. - 2014-03-12, Gawain Lynch ([66b3dfc](http://github.com/bolt/bolt/commit/66b3dfc))
+ -  Make hour-of-the-day execution time configurable and default to 03:00 - 2014-03-12, Gawain Lynch ([d3fb04a](http://github.com/bolt/bolt/commit/d3fb04a))
+ -  Small fix for: "PHP Notice:  Undefined index: singular_slug in app/src/Bolt/Config.php on line 217" - 2014-03-12, Gawain Lynch ([f1d4f17](http://github.com/bolt/bolt/commit/f1d4f17))
+ -  Optionally use OutputInterface for messages back to end user - 2014-03-12, Gawain Lynch ([b29338c](http://github.com/bolt/bolt/commit/b29338c))
+ -  use Bolt\Controllers\Cron; - 2014-03-12, Gawain Lynch ([0734304](http://github.com/bolt/bolt/commit/0734304))
+ -  * Use class constants correctly * Add a constructor * Weekly job: Clear the cache * Weekly job: Trim log files - 2014-03-12, Gawain Lynch ([5206176](http://github.com/bolt/bolt/commit/5206176))
+ -  * Use class constants properly * Instantiate CronEvent only once * use Bolt\CronEvent; - 2014-03-12, Gawain Lynch ([8c8fade](http://github.com/bolt/bolt/commit/8c8fade))
+ -  Typo - 2014-03-10, Gawain Lynch ([c0c9e2f](http://github.com/bolt/bolt/commit/c0c9e2f))
+ -  Merge branch 'master' of https://github.com/bolt/bolt - 2014-03-10, Bob den Otter ([390fb0a](http://github.com/bolt/bolt/commit/390fb0a))
+ -  Merge branch 'master' of github.com:odlex/bolt into odlex-master - 2014-03-10, Bob den Otter ([0b7d003](http://github.com/bolt/bolt/commit/0b7d003))
+ -  Merge github.com:bolt/bolt into feature/Cron - 2014-03-10, Gawain Lynch ([a08db92](http://github.com/bolt/bolt/commit/a08db92))
+ -  Merge pull request #981 from GawainLynch/hostfixes/RegExFix - 2014-03-10, Bob den Otter ([880e173](http://github.com/bolt/bolt/commit/880e173))
+ -  PSR-2 Correction - 2014-03-10, odlex ([56c7d90](http://github.com/bolt/bolt/commit/56c7d90))
+ -  Amended with change suggested by Bob. - 2014-03-10, Gawain Lynch ([a04f8da](http://github.com/bolt/bolt/commit/a04f8da))
+ -  Manually reverting #979 for now, in order to fix it properly. :-) - 2014-03-10, Bob den Otter ([795f5e9](http://github.com/bolt/bolt/commit/795f5e9))
+ -  Merge pull request #983 from petsagouris/small-fixes - 2014-03-10, Bob den Otter ([45d05a6](http://github.com/bolt/bolt/commit/45d05a6))
+ -  Merge pull request #980 from GawainLynch/hotfixes/RAND - 2014-03-10, Bob den Otter ([51294b3](http://github.com/bolt/bolt/commit/51294b3))
+ -  Merge pull request #979 from rixbeck/master - 2014-03-10, Bob den Otter ([70eeb61](http://github.com/bolt/bolt/commit/70eeb61))
+ -  Bolt.js text corrections - 2014-03-10, odlex ([efd3583](http://github.com/bolt/bolt/commit/efd3583))
+ -  Add HOWTO explaination in the comments of the dispatcher - 2014-03-10, Gawain Lynch ([4c93dbe](http://github.com/bolt/bolt/commit/4c93dbe))
+ -  Add cron dispatcher, event class and database table - 2014-03-10, Gawain Lynch ([56fb5c1](http://github.com/bolt/bolt/commit/56fb5c1))
+ -  Add a cron service provider - 2014-03-10, Gawain Lynch ([b4aabb7](http://github.com/bolt/bolt/commit/b4aabb7))
+ -  Add a cron Nut job - 2014-03-10, Gawain Lynch ([e26b1a3](http://github.com/bolt/bolt/commit/e26b1a3))
+ -  Tiny class name qualification fixes. - 2014-03-10, George Petsagourakis ([60c6404](http://github.com/bolt/bolt/commit/60c6404))
+ -  Some minor PHPDoc fixes - 2014-03-10, George Petsagourakis ([1f55298](http://github.com/bolt/bolt/commit/1f55298))
+ -  Moving upwards some deprecated calls. - 2014-03-10, George Petsagourakis ([47deca1](http://github.com/bolt/bolt/commit/47deca1))
+ -  Attempt to fix broken insertion of JavaCript in \Bolt\Extensions::insertAfterJs() In an extension, calling the following causes the passed JS to be inserted inside the last <script></script> block: $this->insertSnippet(SnippetLocation::END_OF_BODY, $js ); - 2014-03-08, Gawain Lynch ([bdd3bb7](http://github.com/bolt/bolt/commit/bdd3bb7))
+ -  Don't escape sortorder if it is for RAND() or RANDOM() - 2014-03-08, Gawain Lynch ([44869a8](http://github.com/bolt/bolt/commit/44869a8))
+ -  Merge branch 'origin/master' - 2014-03-08, Rix Beck ([f80d191](http://github.com/bolt/bolt/commit/f80d191))
+ -  Replace missing code in Authenticate extension. Fixes #944 - 2014-03-08, Bob den Otter ([8237446](http://github.com/bolt/bolt/commit/8237446))
+ -  Merge pull request #977 from GawainLynch/features/RateIt - 2014-03-08, Bob den Otter ([a91bab6](http://github.com/bolt/bolt/commit/a91bab6))
+ -  * Only give feedback to end user on a rating * Only set readonly on a rating that is successfully recieved - 2014-03-08, Gawain Lynch ([1628b31](http://github.com/bolt/bolt/commit/1628b31))
+ -  Set cookie on rating submission and lock rating bar if cookie is set (page refresh, etc) - 2014-03-08, Gawain Lynch ([c99ca1e](http://github.com/bolt/bolt/commit/c99ca1e))
+ -  Added RateIt extension based on the jQuery RateIt library.  See: http://rateit.codeplex.com/ - 2014-03-07, Gawain Lynch ([9976990](http://github.com/bolt/bolt/commit/9976990))
+ -  Extension limitation with fileupload - 2014-03-07, odlex ([99920b0](http://github.com/bolt/bolt/commit/99920b0))
+ -  axonomy default value - 2014-03-07, odlex ([9ea73a0](http://github.com/bolt/bolt/commit/9ea73a0))
+ -  Merge pull request #971 from ntomka/thumb_patch - 2014-03-06, Bob den Otter ([c9065ea](http://github.com/bolt/bolt/commit/c9065ea))
+ -  Merge pull request #970 from doertedev/master - 2014-03-06, Bob den Otter ([fee82fd](http://github.com/bolt/bolt/commit/fee82fd))
+ -  Fixing two "aborts". - 2014-03-05, Bob den Otter ([2cf5222](http://github.com/bolt/bolt/commit/2cf5222))
+ -  Fix for #937 - 2014-03-05, Tamás Nagy ([22c6c63](http://github.com/bolt/bolt/commit/22c6c63))
+ -  That's what you get from not having tests. - 2014-03-05, @doerteDev (Stefan Staudenmeyer) ([390b7a4](http://github.com/bolt/bolt/commit/390b7a4))
+ -  Merge pull request #968 from doertedev/master - 2014-03-04, Bob den Otter ([8c630ff](http://github.com/bolt/bolt/commit/8c630ff))
+ -  Added a check to the menu's current-Twigfilter. - 2014-03-04, @doerteDev (Stefan Staudenmeyer) ([e1e6e8f](http://github.com/bolt/bolt/commit/e1e6e8f))
+ -  Escape the sortorder properly. Fixes #955. - 2014-03-03, Bob den Otter ([45b18ca](http://github.com/bolt/bolt/commit/45b18ca))
+ -  Removing half-baked PHPQuery extension. Fixes #960. - 2014-03-03, Bob den Otter ([c37a2e8](http://github.com/bolt/bolt/commit/c37a2e8))
+ -  Merge pull request #962 from richardhinkamp/fix-warnings - 2014-03-03, Bob den Otter ([f0e979c](http://github.com/bolt/bolt/commit/f0e979c))
+ -  Fix typo - 2014-03-02, Richard Hinkamp ([c84f221](http://github.com/bolt/bolt/commit/c84f221))
+ -  Revert unintended change - 2014-03-02, Richard Hinkamp ([bc2f0bb](http://github.com/bolt/bolt/commit/bc2f0bb))
+ -  Fix warnings / errors with debug_error_level: 32767 (E_ALL) - 2014-03-02, Richard Hinkamp ([4be5b43](http://github.com/bolt/bolt/commit/4be5b43))
+ -  Clarify ''content_lenght" for RSS a bit. See #959 - 2014-03-02, Bob den Otter ([72bde4c](http://github.com/bolt/bolt/commit/72bde4c))
+ -  Merge pull request #961 from GawainLynch/master - 2014-03-02, Bob den Otter ([76929a5](http://github.com/bolt/bolt/commit/76929a5))
+ -  Ensure 'ignore_contenttype' config option is set if not specified in config.yml.  This avoids an error especially liekly to hit existing installs - 2014-03-02, Gawain Lynch ([c65a176](http://github.com/bolt/bolt/commit/c65a176))
+ -  Merge pull request #958 from GawainLynch/master - 2014-03-01, Bob den Otter ([263e885](http://github.com/bolt/bolt/commit/263e885))
+ -  Layout and readme changes as requested by Bob. - 2014-03-01, Gawain Lynch ([f5da25a](http://github.com/bolt/bolt/commit/f5da25a))
+ -  Add an extension to display Twitter feeds in site templates - 2014-03-01, Gawain Lynch ([ad5711f](http://github.com/bolt/bolt/commit/ad5711f))
+ -  Merge pull request #952 from andersonamuller/patch-1 - 2014-03-01, Bob den Otter ([76bdd83](http://github.com/bolt/bolt/commit/76bdd83))
+ -  Merge pull request #951 from GawainLynch/master - 2014-03-01, Bob den Otter ([a6e0b82](http://github.com/bolt/bolt/commit/a6e0b82))
+ -  Merge pull request #950 from tschreiner/master - 2014-03-01, Bob den Otter ([b1a6669](http://github.com/bolt/bolt/commit/b1a6669))
+ -  Merge pull request #947 from helderco/bolt-in-vendor - 2014-03-01, Bob den Otter ([39c26f7](http://github.com/bolt/bolt/commit/39c26f7))
+ -  Merge pull request #957 from GawainLynch/master - 2014-03-01, Bob den Otter ([5c8c977](http://github.com/bolt/bolt/commit/5c8c977))
+ -  Fix thumbnail issue introduced in pull #937 - 2014-03-01, Gawain Lynch ([00d9473](http://github.com/bolt/bolt/commit/00d9473))
+ -  Merge pull request #956 from GawainLynch/master - 2014-03-01, Bob den Otter ([464ecd7](http://github.com/bolt/bolt/commit/464ecd7))
+ -  Pinterest 'Pin it' button extension - 2014-03-01, Gawain Lynch ([4dde890](http://github.com/bolt/bolt/commit/4dde890))
+ -  Set the frontend pager ul class to 'pagination' so it works with Foundation 5 - 2014-03-01, Gawain Lynch ([da2c4b7](http://github.com/bolt/bolt/commit/da2c4b7))
+ -  Pinterest 'Pin it' button extension - 2014-03-01, Gawain Lynch ([c8ea986](http://github.com/bolt/bolt/commit/c8ea986))
+ -  Merge pull request #949 from marcharding/master - 2014-02-28, Bob den Otter ([7cbdced](http://github.com/bolt/bolt/commit/7cbdced))
+ -  Adds type comparison in Bolt\Config::get() - 2014-02-28, Anderson Müller ([ebdecc7](http://github.com/bolt/bolt/commit/ebdecc7))
+ -   Set the frontend pager <ul> class to 'pagination' so it works with Foundation 5 - 2014-02-28, Gawain Lynch ([81a6fbe](http://github.com/bolt/bolt/commit/81a6fbe))
+ -  Add caching for dynamic requests - 2014-02-28, tschreiner ([85b7b6c](http://github.com/bolt/bolt/commit/85b7b6c))
+ -  Remove trailing ; to fix <= ie 8 - 2014-02-28, Marc Harding ([a17a946](http://github.com/bolt/bolt/commit/a17a946))
+ -  Fix issue with $config in paths(). - 2014-02-27, Helder Correia ([219cea9](http://github.com/bolt/bolt/commit/219cea9))
+ -  Get themes dir from config. - 2014-02-27, Helder Correia ([fd8254f](http://github.com/bolt/bolt/commit/fd8254f))
+ -  Fix some paths using relative realpaths() instead of the constants in bootstrap. - 2014-02-27, Helder Correia ([940c6c7](http://github.com/bolt/bolt/commit/940c6c7))
+ -  Merge pull request #941 from richardhinkamp/edit-extensions-config-composer - 2014-02-27, Bob den Otter ([1abfaa8](http://github.com/bolt/bolt/commit/1abfaa8))
+ -  Can edit config files for extensions in composer config dir - 2014-02-26, Richard Hinkamp ([f068d0a](http://github.com/bolt/bolt/commit/f068d0a))
+ -  Merge pull request #937 from andersonamuller/master - 2014-02-26, Bob den Otter ([0cecd86](http://github.com/bolt/bolt/commit/0cecd86))
+ -  Merge pull request #939 from richardhinkamp/sitemap-ignore-contenttype - 2014-02-26, Bob den Otter ([4ca96e1](http://github.com/bolt/bolt/commit/4ca96e1))
+ -  Merge pull request #938 from richardhinkamp/extension-config-composer - 2014-02-26, Bob den Otter ([3fdac64](http://github.com/bolt/bolt/commit/3fdac64))
+ -  Explanation that slug is used to define what to ignore - 2014-02-26, Richard Hinkamp ([2c21d3c](http://github.com/bolt/bolt/commit/2c21d3c))
+ -  Can ignore complete contenttype in sitemap - 2014-02-26, Richard Hinkamp ([aa43ad4](http://github.com/bolt/bolt/commit/aa43ad4))
+ -  When Bolt is installed with Composer, look for config in config/ExtensionName.yml so it exists in the config dir outside the Bolt dir - 2014-02-26, Richard Hinkamp ([369f0d2](http://github.com/bolt/bolt/commit/369f0d2))
+ -  Tries to make the cache directory configurable. - 2014-02-26, Anderson Müller ([0640bca](http://github.com/bolt/bolt/commit/0640bca))
+ -  Merge pull request #931 from bungcip/id-translation - 2014-02-25, Bob den Otter ([5826466](http://github.com/bolt/bolt/commit/5826466))
+ -  Merge pull request #932 from rixbeck/master - 2014-02-25, Bob den Otter ([0ce52a4](http://github.com/bolt/bolt/commit/0ce52a4))
+ -  Typo in namespace Bolt/DataCollector/BoltDataCollector.php - 2014-02-23, Rix Beck ([eeaffbf](http://github.com/bolt/bolt/commit/eeaffbf))
+ -  translate some long message - 2014-02-23, Gigih Aji Ibrahim ([311e1ff](http://github.com/bolt/bolt/commit/311e1ff))
+ -  more indonesia translation - 2014-02-23, Gigih Aji Ibrahim ([bfdd216](http://github.com/bolt/bolt/commit/bfdd216))
+ -  update to new bolt version - 2014-02-03, Gigih Aji Ibrahim ([fd928f5](http://github.com/bolt/bolt/commit/fd928f5))
+ -  intial attempt to translate bolt in bahasa indonesia. - 2013-10-25, Gigih Aji Ibrahim ([0623d53](http://github.com/bolt/bolt/commit/0623d53))
