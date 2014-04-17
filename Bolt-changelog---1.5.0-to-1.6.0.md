@@ -46,7 +46,10 @@ If you do this correctly, before the update to 1.6.0, Bolt will _not_ prompt to 
 
 Changelog
 ---------
-
+ -  (HEAD, origin/master, origin/HEAD, master) Bumping version numver to "1.6.0 beta 2" - 2014-04-17, bobdenotter ([be83cd6](http://github.com/bolt/bolt/commit/be83cd6))
+ -  Partially revert 9534de3. - 2014-04-17, bobdenotter ([637e21b](http://github.com/bolt/bolt/commit/637e21b))
+ -  Switching from "ssh" to "http" for the base-2104 submodule. See if Travis likes that better. - 2014-04-16, Bob den Otter ([9272591](http://github.com/bolt/bolt/commit/9272591))
+ -  Tweaking Travis.yml, see if it works better with submodules - 2014-04-16, Bob den Otter ([ce1d31d](http://github.com/bolt/bolt/commit/ce1d31d))
  -  (HEAD, origin/master, origin/HEAD, master) Switching from "ssh" to "http" for the base-2104 submodule. See if Travis likes that better. - 2014-04-16, Bob den Otter ([9272591](http://github.com/bolt/bolt/commit/9272591))
  -  Tweaking Travis.yml, see if it works better with submodules - 2014-04-16, Bob den Otter ([ce1d31d](http://github.com/bolt/bolt/commit/ce1d31d))
  -  Bumping version to 1.6.0 beta - 2014-04-16, Bob den Otter ([90b667f](http://github.com/bolt/bolt/commit/90b667f))
