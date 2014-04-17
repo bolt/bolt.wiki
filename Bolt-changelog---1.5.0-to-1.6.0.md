@@ -3,8 +3,8 @@ To try out Bolt 1.6.0, get it from here: http://bolt.cm/distribution. There's a 
 To update from the command line, use: 
 
 ```sh
-curl -O http://bolt.cm/distribution/bolt_1.6-beta.tgz
-tar -xzf bolt_1.6-beta.tgz
+curl -O http://bolt.cm/distribution/bolt_1.6-beta2.tgz
+tar -xzf bolt_1.6-beta2.tgz
 chmod -R 777 files/ app/database/ app/cache/ app/config/ theme/
 ```
 
