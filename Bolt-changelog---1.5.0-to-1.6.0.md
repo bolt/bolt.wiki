@@ -1,51 +1,113 @@
-To try out Bolt 1.6.0, get it from here: http://bolt.cm/distribution. There's a `.zip` and. `.tgz` available. 
-
-To update from the command line, use: 
-
-```sh
-curl -O http://bolt.cm/distribution/bolt_1.6-beta2.tgz
-tar -xzf bolt_1.6-beta2.tgz
-chmod -R 777 files/ app/database/ app/cache/ app/config/ theme/
-```
-
-There is one breaking change in Bolt 1.6, that might affect you: For contenttypes where no slug was explicitly set, Bolt used to determine the slug of that contenttype primarily by the 'title', and now we use the 'key' in the YML. This is only an issue for you, if you did NOT set your `slug:` explicitly. For example, you're fine if your contenttypes look like this: 
-
-```yml
-entries:
-    name: Entries
-    singular_name: Entry
-    slug: entries
-    fields:
-        title:
-```
-
-If you did _not_ set the slug explicitly, and the 'key' is different than a sluggified version of the 'name', you need to change this. For example, this case is not OK:
-
-```yml
-contenttype1:
-    name: Entries
-    singular_name: Entry
-    fields:
-        title:
-```
-
-In this case, you should set the `slug:` before updating, so that it matches the `name:`. Like this: 
-
-```yml
-contenttype1:
-    name: Entries
-    singular_name: Entry
-    slug: entries
-    fields:
-        title:
-```
-
-If you do this correctly, before the update to 1.6.0, Bolt will _not_ prompt to 'repair the database'. If you forget this step, Bolt might not recognize the tables as their correct names, requiring you to rename the tables manually to access your data. No data will be lost in either case, but we still feel the need to point out that you should make a backup before updating.
-
-
 
 Changelog
 ---------
+ -  (HEAD, origin/master, origin/HEAD, master) Bumping version to 1.6.0 final. - 2014-05-09, bobdenotter ([c6b11e5](http://github.com/bolt/bolt/commit/c6b11e5))
+ -  Added description for 'redirect_on_ok' option. - 2014-05-08, Bob den Otter ([536d7ef](http://github.com/bolt/bolt/commit/536d7ef))
+ -  Adding a note to permissions.yml, to point out the importance of RTFM'ing. See: #1169 - 2014-05-08, bobdenotter ([6ea843d](http://github.com/bolt/bolt/commit/6ea843d))
+ -  Bumping version number to "1.6.0 RC 4" - 2014-05-07, bobdenotter ([aade5a9](http://github.com/bolt/bolt/commit/aade5a9))
+ -  Removing some dead code. - 2014-05-07, bobdenotter ([f9aaf4c](http://github.com/bolt/bolt/commit/f9aaf4c))
+ -  git push origin masterMerge branch 'gattytto-patch-2' - 2014-05-07, bobdenotter ([cbb4f44](http://github.com/bolt/bolt/commit/cbb4f44))
+ -  (gattytto-patch-2) Merge branch 'patch-2' of github.com:gattytto/bolt into gattytto-patch-2 - 2014-05-07, bobdenotter ([dffa636](http://github.com/bolt/bolt/commit/dffa636))
+ -  Updating theme submodule - 2014-05-07, bobdenotter ([472afb2](http://github.com/bolt/bolt/commit/472afb2))
+ -  Updating submodule - 2014-05-07, bobdenotter ([aec887a](http://github.com/bolt/bolt/commit/aec887a))
+ -  Updated base-2014 submodule - 2014-05-07, bobdenotter ([e8d631a](http://github.com/bolt/bolt/commit/e8d631a))
+ -  Merge pull request #1170 from rossriley/minor-fixes - 2014-05-07, Bob den Otter ([fcaa72c](http://github.com/bolt/bolt/commit/fcaa72c))
+ -  producing // paths for thumbnails - 2014-05-07, gattytto ([619e994](http://github.com/bolt/bolt/commit/619e994))
+ -  Fix to regression of namespace case - 2014-05-07, Ross Riley ([9fd81d1](http://github.com/bolt/bolt/commit/9fd81d1))
+ -  Merge branch 'master' of github.com:bolt/bolt - 2014-05-07, bobdenotter ([216864e](http://github.com/bolt/bolt/commit/216864e))
+ -  Don't display backtrace on "Fatal error" pages, unless you're an authenticated user. See #1166. - 2014-05-07, bobdenotter ([c9e4575](http://github.com/bolt/bolt/commit/c9e4575))
+ -  Merge pull request #1167 from bacbos/master - 2014-05-07, Bob den Otter ([8aa6861](http://github.com/bolt/bolt/commit/8aa6861))
+ -  Making 'disabled users' stand out a bit better. - 2014-05-06, bobdenotter ([46d48bd](http://github.com/bolt/bolt/commit/46d48bd))
+ -  Removed redundant code - 2014-05-06, Tobias Dammers ([7717b74](http://github.com/bolt/bolt/commit/7717b74))
+ -  Expose Twig functionality more safely in content values - 2014-05-06, Tobias Dammers ([b791280](http://github.com/bolt/bolt/commit/b791280))
+ -  Disable dump() in Twig when debug = false - 2014-05-05, Tobias Dammers ([fa41aef](http://github.com/bolt/bolt/commit/fa41aef))
+ -  Ensure proper datedepublish format - 2014-05-06, Steven Wüthrich ([a8fd4e1](http://github.com/bolt/bolt/commit/a8fd4e1))
+ -  Bumping version to "1.6.0 RC 3" - 2014-05-06, bobdenotter ([93ba5d8](http://github.com/bolt/bolt/commit/93ba5d8))
+ -  Removing wrong 'template cache' option. Should fix #1147. - 2014-05-05, bobdenotter ([d8f4925](http://github.com/bolt/bolt/commit/d8f4925))
+ -  Merge pull request #1163 from bacbos/ext-MenuEditor-1.6.0 - 2014-05-05, Bob den Otter ([622c99a](http://github.com/bolt/bolt/commit/622c99a))
+ -  Set a better default date for 'datedepublish'. Fixes #1164. - 2014-05-05, bobdenotter ([b4a56f2](http://github.com/bolt/bolt/commit/b4a56f2))
+ -  Handle multiple name keys in select contenttype - 2014-05-05, Tobias Dammers ([5127408](http://github.com/bolt/bolt/commit/5127408))
+ -  Merge pull request #1165 from xiaohutai/master - 2014-05-05, Bob den Otter ([1edff02](http://github.com/bolt/bolt/commit/1edff02))
+ -  Add an extra check when `contentowner` of an record is not set. - 2014-05-05, Xiao Hu Tai ([8ddc14c](http://github.com/bolt/bolt/commit/8ddc14c))
+ -  MenuEditor extension1.6.0: searcheable contenttypes - 2014-05-03, Steven Wüthrich ([7de67d5](http://github.com/bolt/bolt/commit/7de67d5))
+ -  Merge pull request #1153 from GawainLynch/hotfix/Cron - 2014-05-03, Bob den Otter ([b8ec73d](http://github.com/bolt/bolt/commit/b8ec73d))
+ -  Merge pull request #1155 from ntomka/timthumb_patch - 2014-05-03, Bob den Otter ([d75afd2](http://github.com/bolt/bolt/commit/d75afd2))
+ -  Merge pull request #1156 from tseho/bug-twig-menu - 2014-05-03, Bob den Otter ([1ab4091](http://github.com/bolt/bolt/commit/1ab4091))
+ -  Merge pull request #1154 from tseho/bug-twig-debug - 2014-05-03, Bob den Otter ([e970257](http://github.com/bolt/bolt/commit/e970257))
+ -  Merge pull request #1160 from diggersworld/patch-1 - 2014-05-03, Bob den Otter ([4816be1](http://github.com/bolt/bolt/commit/4816be1))
+ -  Merge pull request #1161 from diggersworld/patch-2 - 2014-05-03, Bob den Otter ([f8649e7](http://github.com/bolt/bolt/commit/f8649e7))
+ -  Merge pull request #1162 from ntomka/menu_yml_patch - 2014-05-03, Bob den Otter ([70b353d](http://github.com/bolt/bolt/commit/70b353d))
+ -  Process route parameters - 2014-05-02, Tamás Nagy ([f4a6c35](http://github.com/bolt/bolt/commit/f4a6c35))
+ -  HTTPS Disqus fix - 2014-05-02, diggersworld ([a9214c5](http://github.com/bolt/bolt/commit/a9214c5))
+ -  Update _sub_editfields.twig - 2014-05-02, diggersworld ([e509099](http://github.com/bolt/bolt/commit/e509099))
+ -  Add an "allowtwig" property to content types. - 2014-05-01, Tobias Dammers ([e285a67](http://github.com/bolt/bolt/commit/e285a67))
+ -  Refactoring - 2014-05-01, Tobias Dammers ([b733d7f](http://github.com/bolt/bolt/commit/b733d7f))
+ -  Fixed an error in TwigExtension::menu() when the menu loaded from the config file is empty - 2014-04-29, Tseho ([559b617](http://github.com/bolt/bolt/commit/559b617))
+ -  Force timthumb to resize NOT_FOUND_IMAGE - 2014-04-30, Tamás Nagy ([123a254](http://github.com/bolt/bolt/commit/123a254))
+ -  (origin/feature/bower) Flipping the switch for "base-2104" as the default theme. - 2014-04-30, Bob den Otter ([a6af4f8](http://github.com/bolt/bolt/commit/a6af4f8))
+ -  Fixed the regex in hackislyParseRegexTemplates() - 2014-04-30, Tseho ([12feacc](http://github.com/bolt/bolt/commit/12feacc))
+ -  Add missing listeners for default cron events - 2014-04-30, Gawain Lynch ([c2336c9](http://github.com/bolt/bolt/commit/c2336c9))
+ -  Tabs to spcaes - 2014-04-30, Gawain Lynch ([6b6740d](http://github.com/bolt/bolt/commit/6b6740d))
+ -  Small cron fix - 2014-04-30, Gawain Lynch ([7fe89c4](http://github.com/bolt/bolt/commit/7fe89c4))
+ -  Remove the default sorting for 'pages', because it messes with the "grouping" sorting. - 2014-04-29, bobdenotter ([308f4d4](http://github.com/bolt/bolt/commit/308f4d4))
+ -  Fix bug with sorting in the backend with contenttypes that have a 'grouping' (like "chapters") - 2014-04-29, bobdenotter ([dd3de7d](http://github.com/bolt/bolt/commit/dd3de7d))
+ -  Fixed a notice in extension/menu mechanism - 2014-04-29, Tobias Dammers ([2f0b924](http://github.com/bolt/bolt/commit/2f0b924))
+ -  Merge branch 'master' of github.com:bolt/bolt - 2014-04-29, Tobias Dammers ([a2c0127](http://github.com/bolt/bolt/commit/a2c0127))
+ -  Adding \Twig_Markup() to return - 2014-04-28, Bob den Otter ([d1875b4](http://github.com/bolt/bolt/commit/d1875b4))
+ -  Fixing typo in @gawain's Socialite extension.. - 2014-04-28, Bob den Otter ([6aa402d](http://github.com/bolt/bolt/commit/6aa402d))
+ -  Merge pull request #1141 from GawainLynch/hotfix/Socialite - 2014-04-28, Bob den Otter ([9a41015](http://github.com/bolt/bolt/commit/9a41015))
+ -  Cleanup Twig return values - 2014-04-28, Gawain Lynch ([7a92b29](http://github.com/bolt/bolt/commit/7a92b29))
+ -  Add GitHub social media - 2014-04-28, Gawain Lynch ([195bd9e](http://github.com/bolt/bolt/commit/195bd9e))
+ -  Pass correct parameter to TwitterTimeline - 2014-04-28, Gawain Lynch ([8395b49](http://github.com/bolt/bolt/commit/8395b49))
+ -  Small fix for call_user_func() - 2014-04-28, Gawain Lynch ([a6ab14a](http://github.com/bolt/bolt/commit/a6ab14a))
+ -  Tweaking the new table-checker: SQLite needs a different query. - 2014-04-27, Bob den Otter ([69bfecf](http://github.com/bolt/bolt/commit/69bfecf))
+ -  Bumping version to 1.6.0 RC2 - 2014-04-27, Bob den Otter ([b2a926b](http://github.com/bolt/bolt/commit/b2a926b))
+ -  Smarter checking if tables exist. ~30% speedup for single record pages.. - 2014-04-27, Bob den Otter ([c0f1ed9](http://github.com/bolt/bolt/commit/c0f1ed9))
+ -  Fix: Config setting for 'cache templates' works properly now. #cl - 2014-04-27, Bob den Otter ([a3df8e9](http://github.com/bolt/bolt/commit/a3df8e9))
+ -  Tweakin min/max values for 'text' and 'integer' fields. - 2014-04-27, Bob den Otter ([6a100bd](http://github.com/bolt/bolt/commit/6a100bd))
+ -  Add Github extension to JavaScript pile - 2014-04-27, Gawain Lynch ([e509a80](http://github.com/bolt/bolt/commit/e509a80))
+ -  Change call_user_method to call_user_func. - 2014-04-27, Gawain Lynch ([ae2009c](http://github.com/bolt/bolt/commit/ae2009c))
+ -  Merge branch 'master' of github.com:bolt/bolt - 2014-04-26, Bob den Otter ([4018d52](http://github.com/bolt/bolt/commit/4018d52))
+ -  Adding default status to the new "current saved status" notice. - 2014-04-26, Bob den Otter ([811ac92](http://github.com/bolt/bolt/commit/811ac92))
+ -  Updating CKeditor to 4.4.0 - 2014-04-26, Bob den Otter ([14bc93c](http://github.com/bolt/bolt/commit/14bc93c))
+ -  Merge pull request #1139 from ntomka/master - 2014-04-26, Bob den Otter ([8b2f55e](http://github.com/bolt/bolt/commit/8b2f55e))
+ -  Cutover introduced bug fixes - 2014-04-26, Gawain Lynch ([392b22c](http://github.com/bolt/bolt/commit/392b22c))
+ -  Pass correct name to Twig for Buffer - 2014-04-26, Gawain Lynch ([5e4ae31](http://github.com/bolt/bolt/commit/5e4ae31))
+ -  Add Twig filesystem - 2014-04-26, Gawain Lynch ([8f7e213](http://github.com/bolt/bolt/commit/8f7e213))
+ -  Bump Socialite version - 2014-04-26, Gawain Lynch ([be5eccd](http://github.com/bolt/bolt/commit/be5eccd))
+ -  Typo and comment out some currently unused methods - 2014-04-26, Gawain Lynch ([d9138ad](http://github.com/bolt/bolt/commit/d9138ad))
+ -  Move Pinterest to Twig - 2014-04-26, Gawain Lynch ([cf7ff5a](http://github.com/bolt/bolt/commit/cf7ff5a))
+ -  Move LinkedIn to Twig - 2014-04-26, Gawain Lynch ([58e1b4c](http://github.com/bolt/bolt/commit/58e1b4c))
+ -  Move Google to Twig - 2014-04-26, Gawain Lynch ([3af3ba9](http://github.com/bolt/bolt/commit/3af3ba9))
+ -  Twitter formatting - 2014-04-26, Gawain Lynch ([404b1c0](http://github.com/bolt/bolt/commit/404b1c0))
+ -  * Move Twitter to Twig * PSR-2 cleanup * Fix some Twitter URLs - 2014-04-26, Gawain Lynch ([613ce3d](http://github.com/bolt/bolt/commit/613ce3d))
+ -  Update hungarian translations. - 2014-04-25, Tamás Nagy ([0005802](http://github.com/bolt/bolt/commit/0005802))
+ -  Added a "current (saved) status:" notification to the sidebar. #cl - 2014-04-25, bobdenotter ([4916216](http://github.com/bolt/bolt/commit/4916216))
+ -  Updating Dutch translations. - 2014-04-25, bobdenotter ([7406b5d](http://github.com/bolt/bolt/commit/7406b5d))
+ -  Localised datepickers for 'date' and 'datetime' fields. - 2014-04-25, bobdenotter ([a0105a8](http://github.com/bolt/bolt/commit/a0105a8))
+ -  Revert "Fixing stray line. See #1136" - 2014-04-25, bobdenotter ([2f7e1b9](http://github.com/bolt/bolt/commit/2f7e1b9))
+ -  Fixing stray line. See #1136 - 2014-04-25, bobdenotter ([3365801](http://github.com/bolt/bolt/commit/3365801))
+ -  Fixing trailing space in a label. - 2014-04-25, bobdenotter ([82f8f81](http://github.com/bolt/bolt/commit/82f8f81))
+ -  Updating Dutch language file. - 2014-04-25, bobdenotter ([8d76563](http://github.com/bolt/bolt/commit/8d76563))
+ -  Merge branch 'multilang' of github.com:ntomka/bolt into ntomka-multilang - 2014-04-25, bobdenotter ([3474843](http://github.com/bolt/bolt/commit/3474843))
+ -  Merge pull request #1137 from xiaohutai/master - 2014-04-25, Bob den Otter ([d5f347b](http://github.com/bolt/bolt/commit/d5f347b))
+ -  Setting $app variable to protected, which may be useful for 0c18498c - 2014-04-25, Xiao Hu Tai ([abe18f8](http://github.com/bolt/bolt/commit/abe18f8))
+ -  Bugfix in editcontent.twig - 2014-04-25, Tamás Nagy ([b6f6d3a](http://github.com/bolt/bolt/commit/b6f6d3a))
+ -  Move Facebook to Twig - 2014-04-25, Gawain Lynch ([ed30a8e](http://github.com/bolt/bolt/commit/ed30a8e))
+ -  Move Buffer to Twig - 2014-04-25, Gawain Lynch ([cb9f659](http://github.com/bolt/bolt/commit/cb9f659))
+ -  Add a default Twig template to config - 2014-04-25, Gawain Lynch ([5e77fc0](http://github.com/bolt/bolt/commit/5e77fc0))
+ -  Tabs to spaces clean up - 2014-04-25, Gawain Lynch ([52c916e](http://github.com/bolt/bolt/commit/52c916e))
+ -  use localdate instead of date in content edit - 2014-04-24, Tamás Nagy ([463cdcb](http://github.com/bolt/bolt/commit/463cdcb))
+ -  jquery-ui datepicker locales. add locale js only if locale file exists to avoid 404 errors - 2014-04-24, Tamás Nagy ([ca276af](http://github.com/bolt/bolt/commit/ca276af))
+ -  Updating base-2014 theme. - 2014-04-24, Bob den Otter ([195a037](http://github.com/bolt/bolt/commit/195a037))
+ -  add html lang attribute, so browsers can properly recognire the content's language (like google chrome and it's translator) - 2014-04-24, Tamás Nagy ([4b4cea3](http://github.com/bolt/bolt/commit/4b4cea3))
+ -  Bumping version to 1.6.0 RC - 2014-04-23, bobdenotter ([86286e1](http://github.com/bolt/bolt/commit/86286e1))
+ -  Little helper script for development purposes (serve locally) - 2014-04-23, Tobias Dammers ([0533084](http://github.com/bolt/bolt/commit/0533084))
+ -  Ignore some cruft - 2014-04-23, Tobias Dammers ([250f6e6](http://github.com/bolt/bolt/commit/250f6e6))
+ -  Fixed: main menu should reflect actual user permissions - 2014-04-22, Tobias Dammers ([2ce9cef](http://github.com/bolt/bolt/commit/2ce9cef))
+ -  Merge pull request #1127 from rarila/patch-1 - 2014-04-21, Bob den Otter ([a16a288](http://github.com/bolt/bolt/commit/a16a288))
+ -  Merge pull request #1128 from GawainLynch/hotfix/Socialite - 2014-04-21, Bob den Otter ([3096b25](http://github.com/bolt/bolt/commit/3096b25))
+ -  Adding an 'isset' for REMOTE_ADDR. - 2014-04-18, Bob den Otter ([0b20084](http://github.com/bolt/bolt/commit/0b20084))
  -  (HEAD, origin/master, origin/HEAD, master) Bumping version numver to "1.6.0 beta 2" - 2014-04-17, bobdenotter ([be83cd6](http://github.com/bolt/bolt/commit/be83cd6))
  -  Partially revert 9534de3. - 2014-04-17, bobdenotter ([637e21b](http://github.com/bolt/bolt/commit/637e21b))
  -  Switching from "ssh" to "http" for the base-2104 submodule. See if Travis likes that better. - 2014-04-16, Bob den Otter ([9272591](http://github.com/bolt/bolt/commit/9272591))
