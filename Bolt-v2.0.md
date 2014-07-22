@@ -13,13 +13,16 @@ Scheduled to go beta by the end of August 2014. Here is a current list of outsta
 
 ### Frontend Theme
 
-**Tickets to address: **
+
+**Tickets to address:**
 * https://github.com/bolt/bolt/issues/1222
 * https://github.com/bolt/bolt/issues/1319
 * https://github.com/bolt/bolt/issues/1357
 
 
 ### Refactoring
+
+
 
 **Tickets to address/discard:**
 
