@@ -76,3 +76,4 @@ Merge in as an option (for developers) the Flysystem Container that allows alter
 **Tickets:**
 
 * https://github.com/bolt/bolt/issues/1381
+* https://github.com/bolt/bolt/issues/1398
