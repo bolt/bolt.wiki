@@ -56,6 +56,7 @@ Taken primarily from: https://github.com/bolt/bolt/issues/1392.
 **Tickets to address/discard**
 
 * https://github.com/bolt/bolt/issues/1376
+* https://github.com/bolt/bolt-docs/issues/75
 
 ### Uploads
 
