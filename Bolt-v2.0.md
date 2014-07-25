@@ -79,4 +79,4 @@ Make the above configurable per-namespace as in outcome of ticket 1393 below.
 **Tickets:**
 
 * https://github.com/bolt/bolt/issues/1381
-<s>* https://github.com/bolt/bolt/issues/1398</s>
+* <s>https://github.com/bolt/bolt/issues/1398</s>
