@@ -60,11 +60,13 @@ Taken primarily from: https://github.com/bolt/bolt/issues/1392.
 
 ### Uploads
 
-Async controller needs to be converted to use namespaces/path for operations
+<s>Async controller needs to be converted to use namespaces/path for operations</s>
 
-The `files()` method in `Controllers\Backend` needs to delegate to the Upload Handler.
+<s>The `files()` method in `Controllers\Backend` needs to delegate to the Upload Handler.</s>
 
-Merge in as an option (for developers) the Flysystem Container that allows alternative upload filesystems, make this configurable per-namespace as in outcome of ticket 1393 below.
+<s>Merge in as an option (for developers) the Flysystem Container that allows alternative upload filesystems.</s> 
+
+Make the above configurable per-namespace as in outcome of ticket 1393 below.
 
 **Tickets:**
 
@@ -77,4 +79,4 @@ Merge in as an option (for developers) the Flysystem Container that allows alter
 **Tickets:**
 
 * https://github.com/bolt/bolt/issues/1381
-* https://github.com/bolt/bolt/issues/1398
+<s>* https://github.com/bolt/bolt/issues/1398</s>
