@@ -16,8 +16,8 @@ Scheduled to go beta by the end of August 2014. Here is a current list of outsta
 
 **Tickets to address:**
 * https://github.com/bolt/bolt/issues/1222
-* https://github.com/bolt/bolt/issues/1319
-* https://github.com/bolt/bolt/issues/1357
+* <s>https://github.com/bolt/bolt/issues/1319</s>
+* <s>https://github.com/bolt/bolt/issues/1357</s>
 
 
 ### Refactoring
