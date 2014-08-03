@@ -23,7 +23,15 @@ You will need a file called `composer.json` in the root of your project. This te
             "email": "info@bolt.cm",
             "homepage": "http://bolt.cm"
         }
-    ]
+    ],
+    "autoload": {
+        "files": [
+            "init.php"
+        ],
+        "psr-4": {
+            "Myextension\\": "src"
+        }
+    },
 }
 
 ``` 
@@ -50,6 +58,23 @@ Other possibilities would be: `"bolt/bolt": ">=2.3,<3.0"` or if you cannot suppo
 
 #### Authors
 This gives users of your extension some information about the author. The email and homepage can either be just your personal details or if you want to provide more indepth documentation or a support address they can point to a specific extension site.
+
+#### Autoload
+This configuration does two things, firstly you need to provide a file that initialises your extension, it's important that this file is kept as simple as possible, when it is run it will be provided with a single variable `$app` which is an instance of the running Bolt application. Here is the recommended file.
+
+```
+<?php
+use Myextension\Extension;
+
+$app['extensions']->register(new Extension());
+```
+
+Once the extension is registered, Bolt will take care of running the various hooks that you can define within your Extension class.
+
+The second option allows you to define a directory to autoload your classes from, we'd recommend you use the same setting as in the example file. `"psr-4": {"Myextension\\": "src"}` this means that all classes you store inside the `src` directory will be autoloaded correctly.
+
+Note that Bolt will only support PSR-4 autoload namespaces. For examples see here: http://www.php-fig.org/psr/psr-4/
+
 
 ### Submitting your extension
 Once you have the above file setup, make sure it is pushed up to your hosted repository then visit [xxxxxx] to register your extension or theme on the Bolt Marketplace.
