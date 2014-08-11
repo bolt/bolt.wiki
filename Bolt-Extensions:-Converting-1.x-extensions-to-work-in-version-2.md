@@ -40,3 +40,18 @@ One additional method has been added to the `BaseExtensionInterface` which you w
     }
 ```
 
+
+## 4. PSR-4 Namespaces
+
+The new marketplace will only load classes to <a href="http://www.php-fig.org/psr/psr-4/">PSR-4</a> autoload specification. If your initialization script needs to load other classes within the extension source code you will need to specify this in the composer.json file. If so your autoload section will need to look like the following:
+
+```
+"autoload": {
+    "files": [
+        "init.php"
+    ],
+    "psr-4": {
+        "Myextension\\": ""
+    }
+},
+```
