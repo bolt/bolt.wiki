@@ -55,3 +55,7 @@ The new marketplace will only load classes to <a href="http://www.php-fig.org/ps
     }
 },
 ```
+
+## 5. PSR-4 and Case Sensitivity
+
+Please also check the case-sensitivity of your class names to ensure they can be PSR-4 loaded. Previously extensions were named as lowercase `extension.php` but if you use the recommended init file above then the line `new Extension($app)` will try to load an uppercase `Extension.php` file.
