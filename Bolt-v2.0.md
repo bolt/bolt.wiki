@@ -11,7 +11,7 @@ _**Tickets to address:**_
 
 * New backend UI, using Bootstrap 3 — [#686](https://github.com/bolt/bolt/issues/686)
 
-* Tabs "add" feature suggestion — [#1115](https://github.com/bolt/bolt/issues/1115)
+* <s>Tabs "add" feature suggestion</s> — [#1115](https://github.com/bolt/bolt/issues/1115)
 
 * Backend templating — [#1173](https://github.com/bolt/bolt/issues/1173)
 
