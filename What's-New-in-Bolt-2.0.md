@@ -134,3 +134,6 @@ We decided for various reasons that the previous Timthumb library was not a good
 
 #### Windows Compatibility
 There was quite a few cases where the internals code would throw errors on Windows, mainly due to filesystem path differences. To try and make this more future proof Bolt 2.0 now uses the Pathogen library to generate paths, this means that internals developers should have a simpler API that makes it easier to write cross-platform code.
+
+#### PostgreSQL Compatibility
+There were quite a few serious bugs that prevented the 1.x versions of Bolt working smoothly on PostgreSQL systems, Bolt 2.0 includes bug fixes for these occurrences and is tested fully on PostgreSQL.
