@@ -106,7 +106,6 @@ Version 2.0 ships with a redesigned and more flexible translation system that us
         button:
             more: "mehr Aktivitäten"
         by: "von"
-        fixme: "Korrigiere mich"
         headline: "Letzte Aktivitäten"
         logged-in: "angemeldet"
         logged-out: "abgemeldet"
@@ -117,7 +116,7 @@ Version 2.0 ships with a redesigned and more flexible translation system that us
             add: "Benutzer anlegen"
 
 #### Coming soon language switching on a per-user basis
-This new system is an important step towards providing language switching on a per user rather than a per-site basis.
+This new system is an important step towards providing language switching on the admin interface on a per user rather than a per-site basis.
 
 
 ## Filesystem Flexibility
