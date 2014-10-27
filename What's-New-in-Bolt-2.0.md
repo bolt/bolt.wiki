@@ -9,7 +9,9 @@ The admin theme, based on Bootstrap 3 has been redesigned and rebuilt from the g
 ![](https://www.dropbox.com/s/3h3j9auvrsv7tw3/Screenshot%202014-10-27%2014.05.03.png?dl=1)
 
 **Responsive View**
-![](https://www.dropbox.com/s/6jhbim3ukky7i7x/Screenshot%202014-10-27%2014.05.30.png?dl=1)![](https://www.dropbox.com/s/wbwnl6z24z0oty7/Screenshot%202014-10-27%2014.05.38.png?dl=1)
+
+![](https://www.dropbox.com/s/6jhbim3ukky7i7x/Screenshot%202014-10-27%2014.05.30.png?dl=1)
+![](https://www.dropbox.com/s/wbwnl6z24z0oty7/Screenshot%202014-10-27%2014.05.38.png?dl=1)
 
 
 The new navigation makes it even faster to navigate around the system and a new search system makes it easier to find whatever content, setting or file you need.
