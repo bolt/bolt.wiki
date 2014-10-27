@@ -124,6 +124,10 @@ We're embarrassed to say that despite best intentions the 1.x series of Bolt sti
 
 We've also taken the opportunity to upgrade Bolt's internals to move from PSR-0 to PSR-4 which has resulted in a simpler layout for the internals code.
 
+#### PSR-2 Coding Standards
+
+We've implemented Codesniffer rules on all build tests and have been working hard at ensuring all code conforms to PSR-2 standards. Also we're working towards zero technical debt on Sensio Insight, here's the [latest analysis](https://insight.sensiolabs.com/projects/4d1713e3-be44-4c2e-ad92-35f65eee6bd5/analyses/25). 
+
 ## Overhaul of Translations
 Version 2.0 ships with a redesigned and more flexible translation system that uses simpler keys rather than English messages as the foundation for translation files, this also allows translations to follow a modular design and in turn will allow them to be extended ore easily. Here's a sample from the new German translation:
 
