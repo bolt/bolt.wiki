@@ -193,4 +193,4 @@ There was quite a few cases where the internals code would throw errors on Windo
 There were quite a few serious bugs that prevented the 1.x versions of Bolt working smoothly on PostgreSQL systems, Bolt 2.0 includes bug fixes for these occurrences and is tested fully on PostgreSQL.
 
 #### #1555
-Sometimes every community has to work through its very own eternal September moment. 1555 was the key turning point for what would become Bolt 2.0 and proved that despite the high risks, the core team won't shirk the responsibility of merging in ground breaking work.
+Sometimes every community has to work through its very own eternal September moment. [1555](https://github.com/bolt/bolt/pull/1555) was the key turning point for what would become Bolt 2.0 and proved that despite the high risks, the core team won't shirk the responsibility of merging in ground breaking work.
