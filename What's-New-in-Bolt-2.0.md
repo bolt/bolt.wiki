@@ -98,6 +98,28 @@ We're embarrassed to say that despite best intentions the 1.x series of Bolt sti
 
 We've also taken the opportunity to upgrade Bolt's internals to move from PSR-0 to PSR-4 which has resulted in a simpler layout for the internals code.
 
+## Overhaul of Translations
+Version 2.0 ships with a redesigned and more flexible translation system that uses simpler keys rather than English messages as the foundation for translation files, this also allows translations to follow a modular design and in turn will allow them to be extended ore easily. Here's a sample from the new German translation:
+
+    panel:
+    latest-activity:
+        button:
+            more: "mehr Aktivitäten"
+        by: "von"
+        fixme: "Korrigiere mich"
+        headline: "Letzte Aktivitäten"
+        logged-in: "angemeldet"
+        logged-out: "abgemeldet"
+        saved: "Gespeichert"
+        unknown: "unbekannt"
+    user-actions:
+        button:
+            add: "Benutzer anlegen"
+
+#### Coming soon language switching on a per-user basis
+This new system is an important step towards providing language switching on a per user rather than a per-site basis.
+
+
 ## Filesystem Flexibility
 
 Uploading files to an old-fashioned filesystem is great but a modern web app may need many more options. To enable this the new version of Bolt ships with an all-new file management system that provides support for both local filesystems as well as:
