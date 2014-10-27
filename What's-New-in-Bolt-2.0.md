@@ -73,7 +73,7 @@ To add Bolt to an existing project you can simply run `composer require bolt/bol
 We've also provided a new one-command install which will take care of downloading, and configuring a basic Bolt installation. Just run `composer create-project bolt/composer-install <MYPROJECT> --prefer-dist` from the command line, replacing <MYPROJECT> with the name of your new Bolt project.
 
 #### Mounting Bolt on an existing Application
-A lot of work has been done on the internals of Bolt which allow it now to run as a self-contained `HTTPKernelInterface` application without interfering with any of the global namespace or constants. So if you use StackPHP (or similar) you can mount Bolt onto a url prefix as simply as this:
+A lot of work has been done on the internals of Bolt which allow it now to run as a self-contained `HTTPKernelInterface` application without interfering with any of the global namespace or constants. So if you use [StackPHP](http://stackphp.com) (or similar) you can mount Bolt onto a url prefix as simply as this:
 
     $map = [
         "/another" => new AnotherApplication(),
@@ -84,7 +84,7 @@ A lot of work has been done on the internals of Bolt which allow it now to run a
         ->resolve($app);
     Stack\run($app);
 
-This means that you can for instance use Bolt to manage one specific part of a larger application set.
+This means that you can, for instance, use Bolt to manage one specific part of a larger application set.
 
 #### Customising Directories
 One of the most frequent requests we got on the installation side was that it's not really best practice to install an entire web app inside a public directory. Whilst we wanted Bolt to be simple for users on shared hosting plans to use we can now provide the flexibility for more advanced deployment customisation.
