@@ -3,7 +3,7 @@ The beginnings of Bolt version 2.0 stretch back to late 2013 when work first sta
 
 ## The Administration Interface
 
-The admin theme has been redesigned and rebuilt from the ground up to be faster, more flexible and responsive for multiple devices and screen sizes. [screenshot]
+The admin theme, based on Bootstrap 3 has been redesigned and rebuilt from the ground up to be faster, more flexible and responsive for multiple devices and screen sizes. [screenshot]
 
 The new navigation makes it even faster to navigate around the system and a new search system makes it easier to find whatever content, setting or file you need. [screenshot]
 
