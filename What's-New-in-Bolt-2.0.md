@@ -42,6 +42,9 @@ An improvement for contributors to Bolt, there is now a Grunt powered compile pr
 #### Multiple Image Upload
 A small but important new feature, upload buttons across Bolt now support adding multiple files.
 
+#### New Languages
+Bolt's admin interface is now available in 15 languages with support for English, Czech, German, Greek, Spanish, Finnish, French, Hungarian, Indonesian, Italian, Japanese, Norwegian, Dutch, Portugese and Russian.
+
 ## Bolt Extensions
 
 Another of the major new features for Bolt 2.0 is the Extensions Marketplace. We've used the tried and tested Composer packaging system to make Bolt much more extensible as well as providing developers with a familiar way to create and deploy packages. You can browse the available extensions at http://extensions.bolt.cm, there's already well over 50 available and this will grow with more contributions from the wider community.
