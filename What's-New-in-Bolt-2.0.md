@@ -163,6 +163,9 @@ We decided for various reasons that the previous Timthumb library was not a good
 2. There's a well defined `ResizeInterface` that means extension writers can easily write drop-in replacements if more advanced functionality is required.
 3. Developers can replace the response object by overwriting `$app['thumbnails.response']` this allows youto customise various response headers if you need more or less aggressive caching.
 
+#### Improved Flexibility of Content Fields
+This is another improvement that is designed to make life easier for extension developers. Available field types (eg html,text, integer) are now managed via a FieldManager class and all comply with a new FieldInterface. This means that adding a new field to the available options is as simple as creating a class that conforms to the interface and adding it to the manager. For an example of how simple this now is, see the docs at: https://docs.bolt.cm/v20/extensions-customfields
+
 #### Windows Compatibility
 There was quite a few cases where the internals code would throw errors on Windows, mainly due to filesystem path differences. To try and make this more future proof Bolt 2.0 now uses the Pathogen library to generate paths, this means that internals developers should have a simpler API that makes it easier to write cross-platform code.
 
