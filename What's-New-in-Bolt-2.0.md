@@ -131,3 +131,6 @@ We decided for various reasons that the previous Timthumb library was not a good
 1. Paths can be customised by extending or overwriting $app['thumbnails.paths']
 2. There's a well defined `ResizeInterface` that means extension writers can easily write drop-in replacements if more advanced functionality is required.
 3. Developers can replace the response object by overwriting `$app['thumbnails.response']` this allows youto customise various response headers if you need more or less aggressive caching.
+
+#### Windows Compatibility
+There was quite a few cases where the internals code would throw errors on Windows, mainly due to filesystem path differences. To try and make this more future proof Bolt 2.0 now uses the Pathogen library to generate paths, this means that internals developers should have a simpler API that makes it easier to write cross-platform code.
