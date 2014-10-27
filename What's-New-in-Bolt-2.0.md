@@ -35,6 +35,10 @@ Within the `contenttypes.yml` file you can optionally add a group to each field,
 
 ![](https://cloud.githubusercontent.com/assets/6233822/3931274/fe4e7980-2454-11e4-82f8-69339b4b9d21.png  )
 
+#### Improved, modular JavaScript
+
+An improvement for contributors to Bolt, there is now a Grunt powered compile process for the JavaScript components and this has allowed the functionality to be neatly separated into smaller module files away from the previous monolithic `bolt.js` file. 
+
 ## Bolt Extensions
 
 Another of the major new features for Bolt 2.0 is the Extensions Marketplace. We've used the tried and tested Composer packaging system to make Bolt much more extensible as well as providing developers with a familiar way to create and deploy packages. You can browse the available extensions at http://extensions.bolt.cm, there's already well over 50 available and this will grow with more contributions from the wider community.
