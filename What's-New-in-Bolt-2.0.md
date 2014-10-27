@@ -43,6 +43,9 @@ An improvement for contributors to Bolt, there is now a Grunt powered compile pr
 
 Another of the major new features for Bolt 2.0 is the Extensions Marketplace. We've used the tried and tested Composer packaging system to make Bolt much more extensible as well as providing developers with a familiar way to create and deploy packages. You can browse the available extensions at http://extensions.bolt.cm, there's already well over 50 available and this will grow with more contributions from the wider community.
 
+#### All Bundled Extensions Converted
+If you've used the 1.x releases of Bolt you may well have used some of the bundled extensions. In designing and building the new system all 28 of the extensions bundled with Bolt 1.6 have now been ported to the new platform and are available to install with Bolt version 2.0.
+
 ## Installation Flexibility
 
 Until recently it was very easy to setup and install Bolt using the traditional distribution download but we recognise that users will want to use Bolt in much more varied applications and will also want more flexibility over deployment. Here's some of the things that are now possible.
