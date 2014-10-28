@@ -1,24 +1,22 @@
 
-
 Bolt 2.0 "Beta 2" 
 -----------------
 
 Work in progress. Notable changes: 
 
 - Ongoing fixes to the 'Translation' module (for the backend): extra labels, updated translations, code cleanup
-- Ongoing fixes to the 'Paths' module (for the backend): extra labels, updated translations, code cleanup
+- Ongoing fixes to the 'Paths' module (for the backend): Fixed some missing paths and edge-cases.
 - installing "Extensions" works much better on Windows servers now.
 - Refactor: Translating using `__( )` has been moved to it's own class
 - Refactor: Refactored `lib.php` into a proper class.
-- Usage of 'icons' in various .yml files has been tweaked to make them futureproof. 
-- In Bolt2, theme does not copy config.yml.dist to config.yml anymore  bug
-Stack upload button does not work  Blocking release bug
-- Error in date and datetime fields  bug
-templateselect does work in the latest built
-- [Insight] Version of dependencies should be fixed - in composer.json, line 0 
+- Usage of 'icons' in various `.yml` files has been tweaked to make them futureproof. 
+- Installing a theme copies `config.yml.dist` to `config.yml` in the new folder now.
+- Stack upload button does not work  Blocking release bug
+- Error in 'date' and 'datetime' fields fixed. Datepicker works correctly for a wider range of languages now.
+- The "templateselect" in records does work now in the latest build. 
+- Cleanup a lot of issues in the code, as reported by [Sensiolabs Insight](https://insight.sensiolabs.com/projects/4d1713e3-be44-4c2e-ad92-35f65eee6bd5)
 - CSS / HTML fixes in 'users' and 'edit file' screens
 - fix to filesystem locations for asset installer  
-- Datepicker works correctly for a wider range of languages now
 - Jumping to "current status" from Edit Record screen works correctly now.
 
 Bolt 2.0 "Beta Boltcamp" 
