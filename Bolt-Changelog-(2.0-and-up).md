@@ -1,7 +1,9 @@
 
 
+Bolt 2.0 "Beta 2" 
+-----------------
 
-
+Work in progress. Notable changes: 
 
 - Ongoing fixes to the 'Translation' module (for the backend): extra labels, updated translations, code cleanup
 - Ongoing fixes to the 'Paths' module (for the backend): extra labels, updated translations, code cleanup
@@ -22,8 +24,6 @@ templateselect does work in the latest built
 Bolt 2.0 "Beta Boltcamp" 
 ------------------------
 
-Released 2014-10-19.
-
-Notable changes: 
+Released 2014-10-19. Notable changes: 
 
 - Everything[.](http://sandvoxxcheap.com/wp-content/uploads/2014/07/ZPWb7iM.gif) 
