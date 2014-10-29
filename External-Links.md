@@ -19,6 +19,9 @@ This table shows an overview of relevant links to the projects of our friends, b
 | [Concrete5](http://www.concrete5.org/) | [docs](http://www.concrete5.org/documentation) | [repo](https://github.com/concrete5/concrete5) | - | - | - |
 | [Perch](http://grabaperch.com/) | [docs](http://docs.grabaperch.com/) | - | - | - | - |
 | [ghost](http://ghost.org) | [docs](http://support.ghost.org/getting-started/) | [repo](https://github.com/tryghost/Ghost) | - | - | - |
+| [Kirby](http://getkirby.com/) | [docs](http://getkirby.com/docs) | [repo]() | - | - | - |
+| [SilverStripe](http://silverstripe.org/) | [docs](http://doc.silverstripe.org/framework/en/) | [repo](https://github.com/silverstripe/silverstripe-cms) | - | - | - |
+| [MODX](http://modx.com/) | [docs](http://rtfm.modx.com/) | [repo](https://github.com/modxcms/revolution) | - | - | - |
 | [name]() | [docs]() | [repo]() | - | - | - |
 
 
@@ -28,7 +31,7 @@ Other stuff to look at:
 |-------------|------|------|---------|-------|
 | [Laravel](http://laravel.com/) | [docs](http://laravel.com/docs/4.2) | [repo](https://github.com/laravel/laravel) | - | - | - |
 | [Redbooth](https://redbooth.com/) |- | - | - | - | - |
-| [Slim]() | [docs](http://docs.slimframework.com/) | [repo](https://github.com/codeguy/Slim) | - | - | - |
+| [Slim](http://www.slimframework.com/) | [docs](http://docs.slimframework.com/) | [repo](https://github.com/codeguy/Slim) | - | - | - |
 | [name]() | [docs]() | [repo]() | - | - | - |
 
 
