@@ -22,6 +22,7 @@ This table shows an overview of relevant links to the projects of our friends, b
 | [Kirby](http://getkirby.com/) | [docs](http://getkirby.com/docs) | [repo](https://github.com/getkirby/starterkit) | - | - | - |
 | [SilverStripe](http://silverstripe.org/) | [docs](http://doc.silverstripe.org/framework/en/) | [repo](https://github.com/silverstripe/silverstripe-cms) | - | - | - |
 | [MODX](http://modx.com/) | [docs](http://rtfm.modx.com/) | [repo](https://github.com/modxcms/revolution) | - | - | - |
+| [Wardrobe CMS](http://wardrobecms.com/) | - | [repo](https://github.com/wardrobecms/wardrobe) | - | - | - |
 | [name]() | [docs]() | [repo]() | - | - | - |
 
 
