@@ -8,7 +8,7 @@ This table shows an overview of relevant links to the projects of our friends, b
 | [Wordpress](http://wordpress.org) | [docs](http://codex.wordpress.org/) | [repo](https://github.com/WordPress/WordPress) | - | - | - |
 | [Statamic](http://www.statamic.com/) | [docs](http://www.statamic.com/learn) | [repo](https://github.com/statamic) | - | [cheatsheet](http://statamic.github.io/statamic-cheat-sheet/) |
 | [Craft](https://buildwithcraft.com/) | [docs](https://buildwithcraft.com/docs/introduction) | [repo](https://github.com/pixelandtonic) | - | - | - |
-| [Pagekit](http://pagekit.com/) | [docs](http://pagekit.com/docs/quickstart) | [repo](https://github.com/pagekit) | - | - | - |
+| [Pagekit](http://pagekit.com/) | [docs](http://pagekit.com/docs/quickstart) | [repo](https://github.com/pagekit/pagekit) | - | - | - |
 | [October](https://octobercms.com/) | [docs](https://octobercms.com/docs/cms/themes) | [repo](https://github.com/octobercms/october) | - | - | - |
 | [Processwire](https://processwire.com/) | [docs](https://processwire.com/docs/) | [repo](https://github.com/ryancramerdesign/ProcessWire) | - | - | - |
 | [Anchor](http://anchorcms.com/) | [docs](http://anchorcms.com/docs) | [repo](https://github.com/anchorcms/anchor-cms) | - | - | - |
