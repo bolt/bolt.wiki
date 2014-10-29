@@ -37,5 +37,11 @@ Other stuff to look at:
 | [name]() | [docs]() | [repo]() | - | - | - |
 
 
-http://emberjs.com/guides/components/defining-a-component/
-http://meteor.com
+ - http://emberjs.com/guides/components/defining-a-component/
+ - http://meteor.com
+ - http://joomla.org
+ - http://www.magnolia-cms.com/
+ - http://koken.me/
+ - http://wagtail.io/
+ - http://www.orocrm.com/
+ - http://sylius.org
