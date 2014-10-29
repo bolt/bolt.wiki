@@ -23,6 +23,7 @@ This table shows an overview of relevant links to the projects of our friends, b
 | [SilverStripe](http://silverstripe.org/) | [docs](http://doc.silverstripe.org/framework/en/) | [repo](https://github.com/silverstripe/silverstripe-cms) | - | - | - |
 | [MODX](http://modx.com/) | [docs](http://rtfm.modx.com/) | [repo](https://github.com/modxcms/revolution) | - | - | - |
 | [Wardrobe CMS](http://wardrobecms.com/) | - | [repo](https://github.com/wardrobecms/wardrobe) | - | - | - |
+| [Pico](http://picocms.org/) | [docs](http://picocms.org/docs.html) | [repo](https://github.com/picocms/Pico) | - | - | - |
 | [name]() | [docs]() | [repo]() | - | - | - |
 
 
