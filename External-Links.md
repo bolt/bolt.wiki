@@ -32,3 +32,5 @@ Other stuff to look at:
 | [name]() | [docs]() | [repo]() | - | - | - |
 
 
+http://emberjs.com/guides/components/defining-a-component/
+http://meteor.com
