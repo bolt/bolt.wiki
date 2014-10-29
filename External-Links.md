@@ -45,3 +45,4 @@ Other stuff to look at:
  - http://wagtail.io/
  - http://www.orocrm.com/
  - http://sylius.org
+ - https://www.django-cms.org/en/
