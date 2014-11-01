@@ -46,3 +46,4 @@ Other stuff to look at:
  - http://www.orocrm.com/
  - http://sylius.org
  - https://www.django-cms.org/en/
+ - http://beautifulopen.com/ (Nicely designed open source websites)
