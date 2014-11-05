@@ -129,7 +129,7 @@ We've also taken the opportunity to upgrade Bolt's internals to move from PSR-0 
 We've implemented Codesniffer rules on all build tests and have been working hard at ensuring all code conforms to PSR-2 standards. Also we're working towards zero technical debt on Sensio Insight, here's the [latest analysis](https://insight.sensiolabs.com/projects/4d1713e3-be44-4c2e-ad92-35f65eee6bd5/analyses/28). 
 
 ## Overhaul of Translations
-Version 2.0 ships with a redesigned and more flexible translation system that uses simpler keys rather than English messages as the foundation for translation files, this also allows translations to follow a modular design and in turn will allow them to be extended ore easily. Here's a sample from the new German translation:
+Version 2.0 ships with a redesigned and more flexible translation system that uses simpler keys rather than English messages as the foundation for translation files, this also allows translations to follow a modular design and in turn will allow them to be extended more easily. Here's a sample from the new German translation:
 
     panel:
     latest-activity:
@@ -179,7 +179,7 @@ Another useful new feature means that you can specify different upload directori
 #### New thumbnail library
 We decided for various reasons that the previous Timthumb library was not a good fit for Bolt, we needed something that could mount onto the existing Silex App and also be much more extensible for developers. So Bolt 2.0 ships with a new thumbnail package bolt/thumbs which is feature compatible with the old system but offers the following improvements.
 
-1. Paths can be customised by extending or overwriting $app['thumbnails.paths']
+1. Paths can be customised by extending or overwriting `$app['thumbnails.paths']`.
 2. There's a well defined `ResizeInterface` that means extension writers can easily write drop-in replacements if more advanced functionality is required.
 3. Developers can replace the response object by overwriting `$app['thumbnails.response']` this allows youto customise various response headers if you need more or less aggressive caching.
 
