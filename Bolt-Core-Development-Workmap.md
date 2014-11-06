@@ -1,6 +1,6 @@
 ## Introduction
 
-This page is intended to give an overview of who is working on what.
+This page is intended to give an overview of who is working on what for **larger** efforts, small bug fixing is not relevant to this list.
 
 If you wish to assist with a particular activity, please contact the listed contributor and coordinate with them.
 
