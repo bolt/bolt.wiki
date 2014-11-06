@@ -7,7 +7,8 @@ If you wish to assist with a particular activity, please contact the listed cont
 ## Roster
 
 | Activity | Contributor(s) Handle | Repo Branch | Tracking Issue |
--------|-----------------------|-------------|----------------|
-| Locale | @rarila | [develop](https://github.com/rarila/bolt/tree/develop) | [#2106](https://github.com/bolt/bolt/issues/2106) |
+|-------|-----------------------|-------------|----------------|
+| ORM | @rossriley | | |
+| Locale | @rarila | [translation](https://github.com/rarila/bolt/tree/develop) | [#2106](https://github.com/bolt/bolt/issues/2106) |
 | Translation | @rarila @GawainLynch | [translation](https://github.com/rarila/bolt/tree/translation) | [#2106](https://github.com/bolt/bolt/issues/2106) |
 | Logging | @GawainLynch | [feature/logging](https://github.com/GawainLynch/bolt/tree/feature/logging) | [#693](https://github.com/bolt/bolt/issues/693) |
