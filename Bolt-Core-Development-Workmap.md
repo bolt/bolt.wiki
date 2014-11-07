@@ -16,4 +16,4 @@ If you wish to assist with a particular activity, please contact the listed cont
 | Dispatchers & listeners | @GawainLynch | | [#1914](https://github.com/bolt/bolt/issues/1914) |
 | Backend Widgets | @GawainLynch | | [#1004](https://github.com/bolt/bolt/issues/1004) |
 | Storage/Content Unit Tests | @rossriley | | [#687](https://github.com/bolt/bolt/issues/687) |
-| Storage/Content Refactor | @rossriley | | [#687](https://github.com/bolt/bolt/issues/687) |
+| Storage/Content Refactor | @rossriley | | [#687](https://github.com/bolt/bolt/issues/687)[#1454](https://github.com/bolt/bolt/issues/1454) |
