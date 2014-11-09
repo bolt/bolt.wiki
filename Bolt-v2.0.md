@@ -7,9 +7,9 @@ Scheduled to go beta by the end of August 2014. Here is a current list of outsta
 
 _**Tickets to address:**_
 
-* Using twig {% extends %} — [#302](https://github.com/bolt/bolt/issues/302)
+* <s>Using twig {% extends %}</s> — [#302](https://github.com/bolt/bolt/issues/302)
 
-* New backend UI, using Bootstrap 3 — [#686](https://github.com/bolt/bolt/issues/686)
+* <s>New backend UI, using Bootstrap 3</s> — [#686](https://github.com/bolt/bolt/issues/686)
 
 * <s>Tabs "add" feature suggestion</s> — [#1115](https://github.com/bolt/bolt/issues/1115)
 
@@ -20,7 +20,7 @@ _**Tickets to address:**_
 
 _**Tickets to address:**_
 
-* Accessing taxonomy contents in templates — [#1222](https://github.com/bolt/bolt/issues/1222)
+* <s>Accessing taxonomy contents in templates</s> — [#1222](https://github.com/bolt/bolt/issues/1222)
 
 * <s>Moving theme2014 into the repo</s> — [#1319](https://github.com/bolt/bolt/issues/1319)
 
@@ -37,9 +37,9 @@ _**Tickets to address/discard:**_
 
 * Refactor Content object — [#691](https://github.com/bolt/bolt/issues/691)
 
-* The "preview" of the slug doesn't yet handle slugs that aren't based on title-like fields properly — [#567](https://github.com/bolt/bolt/issues/567)
+* <s>The "preview" of the slug doesn't yet handle slugs that aren't based on title-like fields properly</s> — [#567](https://github.com/bolt/bolt/issues/567)
 
-* routing.yml breaks sitemap.xml requests — [#841](https://github.com/bolt/bolt/issues/841)
+* <s>routing.yml breaks sitemap.xml requests</s> — [#841](https://github.com/bolt/bolt/issues/841)
 
 ### Extension Marketplace
 
@@ -61,13 +61,13 @@ Taken primarily from: https://github.com/bolt/bolt/issues/1392.
 
 _**Tickets to address/discard:**_
 
-* Create a "marketplace" of some sorts to keep a list of available extensions — [#689](https://github.com/bolt/bolt/issues/689)
+* <s>Create a "marketplace" of some sorts to keep a list of available extensions</s> — [#689](https://github.com/bolt/bolt/issues/689)
 
-* Installation / updating of extensions. — [#688](https://github.com/bolt/bolt/issues/688)
+* <s>Installation / updating of extensions.</s> — [#688](https://github.com/bolt/bolt/issues/688)
 
-* Bolt fails to automatically enable extensions with the default permissions — [#832](https://github.com/bolt/bolt/issues/832)
+* <s>Bolt fails to automatically enable extensions with the default permissions</s> — [#832](https://github.com/bolt/bolt/issues/832)
 
-* It should be possible for extensions to add 'nut' commands — [#851](https://github.com/bolt/bolt/issues/851)
+* <s>It should be possible for extensions to add 'nut' commands</s> — [#851](https://github.com/bolt/bolt/issues/851)
 
 
 ### Bolt.cm / Docs
