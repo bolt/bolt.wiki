@@ -10,7 +10,7 @@ If you wish to assist with a particular activity, please contact the listed cont
 |-------|-----------------------|-------------|----------------|
 | ORM | @rossriley | | [#817](https://github.com/bolt/bolt/issues/817) |
 | Locale | @rarila | [translation](https://github.com/rarila/bolt/tree/develop) | [#2106](https://github.com/bolt/bolt/issues/2106) |
-| Translation | @rarila @GawainLynch | [translation](https://github.com/rarila/bolt/tree/translation) | [#2106](https://github.com/bolt/bolt/issues/2106) |
+| Translation | @rarila | [translation](https://github.com/rarila/bolt/tree/translation) | [#2106](https://github.com/bolt/bolt/issues/2106) |
 | Date DB Handling | @rarila |  |  |
 | Logging | @GawainLynch | [feature/logging](https://github.com/GawainLynch/bolt/tree/feature/logging) | [#693](https://github.com/bolt/bolt/issues/693) |
 | Dispatchers & listeners | @GawainLynch | | [#1914](https://github.com/bolt/bolt/issues/1914) |
