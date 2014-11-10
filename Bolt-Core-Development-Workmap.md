@@ -14,6 +14,6 @@ If you wish to assist with a particular activity, please contact the listed cont
 | Date DB Handling | @rarila |  |  |
 | Logging | @GawainLynch | [feature/logging](https://github.com/GawainLynch/bolt/tree/feature/logging) | [#693](https://github.com/bolt/bolt/issues/693) |
 | Dispatchers & listeners | @GawainLynch | | [#1914](https://github.com/bolt/bolt/issues/1914) |
-| Backend Widgets | @GawainLynch | | [#1004](https://github.com/bolt/bolt/issues/1004) |
+| Backend Widgets | @GawainLynch @silentworks | | [#1004](https://github.com/bolt/bolt/issues/1004) |
 | Storage/Content Unit Tests | @rossriley | | [#687](https://github.com/bolt/bolt/issues/687) |
 | Storage/Content Refactor | @rossriley | | [#687](https://github.com/bolt/bolt/issues/687)[#1454](https://github.com/bolt/bolt/issues/1454) |
