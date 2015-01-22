@@ -17,3 +17,11 @@ If you wish to assist with a particular activity, please contact the listed cont
 | Backend Widgets | @GawainLynch @silentworks | | [#1004](https://github.com/bolt/bolt/issues/1004) |
 | Storage/Content Unit Tests | @rossriley | [test-improvements](https://github.com/rossriley/bolt/compare/test-improvements) | [#687](https://github.com/bolt/bolt/issues/687) |
 | Storage/Content Refactor | @rossriley | | [#687](https://github.com/bolt/bolt/issues/687)[#1454](https://github.com/bolt/bolt/issues/1454) |
+
+## Active Canary Branches
+
+|GitHub User | Feature | Fork & Branch | Status|
+|------------|---------|------|--------|-------|
+| @rossriley | Tests   | `https://github.com/rossriley/bolt test-improvements` | Baking |
+| @CarsonF   | Config refactor | `https://github.com/gmo/bolt refactor-config` | Baking |
+| @GawainLynch | Extend's Composer | `https://github.com/GawainLynch/bolt feature/composer-api` | Baking |
