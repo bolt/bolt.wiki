@@ -1,5 +1,9 @@
 Welcome to the bolt wiki!
 
+* In Progress
+
+  * [[Bolt-Core-Development-Workmap]]
+
 * i18n
   * [[Adding a translation]]
   * [[bolt i18n proposal]]
