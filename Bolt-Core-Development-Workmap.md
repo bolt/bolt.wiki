@@ -23,6 +23,8 @@ If you wish to assist with a particular activity, please contact the listed cont
 |GitHub User | Feature | Fork & Branch | Status|
 |------------|---------|------|--------|-------|
 | @rossriley | Tests   | `https://github.com/rossriley/bolt test-improvements` | Baking |
+| @GawainLynch | Extend's Composer | `https://github.com/GawainLynch/bolt feature/composer-api` | Baking |
+| @GawainLynch | Monolog | `https://github.com/GawainLynch/bolt feature/monolog` | PR |
 | @CarsonF   | Config refactor | `https://github.com/gmo/bolt refactor-config` | Baking |
 | @CarsonF   | Nut Service Provider | `https://github.com/gmo/bolt feature/nut-service-provider` | Baking |
-| @GawainLynch | Extend's Composer | `https://github.com/GawainLynch/bolt feature/composer-api` | Baking |
+| @carsonF   | Database Clusters  | `https://github.com/gmo/bolt feature/master-slave-db` | PR |
