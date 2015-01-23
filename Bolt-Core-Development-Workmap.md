@@ -26,6 +26,6 @@ If you wish to assist with a particular activity, please contact the listed cont
 | @rossriley | Extension Repo as Service   | `https://github.com/rossriley/bolt feature/extension-repo-as-service` | Baking | Extend's Composer |
 | @GawainLynch | Extend's Composer | `https://github.com/GawainLynch/bolt feature/composer-api` | Baking ||
 | @GawainLynch | Monolog | `https://github.com/GawainLynch/bolt feature/monolog` | PR | Tests |
-| @CarsonF   | Config refactor | `https://github.com/gmo/bolt refactor-config` | Baking ||
+| @CarsonF   | Config refactor | `https://github.com/gmo/bolt feature/refactor-config` | Baking ||
 | @CarsonF   | Nut Service Provider | `https://github.com/gmo/bolt feature/nut-service-provider` | Baking ||
 | @carsonF   | Database Clusters  | `https://github.com/gmo/bolt feature/master-slave-db` | PR ||
