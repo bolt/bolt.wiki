@@ -23,6 +23,7 @@ If you wish to assist with a particular activity, please contact the listed cont
 |GitHub User | Feature | Fork & Branch | Status|
 |------------|---------|------|--------|-------|
 | @rossriley | Tests   | `https://github.com/rossriley/bolt test-improvements` | Baking |
+| @rossriley | Extension Repo as Service   | `https://github.com/rossriley/bolt feature/extension-repo-as-service` | Baking |
 | @GawainLynch | Extend's Composer | `https://github.com/GawainLynch/bolt feature/composer-api` | Baking |
 | @GawainLynch | Monolog | `https://github.com/GawainLynch/bolt feature/monolog` | PR |
 | @CarsonF   | Config refactor | `https://github.com/gmo/bolt refactor-config` | Baking |
