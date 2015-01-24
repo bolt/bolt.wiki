@@ -28,4 +28,4 @@ If you wish to assist with a particular activity, please contact the listed cont
 | @GawainLynch | Monolog | `https://github.com/GawainLynch/bolt feature/monolog` | PR | Tests |
 | @CarsonF   | Config refactor | `https://github.com/gmo/bolt feature/refactor-config` | Baking ||
 | @CarsonF   | Nut Service Provider | `https://github.com/gmo/bolt feature/nut-service-provider` | Baking ||
-| @carsonF   | Database Clusters  | `https://github.com/gmo/bolt feature/master-slave-db` | PR ||
+| @CarsonF   | Database Clusters  | `https://github.com/gmo/bolt feature/master-slave-db` | PR ||
