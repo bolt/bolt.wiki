@@ -3,6 +3,7 @@ Welcome to the bolt wiki!
 * In Progress
 
   * [[Bolt-Core-Development-Workmap]]
+  * [[Bolt-2.2-Refactoring]]
 
 * i18n
   * [[Adding a translation]]
