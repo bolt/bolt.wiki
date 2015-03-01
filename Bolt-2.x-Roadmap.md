@@ -1,4 +1,5 @@
 **THIS IS CURRENTLY A DRAFT PAGE FOR EXAMPLE AND DISCUSSION**
+
 [RFC is here](https://github.com/bolt/bolt/issues/2985)
 
 # Bolt 2.2
