@@ -1,5 +1,5 @@
-Ross Riley
-
 Carson Full
+* TaxonomyType object 
+* ContentType object
 
-Gawain Lynch
+Ross Riley
