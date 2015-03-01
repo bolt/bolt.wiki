@@ -1,11 +1,20 @@
-## Bolt 2.2
-|   |   |   |   |   |
-|---|---|---|---|---|
-|   |   |   |   |   |
+**THIS IS CURRENTLY A DRAFT PAGE FOR EXAMPLE AND DISCUSSION**
 
+# Bolt 2.2
 
-#### Carson Full
-* TaxonomyType object 
-* ContentType object
+### Estimated Dates
 
-#### Ross Riley
+| Window   | Open (09:00 UTC) | Close (midnight UTC) |
+|----------|------------------|----------------------|
+| Feature  | 09 March 2014    | 22 March 2014        |
+| Bug Fix  | 23 March 2014    | 05 April 2014        |
+| Release  | 06 April 2014    | n/a                  |
+
+### Proposed Features
+*
+
+### Approved Features
+* TaxonomyType object (@CarsonF)
+* ContentType object (@CarsonF)
+* EntityManager (@rossriley)
+
