@@ -2,6 +2,8 @@
 
 [RFC is here](https://github.com/bolt/bolt/issues/2985)
 
+[Refactoring suggestions here](https://github.com/bolt/bolt/wiki/Bolt-2.x-Refactoring)
+
 # Bolt 2.2
 
 ### Estimated Dates
