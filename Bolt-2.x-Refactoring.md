@@ -7,6 +7,7 @@
 - Controllers / Twig
 - API
 - The Field Database Problem
+- Symfony Forms & validation in the backend
 
 ## General 
 - Add nn `experimental: false|true` field in config.yml so that we can add extra features without impacting base users and BC
@@ -245,3 +246,8 @@ id	field_id		field_value
 ```
 
 In the above cases the relevant table would be automatically  selected based on the field config.
+
+## Symfony Forms & validation in the backend
+
+Create a forms sub-namespace and push our form generation and validation to there
+
