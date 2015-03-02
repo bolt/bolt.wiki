@@ -16,6 +16,7 @@
 
 ### Proposed Features
 * Move `test/` and `tests/` directories to `tests/codeception/` and `tests/phpunit/` (@GawainLynch)
+* Symfony Forms backend object
 
 ### Approved Features
 * TaxonomyType object (@CarsonF)
