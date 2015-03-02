@@ -15,7 +15,7 @@
 | Release  | 06 April 2014    | n/a                  |
 
 ### Proposed Features
-*
+* Move `test/` and `tests/` directories to `tests/codeception/` and `tests/phpunit/` (@GawainLynch)
 
 ### Approved Features
 * TaxonomyType object (@CarsonF)
