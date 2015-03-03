@@ -8,6 +8,7 @@
 - API
 - The Field Database Problem
 - Symfony Forms & validation in the backend
+- DBAL Queries and QueryBuilder
 
 ## General 
 - Add nn `experimental: false|true` field in config.yml so that we can add extra features without impacting base users and BC
@@ -251,3 +252,39 @@ Create a forms sub-namespace and push our form generation and validation to ther
 - Appropriate fields types should be created. The one that comes to mind right now is yaml. The yaml validation automatically be assigned to this form type. So you just say this is a yaml field it will validate the contents when validating form. 
 - Input::cleanPostedData could be integrated too.
 - Fuzzy on the details, but this is the general idea.
+
+## DBAL Queries and QueryBuilder
+
+Standardise our DBAL querieson \Doctrine\DBAL\Query\QueryBuilder.
+
+An (over done) example of this would be the query:
+
+```php
+$query = sprintf(
+    "SELECT id, slug, title, COUNT(id) AS count 
+        FROM bolt_entries AS entries
+        WHERE entries.ownerid = %s
+        GROUP BY status
+        ORDER BY datepublished DESC
+        LIMIT %s", 
+    $owner, $limit);
+
+$app['db']->fetchAll($query);
+```
+
+Would become:
+
+```php
+$query = $app['db']->createQueryBuilder()
+    ->select('id, slug, title, COUNT(id) AS count')
+    ->from('bolt_entries', 'entries')
+    ->where('entries.ownerid = :ownerid')
+    ->groupBy('status')
+    ->orderBy('datepublished', 'DESC')
+    ->setMaxResults($limit)
+    ->setParameters(array(
+        ':ownerid' => $owner)
+    ));
+
+$results = $query->execute()->fetchAll();
+```
