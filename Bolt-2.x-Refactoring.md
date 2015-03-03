@@ -171,12 +171,7 @@ Backend controller should be split up more.
 - Twig files should be moved into a subfolder (within the root twig folder) matching the name of their controller.
 - Twig files should be namespaced with their controller
   - Perhaps the current root twig folder can be have a namespace @bolt and common files could stay there.
-- Forms
-  - Use classes instead of arrays
-  - Validation can be assigned inside of class
-  - Appropriate fields types should be created. The one that comes to mind right now is yaml. The yaml validation automatically be assigned to this form type. So you just say this is a yaml field it will validate the contents when validating form. 
-  - Input::cleanPostedData could be integrated too.
-  - Fuzzy on the details, but this is the general idea.
+
 
 ## API
 
@@ -251,3 +246,8 @@ In the above cases the relevant table would be automatically  selected based on 
 
 Create a forms sub-namespace and push our form generation and validation to there
 
+- Use classes instead of arrays
+- Validation can be assigned inside of class
+- Appropriate fields types should be created. The one that comes to mind right now is yaml. The yaml validation automatically be assigned to this form type. So you just say this is a yaml field it will validate the contents when validating form. 
+- Input::cleanPostedData could be integrated too.
+- Fuzzy on the details, but this is the general idea.
