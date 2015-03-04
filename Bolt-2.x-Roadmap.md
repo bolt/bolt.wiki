@@ -4,7 +4,9 @@
 [Historical roadmap on Bolt Docs](https://docs.bolt.cm/roadmap)  
 
 
-# Upcoming: Bolt 2.2
+# Upcoming: 
+
+## Bolt 2.2
 
 ### Estimated Dates
 
@@ -24,7 +26,9 @@
 * EntityManager (@rossriley)
 * QueryBuilder queries (@GawainLynch)
 
-# Planning: Bolt 2.3
+# Planning: 
+
+## Bolt 2.3
 
 ### Estimated Dates
 
