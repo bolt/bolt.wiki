@@ -38,4 +38,5 @@
 * TaxonomyType object (@CarsonF)
 * ContentType object (@CarsonF)
 * EntityManager (@rossriley)
+* QueryBuilder queries (@GawainLynch)
 
