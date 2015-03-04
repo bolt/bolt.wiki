@@ -1,8 +1,8 @@
 Welcome to the Bolt wiki!
 
 * In Progress
-  * [[Bolt-2.x-Roadmap]]
-  * [[Bolt-2.x-Refactoring]]
+  * [[Bolt 2.x Roadmap]]
+  * [[Bolt 2.x Refactoring]]
 
 * i18n
   * [[Adding a translation]]
