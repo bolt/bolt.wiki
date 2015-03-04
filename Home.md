@@ -1,7 +1,7 @@
-Welcome to the bolt wiki!
+Welcome to the Bolt wiki!
 
 * In Progress
-
+  * [[Bolt-2.x-Roadmap]]
   * [[Bolt-Core-Development-Workmap]]
   * [[Bolt-2.x-Refactoring]]
 
