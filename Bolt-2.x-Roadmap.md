@@ -12,9 +12,9 @@
 
 | Window   | Open (09:00 UTC) | Close (midnight UTC) |
 |----------|------------------|----------------------|
-| Feature  | 09 March 2014    | 22 March 2014        |
-| Bug Fix  | 23 March 2014    | 05 April 2014        |
-| Release  | 06 April 2014    | n/a                  |
+| Feature  | 09 March 2015    | 22 March 2015        |
+| Bug Fix  | 23 March 2015    | 05 April 2015        |
+| Release  | 06 April 2015    | n/a                  |
 
 ### Proposed Features
 * Move `test/` and `tests/` directories to `tests/codeception/` and `tests/phpunit/` (@GawainLynch)
@@ -34,9 +34,9 @@
 
 | Window   | Open (09:00 UTC) | Close (midnight UTC) |
 |----------|------------------|----------------------|
-| Feature  | 06 April 2014    | 19 March 2014        |
-| Bug Fix  | 20 April 2014    | 03 May 2014          |
-| Release  | 04 May 2014      | n/a                  |
+| Feature  | 06 April 2015    | 19 March 2015        |
+| Bug Fix  | 20 April 2015    | 03 May 2015          |
+| Release  | 04 May 2015      | n/a                  |
 
 ### Proposed Features
 * `<nadda>`
