@@ -1,7 +1,7 @@
-[Release process RFC is here](https://github.com/bolt/bolt/issues/2985)
-[2.x Refactoring planning is here](https://github.com/bolt/bolt/wiki/Bolt-2.x-Refactoring)
-[3.0 planning discussion is here](https://github.com/bolt/bolt/issues/1913)
-[Historical roadmap on Bolt Docs](https://docs.bolt.cm/roadmap)
+[Release process RFC is here](https://github.com/bolt/bolt/issues/2985)  
+[2.x Refactoring planning is here](https://github.com/bolt/bolt/wiki/Bolt-2.x-Refactoring)  
+[3.0 planning discussion is here](https://github.com/bolt/bolt/issues/1913)  
+[Historical roadmap on Bolt Docs](https://docs.bolt.cm/roadmap)  
 
 # Bolt 2.3 (in planning phase)
 
