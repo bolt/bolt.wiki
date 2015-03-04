@@ -3,23 +3,8 @@
 [3.0 planning discussion is here](https://github.com/bolt/bolt/issues/1913)  
 [Historical roadmap on Bolt Docs](https://docs.bolt.cm/roadmap)  
 
-# Bolt 2.3 (in planning phase)
 
-### Estimated Dates
-
-| Window   | Open (09:00 UTC) | Close (midnight UTC) |
-|----------|------------------|----------------------|
-| Feature  | 06 April 2014    | 19 March 2014        |
-| Bug Fix  | 20 April 2014    | 03 May 2014          |
-| Release  | 04 May 2014      | n/a                  |
-
-### Proposed Features
-* `<nadda>`
-
-### Approved Features
-* `<nadda>`
-
-# Bolt 2.2
+# Upcoming: Bolt 2.2
 
 ### Estimated Dates
 
@@ -39,3 +24,18 @@
 * EntityManager (@rossriley)
 * QueryBuilder queries (@GawainLynch)
 
+# Planning: Bolt 2.3
+
+### Estimated Dates
+
+| Window   | Open (09:00 UTC) | Close (midnight UTC) |
+|----------|------------------|----------------------|
+| Feature  | 06 April 2014    | 19 March 2014        |
+| Bug Fix  | 20 April 2014    | 03 May 2014          |
+| Release  | 04 May 2014      | n/a                  |
+
+### Proposed Features
+* `<nadda>`
+
+### Approved Features
+* `<nadda>`
