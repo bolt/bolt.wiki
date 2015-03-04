@@ -2,7 +2,7 @@
 [2.x Refactoring planning is here](https://github.com/bolt/bolt/wiki/Bolt-2.x-Refactoring)  
 [3.0 planning discussion is here](https://github.com/bolt/bolt/issues/1913)  
 [Historical roadmap on Bolt Docs](https://docs.bolt.cm/roadmap)  
-
+[Release History](https://github.com/bolt/bolt/wiki/Release-History)  
 
 # Upcoming: 
 
