@@ -17,7 +17,6 @@
 | Release  | 06 April 2015    | n/a                  |
 
 ### Proposed Features
-* Move `test/` and `tests/` directories to `tests/codeception/` and `tests/phpunit/` (@GawainLynch)
 * Symfony Forms backend object
 
 ### Approved Features
@@ -25,6 +24,7 @@
 * ContentType object (@CarsonF)
 * EntityManager (@rossriley)
 * QueryBuilder queries (@GawainLynch)
+* Move `test/` and `tests/` directories to `tests/codeception/` and `tests/phpunit/` (@GawainLynch)
 
 # Planning: 
 
