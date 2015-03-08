@@ -24,7 +24,7 @@
 * ContentType object (@CarsonF)
 * EntityManager (@rossriley)
 * QueryBuilder queries (@GawainLynch)
-* Move `test/` and `tests/` directories to `tests/codeception/` and `tests/phpunit/` (@GawainLynch)
+* Move `test/` and `tests/` directories to `tests/codeception/` and `tests/phpunit/` (@GawainLynch) **[complete]**
 
 # Planning: 
 
