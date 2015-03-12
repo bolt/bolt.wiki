@@ -9,6 +9,7 @@
 - The Field Database Problem
 - Symfony Forms & validation in the backend
 - DBAL Queries and QueryBuilder
+- Extensions
 
 ## General 
 - Add nn `experimental: false|true` field in config.yml so that we can add extra features without impacting base users and BC
@@ -288,3 +289,12 @@ $query = $app['db']->createQueryBuilder()
 
 $results = $query->execute()->fetchAll();
 ```
+
+## Extensions
+We need to split Extension::initialize method up.
+1. We should have a "register" and "boot" methods just like service providers.
+2. We should emit new events for "backend.before/after" and "frontend.before/after" that ppl can hook into do some of the permissions logic and stuff that needs request/user info
+
+Also, on a similar note. I think we need to autoload the extensions earlier in our Application::init process. (That doesn't include initializing them though)
+
+Basically register() should not invoke any of the stack. Only extend services / register new ones. Boot() should be for things like adding listeners/subscribers to the dispatcher
