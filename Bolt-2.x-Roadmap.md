@@ -27,6 +27,10 @@
 
 ### Approved Features
 * Move `test/` and `tests/` directories to `tests/codeception/` and `tests/phpunit/` (@GawainLynch) **[complete]**
+* Enhance PHPUnit unit tests (@rossriley)
+* Enhance Codeception acceptance tests (@GawainLynch)
+* True WYSIWYG Experience (ie. Live Editor) (@Pinpickle)
+* Template specific fields (@Pinpickle)
 
 # Planning: 
 
