@@ -23,13 +23,9 @@
 | Release  | 06 April 2015    | n/a                  |
 
 ### Proposed Features
-* Symfony Forms backend object
+
 
 ### Approved Features
-* TaxonomyType object (@CarsonF)
-* ContentType object (@CarsonF)
-* EntityManager (@rossriley)
-* QueryBuilder queries (@GawainLynch)
 * Move `test/` and `tests/` directories to `tests/codeception/` and `tests/phpunit/` (@GawainLynch) **[complete]**
 
 # Planning: 
@@ -45,7 +41,10 @@
 | Release  | 04 May 2015      | n/a                  |
 
 ### Proposed Features
-* `<nadda>`
+* Symfony Forms backend object
 
 ### Approved Features
-* `<nadda>`
+* TaxonomyType object (@CarsonF)
+* ContentType object (@CarsonF)
+* EntityManager (@rossriley)
+* QueryBuilder queries (@GawainLynch)
