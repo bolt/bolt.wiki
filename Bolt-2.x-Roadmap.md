@@ -19,18 +19,18 @@
 | Window   | Open (09:00 UTC) | Close (midnight UTC) |
 |----------|------------------|----------------------|
 | Feature  | 09 March 2015    | 22 March 2015        |
-| Bug Fix  | 23 March 2015    | 05 April 2015        |
-| Release  | 06 April 2015    | n/a                  |
+| Bug Fix  | 23 March 2015    | 11 May 2015          |
+| Release  | 12 May 2015      | n/a                  |
 
 ### Proposed Features
 
 
 ### Approved Features
 * Move `test/` and `tests/` directories to `tests/codeception/` and `tests/phpunit/` (@GawainLynch) **[complete]**
-* Enhance PHPUnit unit tests (@rossriley)
-* Enhance Codeception acceptance tests (@GawainLynch)
-* True WYSIWYG Experience (ie. Live Editor) (@Pinpickle)
-* Template specific fields (@Pinpickle)
+* Enhance PHPUnit unit tests (@rossriley) **[complete]**
+* Enhance Codeception acceptance tests (@GawainLynch) **[complete]**
+* True WYSIWYG Experience (ie. Live Editor) (@Pinpickle) **[complete]**
+* Template specific fields (@Pinpickle) **[complete]**
 
 # Planning: 
 
@@ -40,9 +40,9 @@
 
 | Window   | Open (09:00 UTC) | Close (midnight UTC) |
 |----------|------------------|----------------------|
-| Feature  | 06 April 2015    | 19 April 2015        |
-| Bug Fix  | 20 April 2015    | 03 May 2015          |
-| Release  | 04 May 2015      | n/a                  |
+| Feature  | 11 May 2015      | 31 May 2015          |
+| Bug Fix  | 01 June 2015     | 20 June 2015         |
+| Release  | 21 June 2015     | n/a                  |
 
 ### Proposed Features
 * Symfony Forms backend object
