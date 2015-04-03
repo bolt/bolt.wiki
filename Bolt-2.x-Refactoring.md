@@ -229,6 +229,21 @@ id:1, field_id:1, field_value: /path/to/image/1.jpg
 id:2, field_id:1, field_value: /path/to/image/2.jpg
 id:3, field_id:1, field_value: /path/to/image/3.jpg
 ```
+
+### Ordering of multiple field relations
+
+The very first question from users with multiple fields is always: "I want this item before that item, how can I do that?"
+
+The simplest solution would be adding a "weight" field to the relation what will be used in the queries for sorting.
+```
+bolt_field_value
+id:1, field_id:1, weight:1, field_value: /path/to/image/1.jpg
+id:2, field_id:1, weight:3, field_value: /path/to/image/2.jpg
+id:3, field_id:1, weight:2, field_value: /path/to/image/3.jpg
+```
+* A drag and drop interface would be a solution for the editors - which needs a little javascript magic.
+* The initial values are always complicated too, if you start with everything null or uninitialized, the values need to be filled in as soon as one item is reordered.
+
 ## Supporting multiple types
 
 In the future we could maybe add support for multiple storage types and then we would need to add additional tables eg:
