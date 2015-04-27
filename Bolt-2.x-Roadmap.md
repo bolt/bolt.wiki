@@ -8,7 +8,7 @@
 
 - Bolt 2.2 - Support PHP >= 5.3.3 (Symfony 2.6 - current)
 - Bolt 2.3 - Support PHP >= 5.3.9 (Symfony 2.7 - May 2015)
-- Bolt 3.0 - Support PHP >= 5.5.0 (Symfony 3.0 - November 2015)
+- Bolt 3.0 - Support PHP >= 5.5.9 (Symfony 3.0 - November 2015)
 
 # Upcoming: 
 
