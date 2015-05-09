@@ -19,8 +19,9 @@
 | Window   | Open (09:00 UTC) | Close (midnight UTC) |
 |----------|------------------|----------------------|
 | Feature  | 09 March 2015    | 22 March 2015        |
-| Bug Fix  | 23 March 2015    | 11 May 2015          |
-| Release  | 12 May 2015      | n/a                  |
+| Bug Fix  | 23 March 2015    | ~11 May 2015~        |
+|          |                  | 17 May 2015          |
+| Release  | 18 May 2015      | n/a                  |
 
 ### Proposed Features
 
@@ -40,9 +41,9 @@
 
 | Window   | Open (09:00 UTC) | Close (midnight UTC) |
 |----------|------------------|----------------------|
-| Feature  | 11 May 2015      | 31 May 2015          |
-| Bug Fix  | 01 June 2015     | 20 June 2015         |
-| Release  | 21 June 2015     | n/a                  |
+| Feature  | 18 May 2015      | 07 June 2015         |
+| Bug Fix  | 08 June 2015     | 19 July 2015         |
+| Release  | 20 July 2015     | n/a                  |
 
 ### Proposed Features
 * Symfony Forms backend object
