@@ -19,7 +19,7 @@
 | Window   | Open (09:00 UTC) | Close (midnight UTC) |
 |----------|------------------|----------------------|
 | Feature  | 09 March 2015    | 22 March 2015        |
-| Bug Fix  | 23 March 2015    | ~11 May 2015~        |
+| Bug Fix  | 23 March 2015    | ~~11 May 2015~~      |
 |          |                  | 17 May 2015          |
 | Release  | 18 May 2015      | n/a                  |
 
