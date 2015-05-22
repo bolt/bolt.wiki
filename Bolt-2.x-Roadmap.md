@@ -48,10 +48,10 @@
 
 ### Proposed Features
 * Symfony Forms backend object
-* Controller, Request/Response refactor (@CarsonF & @GawainLynch)
 
 ### Approved Features
 * TaxonomyType object (@CarsonF)
 * ContentType object (@CarsonF)
 * EntityManager (@rossriley)
 * QueryBuilder queries (@rossriley & @GawainLynch)
+* Controller, Request/Response refactor (@CarsonF & @GawainLynch)
