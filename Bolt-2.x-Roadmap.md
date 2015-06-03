@@ -12,6 +12,45 @@
 
 # Upcoming: 
 
+## Bolt 2.3
+
+### Estimated Dates
+
+| Window   | Open (09:00 UTC) | Close (midnight UTC) |
+|----------|------------------|----------------------|
+| Feature  | 04 June 2015     | 05 July 2015         |
+| Bug Fix  | 06 July 2015     | 02 August 2015       |
+| Release  | 03 August 2015   | n/a                  |
+
+### Proposed Features
+
+
+### Approved Features
+* TaxonomyType object (@CarsonF)
+* ContentType object (@CarsonF)
+* EntityManager (@rossriley) 
+* QueryBuilder queries (@rossriley & @GawainLynch)
+* Controller, Request/Response refactor (@CarsonF & @GawainLynch)  **[complete]**
+
+# Planning: 
+
+## Bolt 2.4
+
+### Estimated Dates
+
+| Window   | Open (09:00 UTC) | Close (midnight UTC) |
+|----------|------------------|----------------------|
+| Feature  | 03 August 2015   | 30 August 2015       |
+| Bug Fix  | 31 August 2015   | 20 September 2015    |
+| Release  | 21 August 2015   | n/a                  |
+
+### Proposed Features
+
+### Approved Features
+
+
+# Previous: 
+
 ## Bolt 2.2
 
 ### Estimated Dates
@@ -21,37 +60,13 @@
 | Feature  | 09 March 2015    | 22 March 2015        |
 | Bug Fix  | 23 March 2015    | ~~11 May 2015~~      |
 |          |                  | ~~17 May 2015~~      |
-|          |                  | 24 May 2015          |
-| Release  | 25 May 2015      | n/a                  |
+|          |                  | ~~24 May 2015~~      |
+|          |                  | 03 June 2015         |
+| Release  | 04 June 2015     | n/a                  |
 
-### Proposed Features
-
-
-### Approved Features
-* Move `test/` and `tests/` directories to `tests/codeception/` and `tests/phpunit/` (@GawainLynch) **[complete]**
-* Enhance PHPUnit unit tests (@rossriley) **[complete]**
-* Enhance Codeception acceptance tests (@GawainLynch) **[complete]**
-* True WYSIWYG Experience (ie. Live Editor) (@Pinpickle) **[complete]**
-* Template specific fields (@Pinpickle) **[complete]**
-
-# Planning: 
-
-## Bolt 2.3
-
-### Estimated Dates
-
-| Window   | Open (09:00 UTC) | Close (midnight UTC) |
-|----------|------------------|----------------------|
-| Feature  | 18 May 2015      | 07 June 2015         |
-| Bug Fix  | 08 June 2015     | 19 July 2015         |
-| Release  | 20 July 2015     | n/a                  |
-
-### Proposed Features
-* Symfony Forms backend object
-
-### Approved Features
-* TaxonomyType object (@CarsonF)
-* ContentType object (@CarsonF)
-* EntityManager (@rossriley)
-* QueryBuilder queries (@rossriley & @GawainLynch)
-* Controller, Request/Response refactor (@CarsonF & @GawainLynch)
+### Features
+* Move `test/` and `tests/` directories to `tests/codeception/` and `tests/phpunit/` 
+* Enhance PHPUnit unit tests (@rossriley)
+* Enhance Codeception acceptance tests (@GawainLynch)
+* True WYSIWYG Experience (ie. Live Editor) (@Pinpickle)
+* Template specific fields (@Pinpickle)
