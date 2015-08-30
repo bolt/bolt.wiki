@@ -16,20 +16,20 @@
 
 ### Estimated Dates
 
-| Window   | Open (09:00 UTC) | Close (midnight UTC) |
-|----------|------------------|----------------------|
-| Feature  | 04 June 2015     | 05 July 2015         |
-| Bug Fix  | 06 July 2015     | 02 August 2015       |
-| Release  | 03 August 2015   | n/a                  |
+| Window   | Open (09:00 UTC)  | Close (midnight UTC) |
+|----------|-------------------|----------------------|
+| Feature  | 04 June 2015      | 13 September 2015    |
+| Bug Fix  | 14 September 2015 | 11 October 2015      |
+| Release  | 12 October 2015   | n/a                  |
 
 ### Proposed Features
 
 
 ### Approved Features
-* TaxonomyType object (@CarsonF)
-* ContentType object (@CarsonF)
-* EntityManager (@rossriley) 
-* QueryBuilder queries (@rossriley & @GawainLynch)
+* TaxonomyType object (@rossriley) **[complete]**
+* ContentType object (@rossriley) **[complete]**
+* EntityManager (@rossriley) **[complete]**
+* QueryBuilder queries (@rossriley & @GawainLynch) **[complete]**
 * Controller, Request/Response refactor (@CarsonF & @GawainLynch)  **[complete]**
 
 # Planning: 
@@ -40,9 +40,9 @@
 
 | Window   | Open (09:00 UTC) | Close (midnight UTC) |
 |----------|------------------|----------------------|
-| Feature  | 03 August 2015   | 30 August 2015       |
-| Bug Fix  | 31 August 2015   | 20 September 2015    |
-| Release  | 21 August 2015   | n/a                  |
+| Feature  | 12 October 2015  | 08 November 2015     |
+| Bug Fix  | 09 November 2015 | 29 November 2015     |
+| Release  | 30 November 2015 | n/a                  |
 
 ### Proposed Features
 
