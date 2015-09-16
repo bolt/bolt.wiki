@@ -16,11 +16,11 @@
 
 ### Estimated Dates
 
-| Window   | Open (09:00 UTC)  | Close (midnight UTC) |
-|----------|-------------------|----------------------|
-| Feature  | 04 June 2015      | 13 September 2015    |
-| Bug Fix  | 14 September 2015 | 11 October 2015      |
-| Release  | 12 October 2015   | n/a                  |
+| Window       | Open (09:00 UTC)  | Close (midnight UTC)  |
+|--------------|-------------------|-----------------------|
+| ~~Feature~~  | ~~04 June 2015~~  | ~~13 September 2015~~ |
+| Bug Fix      | 14 September 2015 | 11 October 2015       |
+| Release      | 12 October 2015   | n/a                   |
 
 ### Proposed Features
 
