@@ -31,6 +31,7 @@
 * EntityManager (@rossriley) **[complete]**
 * QueryBuilder queries (@rossriley & @GawainLynch) **[complete]**
 * Controller, Request/Response refactor (@CarsonF & @GawainLynch)  **[complete]**
+* Refactoring Widgets (@bobdenotter) [in progress] 
 
 # Planning: 
 
