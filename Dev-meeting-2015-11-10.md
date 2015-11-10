@@ -1,3 +1,4 @@
+```
 Nov 10 18:33:12 <gawainlynch>	OK… calling all core devs
 Nov 10 18:33:36 <rossriley>	checking in
 Nov 10 18:33:47 <SahAssar>	red 5, checking in
@@ -204,3 +205,4 @@ Nov 10 19:20:40 <gawainlynch>	OK, calling it as that… rossriley is probably pu
 Nov 10 19:20:47 *	gawainlynch has changed the topic to: Welcome to the Bolt CMS community | http://bolt.cm/ | Latest news: Bolt 2.2.13 stable released | Development branch feature frozen | Dev meeting 18:30 UTC November 17
 Nov 10 19:20:51 *	gawainlynch removes channel operator status from gawainlynch
 Nov 10 19:21:13 <rossriley>	yes, good for me
+```
