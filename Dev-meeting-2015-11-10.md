@@ -7,7 +7,6 @@ Nov 10 18:34:18 <gawainlynch>	Bopp: Put down the game controller
 Nov 10 18:34:25 <gawainlynch>	rarila: Are you back yet?
 Nov 10 18:34:27 <Bopp>	Present!
 Nov 10 18:34:37 <gawainlynch>	OK…Yay!
-Nov 10 18:34:39 *	slavka` has quit (Ping timeout: 246 seconds)
 Nov 10 18:35:32 <gawainlynch>	OK… so there are, as I see, a few prominent areas needing love to get 2.3 out… Storage, session, file system and UI/UX
 Nov 10 18:35:52 <gawainlynch>	rossriley: You're the strong silent type… shall you start with storage work?
 Nov 10 18:36:14 <Bopp>	#4204 
@@ -113,7 +112,6 @@ Nov 10 18:57:00 <gawainlynch>	carsonfull: Yep, get that… this is not "contract
 Nov 10 18:57:11 <Bopp>	rarila: that is correct, but let's discuss that on the github issue, and not in between this meetup :-)
 Nov 10 18:57:13 <SahAssar>	rarila: That's at least the spec.
 Nov 10 18:57:26 <rarila>	Bopp: didn't know there's a meetup
-Nov 10 18:57:35 *	#boltcms :You're not a channel operator
 Nov 10 18:57:44 <rossriley>	rarila: it’s here and you’re the guest speaker :-)
 Nov 10 18:57:55 <gawainlynch>	Bopp: #4281 is also in your court if you don't mind
 Nov 10 18:57:56 -[BoltIssueBall]/#boltcms-	#4281 [open] Extension's query dialogue break when no stable versions are available https://github.com/bolt/bolt/issues/4281  — assigned to bobdenotter
@@ -132,19 +130,14 @@ Nov 10 19:00:28 <rarila>	gawainlynch: I did comment on that
 Nov 10 19:00:47 <Bopp>	rarila: if you could take that one, that'd be great
 Nov 10 19:00:48 <gawainlynch>	rarila:  I know, listing them out… but I think we've got all of them under tow
 Nov 10 19:01:12 <rarila>	Bopp: i would need help of gawainlynch, as I'd written
-Nov 10 19:01:17 <Klauso>	http://i.imgur.com/Ujuids9.png yeah that works, guys)   and it works great)
 Nov 10 19:01:24 <SahAssar>	gawainlynch: still not sure if that is an issue, As far as I can tell it's working as expected.
 Nov 10 19:01:25 <gawainlynch>	rarila: can do
 Nov 10 19:01:41 <rarila>	gawainlynch: same kind of teamwork as with listings
 Nov 10 19:01:52 <gawainlynch>	SahAssar: There is an issue… but can't prove/disprove now as master is broken
 Nov 10 19:02:04 <gawainlynch>	rarila: More than happy!
 Nov 10 19:02:05 <gawainlynch>	:-)
-Nov 10 19:02:11 <Bopp>	Klauso: Please make that into an extension! :-)
 Nov 10 19:02:27 <gawainlynch>	SahAssar: OK, updates from the issue manager?
-Nov 10 19:02:41 <Klauso>	already done, Bopp)
-Nov 10 19:02:55 <Bopp>	Klauso: cool 
 Nov 10 19:03:21 <Bopp>	I'd like to have a bunch of things done on the base-2016 theme, will need to list them out. 
-Nov 10 19:03:22 <Klauso>	it needs 2 files, so i can post it as gist if you're interested.
 Nov 10 19:03:26 <gawainlynch>	So I think if I have understood this correctly, we have about 40 hours of rossriley time pending and (adjusting) about 30 hours of carsonfull time… sound about reasonable?
 Nov 10 19:03:35 <Bopp>	I like where it's going, but it needs a bunch of work, still 
 Nov 10 19:03:36 <SahAssar>	gawainlynch: let's keep this actionable, after the meet.
@@ -168,12 +161,9 @@ Nov 10 19:10:06 <gawainlynch>	…or Gawain help ;-)
 Nov 10 19:10:32 <gawainlynch>	SahAssar: Correct… but that's where it gets sticky
 Nov 10 19:10:50 <gawainlynch>	People float in and out of objectives, 'cause we're human
 Nov 10 19:11:29 <SahAssar>	Yep, got it :)
-Nov 10 19:11:35 >ChanServ<	op #boltcms gawainlynch 
-Nov 10 19:11:35 *	ChanServ gives channel operator status to gawainlynch
 Nov 10 19:11:43 <[BoltGitHubBot]>	[bolt] rossriley opened issue #4422: [Tracker] Repeating Fields Push to the Finish http://git.io/v8MJO
 Nov 10 19:11:52 <Bopp>	gawainlynch: if we find it hard to "assign" a fenced off issue to ca… How about instead one of us helps them get started on bringing one of their improvements to a level so it can be released as an extension. 
 Nov 10 19:12:19 <carsonfull>	...because we are all slammed
-Nov 10 19:12:26 <gawainlynch>	Bopp: That reminds me… I need to send you a draft email
 Nov 10 19:12:57 <gawainlynch>	carsonfull: I know… my point is there is help available… we just need to understand how to make that help helpful :-)
 Nov 10 19:13:36 <carsonfull>	I'll try to update my ticket tonight with what's left to be done
 Nov 10 19:13:54 <Bopp>	well, having something that "works" for your project, and getting it to work for the general populace are two different things.. I'm sure that i could break what they have in a short time, and keep them occupied with fixing it :-)
@@ -182,7 +172,6 @@ Nov 10 19:14:13 <Bopp>	.. or that
 Nov 10 19:14:36 <carsonfull>	Not trying to deny your point Bopp
 Nov 10 19:14:44 <rossriley>	yes, I’m happy…. just added a tracker for repeating fields
 Nov 10 19:15:02 <gawainlynch>	rossriley: Elegant as always my friend :-)
-Nov 10 19:15:05 <Klauso>	sorry for disturbing. If your brains are not tired yet, could you help me create a name for that extension please) it collects some global and per-route data for metas, sharing, etc..
 Nov 10 19:15:26 <Bopp>	carsonfull: no worries.. getting 2.3 out has priority.. 
 Nov 10 19:16:15 <gawainlynch>	OK… so… does anyone have unheard voice?
 Nov 10 19:16:56 <Bopp>	On my personal list, i have some leftover things for widgets.. But, they are not showstoppers and could go into 2.3.x or whatever. 
@@ -202,7 +191,5 @@ Nov 10 19:19:26 <Bopp>	gawainlynch: Yes, I'm all in!
 Nov 10 19:19:34 <rarila>	rossriley: you did take over that issue with upload paths?!
 Nov 10 19:19:45 <SahAssar>	Bopp: got it, saved, and hopefully done soon :)
 Nov 10 19:20:40 <gawainlynch>	OK, calling it as that… rossriley is probably pumping out code… </meeting>
-Nov 10 19:20:47 *	gawainlynch has changed the topic to: Welcome to the Bolt CMS community | http://bolt.cm/ | Latest news: Bolt 2.2.13 stable released | Development branch feature frozen | Dev meeting 18:30 UTC November 17
-Nov 10 19:20:51 *	gawainlynch removes channel operator status from gawainlynch
 Nov 10 19:21:13 <rossriley>	yes, good for me
 ```
