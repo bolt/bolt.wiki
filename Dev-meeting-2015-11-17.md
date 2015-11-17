@@ -116,4 +116,39 @@ Nov 18 05:50:11 <gawainlynch>	</closed>
 Nov 18 05:55:14 <rossriley>	on 2049….. 
 Nov 18 05:56:48 <rossriley>	the new search code should help to improve that, but the downside is I don’t think it’s going to be implemented in 2.3
 Nov 18 05:57:20 <gawainlynch>	rossriley: No stress… just wanted to get it on the table
+Nov 18 06:03:10 <rossriley>	ok, sorry was just reading up on the last PR i did for search...
+Nov 18 06:04:26 <rossriley>	the code is there, maybe we could hook up the search on the fronted to use the new code and see how it performs
+Nov 18 06:04:47 <gawainlynch>	rossriley: Thing is… do we really want to for 2.3?
+Nov 18 06:05:20 <gawainlynch>	Not objecting, just cautious about the amount of exposure we already have
+Nov 18 06:05:34 <rossriley>	that was what I was unsure about… it’s ready, it passes the tests, but it’s another thing that needs real-world testing etc
+Nov 18 06:05:49 <gawainlynch>	Ah
+Nov 18 06:06:05 <gawainlynch>	How hard is it to switch on/off?
+Nov 18 06:06:34 <gawainlynch>	Thought being maybe run with it into beta, and if too much comes up, revert
+Nov 18 06:07:13 <gawainlynch>	But also, as you said, it passes tests… and no koalas were involved in the making of those tests 
+Nov 18 06:09:01 <rossriley>	ha.. tests are certified koala free
+Nov 18 06:09:09 <gawainlynch>	:)
+Nov 18 06:09:33 <gawainlynch>	Bopp: Are you here or FO4-ing?
+Nov 18 06:09:40 <Bopp>	here
+Nov 18 06:09:48 <gawainlynch>	What's your thought?
+Nov 18 06:10:38 <rossriley>	i think, we should boot it to 2.4, but try and make 2.4 follow very soon after 2.3
+Nov 18 06:10:48 <Bopp>	yes, that
+Nov 18 06:10:53 <Bopp>	it's hardly broken now. 
+Nov 18 06:10:56 <gawainlynch>	Actually… while we're on that
+Nov 18 06:11:03 <Bopp>	and we need to get out 2.3
+Nov 18 06:11:07 <gawainlynch>	We have some issues with SF3
+Nov 18 06:11:19 <gawainlynch>	Namely… Codeception
+Nov 18 06:11:50 <rossriley>	what’s everyone’s thoughts on having experimental feature toggles, because it would be ideal for that… I just worry that because search is so subjective, we might push something that feels wrong for people on a minor upgrade
+Nov 18 06:12:01 <gawainlynch>	The acceptance tests will need to be moved away from it, preferably to Symfony's functional tests
+Nov 18 06:12:30 <gawainlynch>	rossriley: Yeah, Bopp and I had thrown the experimental flag around before… I like
+Nov 18 06:12:36 <Bopp>	rossriley: I'm not a fan of adding extra config for stuff. 
+Nov 18 06:13:10 <Bopp>	If we think it's better thn what we had, just put it in master, and roll with it
+Nov 18 06:13:23 <gawainlynch>	Bopp: But more a deliberately undocumented way to turn things on/off
+Nov 18 06:13:51 <gawainlynch>	Or that 
+Nov 18 06:13:59 <Bopp>	This is not something i'm going to push hard against, I just don't see the value, compared to the extra overhead. 
+Nov 18 06:14:16 <gawainlynch>	Fair point
+Nov 18 06:14:26 <Bopp>	"We'll tell you which search to use, and you'll like it" 
+Nov 18 06:14:33 <gawainlynch>	Haha
+Nov 18 06:14:41 <gawainlynch>	Pick the Apple users
+Nov 18 06:15:03 <Bopp>	and if people don't, they'll just make an extension to implement their own.. nobody's stopping you from doing that if you want to
+Nov 18 06:16:25 <gawainlynch>	Also works for me
 ```
