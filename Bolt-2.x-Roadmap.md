@@ -19,8 +19,9 @@
 | Window       | Open (09:00 UTC)  | Close (midnight UTC)  |
 |--------------|-------------------|-----------------------|
 | ~~Feature~~  | ~~04 June 2015~~  | ~~13 September 2015~~ |
-| Bug Fix      | 14 September 2015 | 11 October 2015       |
-| Release      | 12 October 2015   | n/a                   |
+| Bug Fix      | 14 September 2015 | ~~11 October 2015~~   |
+|              |                   | 06 December 2015      |
+| Release      | 07 December 2015  | n/a                   |
 
 ### Proposed Features
 
@@ -41,9 +42,9 @@
 
 | Window   | Open (09:00 UTC) | Close (midnight UTC) |
 |----------|------------------|----------------------|
-| Feature  | 12 October 2015  | 08 November 2015     |
-| Bug Fix  | 09 November 2015 | 29 November 2015     |
-| Release  | 30 November 2015 | n/a                  |
+| Feature  | 07 December 2015 | 31 January 2016      |
+| Bug Fix  | 01 February 2016 | 22 February 2016     |
+| Release  | 22 February 2016 | n/a                  |
 
 ### Proposed Features
 
