@@ -1,6 +1,7 @@
 This is list of TODOs that are needed to be followed up on.
 
 ### TODO
+* Lazy loading of asset queues
 * Flag to delete an extension's composer config.yml file on uninstall
 
 
