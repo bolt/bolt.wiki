@@ -16,12 +16,14 @@ Menus
 Aliased Classes
 ================================================================================
 
-`Bolt\Extensions\Snippets\Location` —> `Bolt\Asset\Target`
-`Bolt\Content` —> `Bolt\Legacy\Content`
-`Bolt\Storage` —> `Bolt\Legacy\Storage`
-`Bolt\Field\Base` —> `Bolt\Storage\Field\Base`
-`Bolt\Field\FieldInterface` —> `Bolt\Storage\Field\FieldInterface`
-`Bolt\Field\Manager` —> `Bolt\Storage\Field\Manager`
+| Old namespace | New namespace|
+| ------------------------------------| ----------------------------------- |
+| `Bolt\Extensions\Snippets\Location` | `Bolt\Asset\Target`                 |
+| `Bolt\Content`                      | `Bolt\Legacy\Content`               |
+| `Bolt\Storage`                      | `Bolt\Legacy\Storage`               |
+| `Bolt\Field\Base`                   | `Bolt\Storage\Field\Base`           |
+| `Bolt\Field\FieldInterface`         | `Bolt\Storage\Field\FieldInterface` |
+| `Bolt\Field\Manager`                | `Bolt\Storage\Field\Manager`        |
 
 Bolt\Application
 ================================================================================
