@@ -102,8 +102,11 @@ To be entirely removed in v4.0
 
 ##### Remove Properties
   * `$basepath`
+  * `$configLoaded`
+  * `$filterlist`
+  * `$functionlist`
   * `$namespace`
-  * ``
+  * `$snippetlist`
 
 ##### Removed Functions
   * `hasMenuOptions()`
