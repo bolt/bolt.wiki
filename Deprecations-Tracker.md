@@ -254,6 +254,23 @@ To be entirely removed in v4.0
 
 ##### Removed Functions
 
+
+Bolt\Extensions\TwigProxy
+================================================================================
+
+Class removed
+
+##### Deprecated Constants
+
+##### Deprecated Properties
+
+##### Deprecated Functions
+
+##### Removed Constants
+
+##### Remove Properties
+
+##### Removed Functions
 Bolt\Filesystem\Plugin\ThumbnailUrl
 ================================================================================
 
