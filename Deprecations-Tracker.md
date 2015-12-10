@@ -89,11 +89,9 @@ To be entirely removed in v4.0
   * `getExtensionConfig()`
   * `getInstallType()`
   * `getMachineName()`
-  * `getMenuOptions()`
   * `getName()`
   * `getSnippets()`
   * `getTwigExtensions()`
-  * `hasMenuOptions()`
   * `initializeTwig()`
   * `isSafe()`
   * `parseSnippet()`
@@ -108,6 +106,8 @@ To be entirely removed in v4.0
 ##### Remove Properties
 
 ##### Removed Functions
+  * `hasMenuOptions()`
+  * `getMenuOptions()`
 
 Bolt\Config
 ================================================================================
