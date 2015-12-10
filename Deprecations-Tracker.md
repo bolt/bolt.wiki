@@ -107,6 +107,7 @@ To be entirely removed in v4.0
   * `$functionlist`
   * `$namespace`
   * `$snippetlist`
+  * `$twigExtension`
 
 ##### Removed Functions
   * `hasMenuOptions()`
