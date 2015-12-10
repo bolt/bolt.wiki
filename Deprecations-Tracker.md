@@ -88,7 +88,6 @@ To be entirely removed in v4.0
   * `getDefaultConfig()`
   * `getExtensionConfig()`
   * `getInstallType()`
-  * `getMachineName()`
   * `getName()`
   * `getSnippets()`
   * `getTwigExtensions()`
@@ -110,6 +109,7 @@ To be entirely removed in v4.0
   * `$twigExtension`
 
 ##### Removed Functions
+  * `getMachineName()`
   * `hasMenuOptions()`
   * `getMenuOptions()`
   * `requireUserLevel()`
