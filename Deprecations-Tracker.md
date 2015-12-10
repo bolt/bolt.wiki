@@ -95,9 +95,6 @@ To be entirely removed in v4.0
   * `initializeTwig()`
   * `isSafe()`
   * `parseSnippet()`
-  * `parseWidget()`
-  * `requireUserLevel()`
-  * `requireUserPermission()`
   * `setComposerConfiguration()`
   * `setInstallType()`
 
@@ -108,6 +105,9 @@ To be entirely removed in v4.0
 ##### Removed Functions
   * `hasMenuOptions()`
   * `getMenuOptions()`
+  * `requireUserLevel()`
+  * `requireUserPermission()`
+  * `parseWidget()`
 
 Bolt\Config
 ================================================================================
@@ -551,4 +551,3 @@ Bolt v3.2
 
 Bolt v4.0
 --------------------------------------------------------------------------------
-
