@@ -251,6 +251,7 @@ To be entirely removed in v4.0
 ##### Removed Constants
 
 ##### Remove Properties
+  * `$menuoptions`
 
 ##### Removed Functions
 
