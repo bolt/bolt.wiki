@@ -50,6 +50,7 @@ Bolt\Application
 
 ##### Remove Properties
   * `$app['log']`
+  * `$app['request.client_ip']`
 
 ##### Removed Functions
   * `getDBOptions()`
