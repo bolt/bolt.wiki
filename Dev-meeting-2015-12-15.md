@@ -8,6 +8,7 @@ Agenda
 * Vote on setting default branch to `release/2.2`
 * Release management/managers (stable & dev)
 * Documentation site
+* PHP minimum version
 
 Log
 ===
