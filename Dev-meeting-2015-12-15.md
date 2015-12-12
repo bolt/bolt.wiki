@@ -8,7 +8,7 @@ Agenda
 * Vote on setting default branch to `release/2.2`
 * Release management/managers (stable & dev)
 * Documentation site
-* PHP minimum version
+* PHP minimum version c.f. https://bolt.cm/newsitem/bolt-2-2-0-released
 
 Log
 ===
