@@ -1,18 +1,18 @@
 [Release process RFC is here](https://github.com/bolt/bolt/issues/2985)  
-[2.x Refactoring planning is here](https://github.com/bolt/bolt/wiki/Bolt-2.x-Refactoring)  
-[3.0 planning discussion is here](https://github.com/bolt/bolt/issues/1913)  
+[~~2.x~~ 3.x Refactoring planning is here](https://github.com/bolt/bolt/wiki/Bolt-2.x-Refactoring)  
+[3.0 planning discussion is here](https://discuss.bolt.cm/d/112-bolt-version-roadmap-changes)  
 [Historical roadmap on Bolt Docs](https://docs.bolt.cm/roadmap)  
 [Release History](https://github.com/bolt/bolt/wiki/Release-History)  
 
 # Versioning and Support
 
 - Bolt 2.2 - Support PHP >= 5.3.3 (Symfony 2.6 - current)
-- Bolt 2.3 - Support PHP >= 5.4.16 (Symfony 2.7 - May 2015)
-- Bolt 3.0 - Support PHP >= 5.5.9 (Symfony 3.0 - November 2015)
+- Bolt 3.0 - Support PHP >= 5.4.16 (Symfony 2.8 - November 2015)
+- Bolt 4.0 - Support PHP >= 5.5.9 (Symfony 3.0 - November 2015)
 
 # Upcoming: 
 
-## Bolt 2.3
+## Bolt 3.0
 
 ### Estimated Dates
 
@@ -20,8 +20,9 @@
 |--------------|-------------------|-----------------------|
 | ~~Feature~~  | ~~04 June 2015~~  | ~~13 September 2015~~ |
 | Bug Fix      | 14 September 2015 | ~~11 October 2015~~   |
-|              |                   | 06 December 2015      |
-| Release      | 07 December 2015  | n/a                   |
+|              |                   | ~~06 December 2015~~  |
+|              |                   | 14 February 2016      |
+| Release      | 15 February 2016  | n/a                   |
 
 ### Proposed Features
 
@@ -36,15 +37,15 @@
 
 # Planning: 
 
-## Bolt 2.4
+## Bolt 3.1
 
 ### Estimated Dates
 
 | Window   | Open (09:00 UTC) | Close (midnight UTC) |
 |----------|------------------|----------------------|
-| Feature  | 07 December 2015 | 31 January 2016      |
-| Bug Fix  | 01 February 2016 | 22 February 2016     |
-| Release  | 22 February 2016 | n/a                  |
+| Feature  | 15 February 2016 | 06 March 2016        |
+| Bug Fix  | 07 March 2016    | 20 March 2016        |
+| Release  | 21 March 2016    | n/a                  |
 
 ### Proposed Features
 
