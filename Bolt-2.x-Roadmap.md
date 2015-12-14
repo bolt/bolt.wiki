@@ -32,8 +32,9 @@
 * ContentType object (@rossriley) **[complete]**
 * EntityManager (@rossriley) **[complete]**
 * QueryBuilder queries (@rossriley & @GawainLynch) **[complete]**
-* Controller, Request/Response refactor (@CarsonF & @GawainLynch)  **[complete]**
-* Refactoring Widgets (@bobdenotter) [in progress] 
+* Controller, Request/Response refactor (@CarsonF & @GawainLynch) **[complete]**
+* Refactoring Widgets (@bobdenotter) **[complete]**
+* New extension model (@CarsonF & @GawainLynch) **[in progress]**
 
 # Planning: 
 
