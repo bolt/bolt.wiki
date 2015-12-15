@@ -117,6 +117,23 @@ To be entirely removed in v4.0
   * `requireUserPermission()`
   * `parseWidget()`
 
+Bolt\Cache
+================================================================================
+
+##### Deprecated Constants
+
+##### Deprecated Properties
+
+##### Deprecated Functions
+  * `clearCache()`
+
+##### Removed Constants
+
+##### Remove Properties
+
+##### Removed Functions
+
+
 Bolt\Config
 ================================================================================
 
