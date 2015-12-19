@@ -16,7 +16,9 @@ dump.php
 pimple.json
 ```
 
-`dump.php`
+#### Pimple Integration
+
+Create the file `dump.php` in your Bolt directory and add:
 ```php
 <?php
 
@@ -32,7 +34,7 @@ $app->boot();
 $pdp->dump($app);
 ```
 
-Run:
+Then run:
 ```
 php dump.php
 ```
