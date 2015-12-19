@@ -3,6 +3,7 @@
 * Symfony Plugin
 * Twig Support
 
+#### Files
 `~/.gitconfig`
 ```
 [core]
