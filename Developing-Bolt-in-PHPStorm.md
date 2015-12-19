@@ -31,3 +31,8 @@ $app->register($pdp);
 $app->boot();
 $pdp->dump($app);
 ```
+
+Run:
+```
+php dump.php
+```
