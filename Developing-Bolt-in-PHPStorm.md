@@ -1,4 +1,7 @@
 #### Plugins
+
+Go to Settings > Plugins > Browse
+
 * Silex Plugin
 * Symfony Plugin
 * Twig Support
