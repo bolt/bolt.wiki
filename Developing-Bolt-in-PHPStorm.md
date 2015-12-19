@@ -1,3 +1,8 @@
+#### Plugins
+* Silex Plugin
+* Symfony Plugin
+* Twig Support
+
 `~/.gitconfig`
 ```
 [core]
