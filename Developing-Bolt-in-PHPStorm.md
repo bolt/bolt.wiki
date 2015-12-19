@@ -18,6 +18,10 @@ pimple.json
 
 #### Pimple Integration
 
+Install `sorien/silex-pimple-dumper` as a global Composer package
+```
+composer require -g sorien/silex-pimple-dumper
+```
 Create the file `dump.php` in your Bolt directory and add:
 ```php
 <?php
