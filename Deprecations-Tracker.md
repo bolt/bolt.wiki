@@ -58,7 +58,7 @@ Bolt\Application
 Bolt\BaseExtension
 ================================================================================
 
-To be entirely removed in v4.0
+Class removed
 
 ##### Deprecated Constants
   * All
