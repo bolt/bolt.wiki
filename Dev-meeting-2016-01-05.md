@@ -3,6 +3,9 @@ Agenda
 
 * New extension model
   * How to communicate with extension devs
+  * What to recommended as branch names for extension repositories, e.g.
+    - `bolt-2` — Bolt v2 extension code
+    - `master` — Bolt-next extension code
 * Version 3 documentation site
 * Release management/managers (stable & dev)
 * Documentation site
