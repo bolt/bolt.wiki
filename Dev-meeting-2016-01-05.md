@@ -12,7 +12,7 @@ Agenda
   * Ross's PR
   * Carson & Jared's plan
   * Should we add generated API-docs?
-* RFCs — Stay on fora, or resume GitHub use
+* RFCs — Stay on forums, or resume GitHub use
 * PHP minimum version 
   * c.f. https://bolt.cm/newsitem/bolt-2-2-0-released
   * c.f. https://github.com/bolt/bolt/pull/4510#issuecomment-158612476
