@@ -12,6 +12,7 @@ Agenda
   * Ross's PR
   * Carson & Jared's plan
   * Should we add generated API-docs?
+  * Should we add cheatsheet.bolt.cm to the docs? 
 * RFCs — Stay on forums, or resume GitHub use
 * PHP minimum version 
   * c.f. https://bolt.cm/newsitem/bolt-2-2-0-released
