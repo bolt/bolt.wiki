@@ -17,6 +17,8 @@ Agenda
   * c.f. https://bolt.cm/newsitem/bolt-2-2-0-released
   * c.f. https://github.com/bolt/bolt/pull/4510#issuecomment-158612476
   * https://github.com/bolt/bolt/pull/4510
+* Introducing Phillipp
+
 
 Log
 ===
