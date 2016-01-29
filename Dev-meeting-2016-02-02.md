@@ -7,6 +7,8 @@ Agenda
 * Version 3 documentation site
   * Should we add generated API-docs?
   * Should we add cheatsheet.bolt.cm to the docs? 
+  * Third navigation level for cleaner docs
+  * Better searchable docs using Algolia.com's service (free for us and almost no work) (https://community.algolia.com/docsearch/)
 
 
 Log
