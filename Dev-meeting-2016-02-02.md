@@ -12,7 +12,7 @@ Agenda
   * Should we add cheatsheet.bolt.cm to the docs? 
   * Third navigation level for cleaner docs
   * Better searchable docs using Algolia.com's service (free for us and almost no work) (https://community.algolia.com/docsearch/)
-
+* Rethinking the base-2016 theme (See #4792)
 
 Log
 ===
