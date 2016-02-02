@@ -11,7 +11,7 @@ Agenda
   * Should we add generated API-docs?
   * Should we add cheatsheet.bolt.cm to the docs? 
   * Third navigation level for cleaner docs
-  * Better searchable docs using Algolia.com's service (free for us and almost no work) (https://community.algolia.com/docsearch/)
+  * Better searchable docs using [Algolia.com's service](https://community.algolia.com/docsearch/) (free for us and almost no work)
 * Rethinking the base-2016 theme ([See #4792](https://github.com/bolt/bolt/issues/4792))
 
 Log
