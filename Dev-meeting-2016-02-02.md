@@ -1,6 +1,9 @@
 Agenda
 ======
 
+* Exception handling
+  * General
+  * Storage Layer
 * New extension model
   * How to communicate with extension devs
 * Release management/managers (stable & dev)
