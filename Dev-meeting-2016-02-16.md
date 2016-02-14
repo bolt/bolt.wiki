@@ -4,6 +4,7 @@ Agenda
 * New extension model
   * How to communicate with extension devs
 * Release management/managers (stable & dev)
+* BC on controller classes, c.f. #4652 & #4665
 
 Log
 ===
