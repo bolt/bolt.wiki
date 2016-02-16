@@ -1,6 +1,7 @@
 Agenda
 ======
 
+* Alpha 4 & 5, & beta timing
 * New extension model
   * How to communicate with extension devs
 * Release management/managers (stable & dev)
