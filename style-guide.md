@@ -12,6 +12,5 @@ This page will server as an index. Feel free to add stuff.
 * This could be you!! YES! Quick!!
 * ...
 
-## Sub pages
-
+## Index
 * [what are we gonna put in the style guide]
