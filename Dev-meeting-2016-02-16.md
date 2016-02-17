@@ -103,7 +103,7 @@ gawainlynch> ping Bopp carsonfull phillipp rarila rossriley SahAssar slick0
 <Bopp> I'd love to, but with Docs and Base theme, i'm booked!
 <gawainlynch> phillipp?
 <phillipp> i am bad at those things
-<Bopp> I can ask Peter, Evert, Sebastiaan or Anke?
+<Bopp> I can ask Peter, Evert, Sebastiaan, Derk or Anke?
 <phillipp> who did the bolt logo?
 <gawainlynch> Bopp: That's be great
 <Bopp> I'll do that! 
@@ -119,7 +119,7 @@ gawainlynch> ping Bopp carsonfull phillipp rarila rossriley SahAssar slick0
 <Bopp> gawainlynch: I'll cherry-pick into master ;-)
 <gawainlynch> Bopp: Thank you… stepping back from my console ;-)
 <gawainlynch> …and
-<Bopp> rarila: yes, it IS a nice logo. It looks nice. However, there has been no design brief, no inventorty of a usecase, etc. 
+<Bopp> rarila: yes, it IS a nice logo. It looks nice. However, there has been no design brief, no inventory of a usecase, etc. 
 <Bopp> rarila: in other words, it _looks_ nice, but it's not _good_.
 * slick0 likes the current logo
 <gawainlynch> Sure but I can't tell you how much crap I have had from UI people on our current one (that I quite like)
