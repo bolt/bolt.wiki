@@ -1,7 +1,7 @@
 Welcome to the Bolt wiki!
 
 * In Progress
-  * [Bolt style guide plan] (https://github.com/bolt/bolt/wiki/bolt-style-guide-plan)
+  * [Bolt style guide plan] (https://github.com/bolt/bolt/wiki/style-guide)
   * [[Bolt 2.x Roadmap]]
   * [[Bolt 2.x Refactoring]]
 
