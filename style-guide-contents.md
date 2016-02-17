@@ -1,6 +1,6 @@
 # Style guide content
 
-1. [What will be in the style guide](#what)
+1. [What will be in the style guide](#what-will-be-in-the-style-guide)
 
 ## What will be in the style guide
 From the meeting first things we want to make sure that are in de the style guide are:
