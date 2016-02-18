@@ -13,4 +13,10 @@ This page will server as an index. Feel free to add stuff.
 * ...
 
 ## Index
-* [what are we gonna put in the style guide](https://github.com/bolt/bolt/wiki/style-guide-contents)
+* Grid
+* Code Structure
+* Colors
+* Typography
+* Buttons
+* Forms
+* Patterns
