@@ -9,6 +9,7 @@ This page will server as an index. Feel free to add stuff.
 * [Peter Boorsma](https://github.com/peterboorsma)
 * [Sebastiaan Bonardt] (https://github.com/sbonardt)
 * [Anke Willems] (https://github.com/anketwokings)
+* [Derk Duit] (https://github.com/Dsduit)
 * This could be you!! YES! Quick!!
 * ...
 
