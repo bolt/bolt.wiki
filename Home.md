@@ -1,20 +1,4 @@
-Welcome to the Bolt wiki!
+![Bolt logo](https://docs.bolt.cm/v16/view/images/bolt-logo.png)
 
-* In Progress
-  * [Bolt style guide plan] (https://github.com/bolt/bolt/wiki/style-guide)
-  * [[Bolt 2.x Roadmap]]
-  * [[Bolt 2.x Refactoring]]
+Bolt is a simple CMS written in PHP. It is based on Silex and Symfony components, uses Twig and either SQLite, MySQL or PostgreSQL.
 
-* i18n
-  * [[Adding a translation]]
-  * [[bolt i18n proposal]]
-  * [[i18n for twig template writers]]
-
-* Discussions
-  * [[Keeping it lightweight and simple]]
-
-* Design documents
-  * [[Marketplace design]]
-
-* To do list: 
-  * [[Things to work on, during Böltcamp]]
