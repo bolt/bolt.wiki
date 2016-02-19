@@ -4,7 +4,7 @@ OK, so we need a style guide, following a good idea from the meeting on https://
 
 This page will server as an index. Feel free to add stuff.
 
-## The Style Guide team/people interested in participating, as per writing this page:
+## The Style Guide team/people interested in participating:
 
 * [Peter Boorsma](https://github.com/peterboorsma)
 * [Sebastiaan Bonardt] (https://github.com/sbonardt)
@@ -14,10 +14,28 @@ This page will server as an index. Feel free to add stuff.
 * ...
 
 ## Index
-* Grid
-* Code Structure
-* Colors
-* Typography
-* Buttons
-* Forms
-* Patterns
+
+Approach:
+
+The purpose of the first style guide is to make an inventory of all the various elements the backend has and how they are styled _currently_. Not to make a new style. In order to do that, we need to discern and have a good view of all the elements in place.
+
+So first steps:
+
+1 make an inventory of items/what to include in first setup style guide
+2 set up a proper style guide environment (PatternLab)
+3 assigning items, splitting up the pieces, and work on it in a custom PatternLab environment
+
+
+### 1 Style Guide contents (in order), making an inventory
+
+1 Logo
+2 Colors
+3 Typography
+4 Buttons
+5 Form elements
+
+### 2 set up a proper style guide environment (PatternLab)
+
+I've started on setting up a PatternLab environment for us to work on: Details will follow
+
+### Assigning items, work
