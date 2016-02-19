@@ -21,18 +21,18 @@ The purpose of the first style guide is to make an inventory of all the various 
 
 So first steps:
 
-1 make an inventory of items/what to include in first setup style guide
-2 set up a proper style guide environment (PatternLab)
-3 assigning items, splitting up the pieces, and work on it in a custom PatternLab environment
+1. make an inventory of items/what to include in first setup style guide
+2. set up a proper style guide environment (PatternLab)
+3. assigning items, splitting up the pieces, and work on it in a custom PatternLab environment
 
 
 ### 1 Style Guide contents (in order), making an inventory
 
-1 Logo
-2 Colors
-3 Typography
-4 Buttons
-5 Form elements
+1. Logo
+2. Colors
+3. Typography
+4. Buttons
+5. Form elements
 
 ### 2 set up a proper style guide environment (PatternLab)
 
