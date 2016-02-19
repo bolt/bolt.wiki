@@ -38,4 +38,4 @@ So first steps:
 
 I've started on setting up a PatternLab environment for us to work on: Details will follow
 
-### Assigning items, work
+### 3 Assigning items, work
