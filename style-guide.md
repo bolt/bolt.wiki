@@ -21,10 +21,10 @@ The purpose of the first style guide is to make an inventory of all the various 
 
 So first steps:
 
-1. make an inventory of items/what to include in first setup style guide
+1. make an inventory of items/what to include in first setup style guide, based on whats in Bolt backend _now_
 2. set up a proper style guide environment (PatternLab)
 3. assigning items, splitting up the pieces, and work on it in a custom PatternLab environment
-
+4. signing of on things done, and in the future improving and refactoring
 
 ### 1 Style Guide contents (in order), making an inventory
 
