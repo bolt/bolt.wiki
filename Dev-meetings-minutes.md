@@ -14,4 +14,4 @@
 * [Dev meeting 2015-12-01](https://github.com/bolt/bolt/wiki/dev-meeting-2015-12-01)
 * [Dev meeting 2015-11-24](https://github.com/bolt/bolt/wiki/dev-meeting-2015-11-24)
 * [Dev meeting 2015-11-17](https://github.com/bolt/bolt/wiki/dev-meeting-2015-11-17)
-* [Dev meeting 2015-11-10](https://github.com/bolt/bolt/wiki/dev-meeting-2015-12-10)
+* [Dev meeting 2015-11-10](https://github.com/bolt/bolt/wiki/dev-meeting-2015-11-10)
