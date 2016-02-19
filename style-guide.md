@@ -33,7 +33,7 @@ So first steps:
 3. Typography
 4. Buttons
 5. Form elements
-
+6. ...
 ### 2 set up a proper style guide environment (PatternLab)
 
 I've started on setting up a PatternLab environment for us to work on: Details will follow
