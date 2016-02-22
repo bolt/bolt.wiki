@@ -35,8 +35,8 @@ So first steps:
 5. Form elements
 6. -
 
-### 2 set up a proper style guide environment (PatternLab)
+### 2 set up a proper style guide environment (~~PatternLab~~)
 
-I've started on setting up a PatternLab environment for us to work on: Details will follow
+I've started on setting up a ~~patternlab~~ first setup Styleguide in Bolt with @bobdenotter: Details will follow
 
 ### 3 Assigning items, work
