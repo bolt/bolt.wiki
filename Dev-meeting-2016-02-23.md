@@ -13,7 +13,7 @@ Agenda
   * Working on updating the codebase: Silex app, allow for more levels of hierarchy
   * Integrated the cheatsheet
   * Some things left: https://github.com/bolt/docs/issues/303
-* The Styleguide
+* The Styleguide - https://github.com/bolt/bolt/wiki/style-guide
 * New default theme. Some comments about the new approach
 
 Log
