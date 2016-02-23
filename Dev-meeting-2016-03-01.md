@@ -1,6 +1,8 @@
 Agenda
 ======
 
+* Release schedule
+
 Log
 ===
 
