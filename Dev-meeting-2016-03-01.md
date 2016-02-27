@@ -16,7 +16,8 @@ as LTS, just closed to features
 starting to make me shiver a bit
 <gawainlynch> Obviously the "against" would be how that will impact the 
 development team's spread
-<gawainlynch> Then again, we're close to v3… so maybe just declare 2.2 bugfix only… EoS
+<gawainlynch> Then again, we're close to v3… so maybe just declare 2.2 bugfix 
+only… EoS
 ```
 Log
 ===
