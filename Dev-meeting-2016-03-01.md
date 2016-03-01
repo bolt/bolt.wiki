@@ -20,6 +20,8 @@ Agenda
   * Improved Javascipt backend code
   * New base theme
   * New docs
+  * New controller & routing layer
+  * Web asset queues
   * _(I'm positive i've forgotten some important parts.. Please add)_
 
 
