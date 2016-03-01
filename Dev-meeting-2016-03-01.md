@@ -1,7 +1,6 @@
 Agenda
 ======
 
-* Release schedule, c.f. https://github.com/bolt/bolt/issues/2985
 * Issues needing escalation
 * 2.2 branch
   * Should we declare a block on feature additions
@@ -30,10 +29,6 @@ Agenda
 
 Log
 ===
-
-```
-<insert log here>
-```
 
 ```
 <gawainlynch> ping Bopp carsonfull gawainlynch ('cause I can) phillipp rossriley SahAssar slick0 … rarila in absentia
