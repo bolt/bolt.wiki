@@ -13,6 +13,7 @@ Agenda
 * Doing weekly or twice-a-week blogposts on Bolt.cm, ramping up to the 3.0.0 release. Subjects:
   * New Storage layer
   * New Extensions structure
+  * Repeater fields
   * Backend UI refresh
   * Widgets
   * Refactored sessions
