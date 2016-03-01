@@ -10,6 +10,19 @@ Agenda
   * 2.x branches would (obviously) stay 5.3.3 compat too
   * Obviously the "against" would be how that will impact the development team's spread
   * We're close to v3… so maybe just declare 2.2 bugfix only… EoS
+* Doing weekly or twice-a-week blogposts on Bolt.cm, ramping up to the 3.0.0 release. Subjects:
+  * New Storage layer
+  * New Extensions structure
+  * Backend UI refresh
+  * Widgets
+  * Refactored sessions
+  * Improved tests / code coverage
+  * Improved Javascipt backend code
+  * New base theme
+  * New docs
+  * _(I'm positive i've forgotten some important parts.. Please add)_
+
+
 
 Log
 ===
