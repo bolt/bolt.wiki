@@ -11,6 +11,7 @@ Agenda
   * Obviously the "against" would be how that will impact the development team's spread
   * We're close to v3… so maybe just declare 2.2 bugfix only… EoS
 * Doing weekly or twice-a-week blogposts on Bolt.cm, ramping up to the 3.0.0 release. Subjects:
+  * _Why_ did we decide to refactor a bunch of things? (SRP, testability, extensibility, etc)
   * New Storage layer
   * New Extensions structure
   * Repeater fields
