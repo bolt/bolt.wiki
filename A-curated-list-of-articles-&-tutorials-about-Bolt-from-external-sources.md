@@ -10,5 +10,5 @@ A](http://leftontheweb.com/blog/2015/10/23/Creating_a_Bolt_theme_from_a_template
  - [4 tips for building a successful CMS](https://opensource.com/business/15/4/four-tips-successful-cms) - By Bob den Otter
  - [One-Pager Made Easy with Bolt](https://medium.com/bolt-cms/one-pager-made-easy-with-bolt-1055322a974e#.p26x7gew5) - By Phillipp Ohlandt
  - [How to Create a Liveblog with Bolt and Pusher](https://medium.com/bolt-cms/how-to-create-a-liveblog-with-bolt-and-pusher-7b887de16ec8) - By Phillipp Ohlandt
-
-
+ - [Migrating Bolt CMS from SQLite to MySQL (MariaDB)](https://www.symfony.fi/entry/migrating-bolt-cms-from-sqlite-to-mysql-mariadb)- By Jani Tarvainen
+ - [Bolt CMS is WordPress done right(er)](https://www.symfony.fi/entry/bolt-is-wordpress-done-right-er) - By Jani Tarvainen
