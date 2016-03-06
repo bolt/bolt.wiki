@@ -3,12 +3,12 @@ This page contains some interesting links to interesting articles or tutorials o
 Wish to add something? Let us know! 
 
  - [Creating a Bolt theme from a template
-A](http://leftontheweb.com/blog/2015/10/23/Creating_a_Bolt_theme_from_a_template/) By Stefan Koompanschap.
+A](http://leftontheweb.com/blog/2015/10/23/Creating_a_Bolt_theme_from_a_template/) - By Stefan Koompanschap.
  - [Dealing With Themes And Layouts With Twig](http://hugogiraudel.com/2013/11/12/themes-layouts-twig/) - By Hugo Giraudel
  - [Using BoltCMS to Build a Small Business Website](http://www.sitepoint.com/using-boltcms-build-small-business-website/) - By Nick Salloum
  - [Record Retrieval and Pagination in Bolt CMS](http://www.sitepoint.com/record-retrieval-pagination-bolt-cms/) - By Nick Salloum
  - [4 tips for building a successful CMS](https://opensource.com/business/15/4/four-tips-successful-cms) - By Bob den Otter
  - [One-Pager Made Easy with Bolt](https://medium.com/bolt-cms/one-pager-made-easy-with-bolt-1055322a974e#.p26x7gew5) - By Phillipp Ohlandt
- - [How to Create a Liveblog with Bolt and Pusher](https://medium.com/bolt-cms/how-to-create-a-liveblog-with-bolt-and-pusher-7b887de16ec8)
+ - [How to Create a Liveblog with Bolt and Pusher](https://medium.com/bolt-cms/how-to-create-a-liveblog-with-bolt-and-pusher-7b887de16ec8) - By Phillipp Ohlandt
 
 
