@@ -10,6 +10,7 @@ Agenda
   * Freeze on rebasing
   * Focus on unit/acceptance tests
 * Change log updates for core team members
+* For the docs: Which "install methods" should we list as 'first class citizens', and how should we name them? 
 
 Log
 ===
