@@ -9,7 +9,7 @@ Agenda
   * Freeze on feature work
   * Freeze on rebasing
   * Focus on unit/acceptance tests
-
+* Change log updates for core team members
 
 Log
 ===
