@@ -13,7 +13,7 @@ Agenda
     * Bob's Bolt-Foundation is almost good to go: https://github.com/bobdenotter/bolt-foundation-theme
     * Would Sahassar have time to help with styling it, this weekend?
   * Upcoming Blog posts: Help needed from Carson, Ross, Rarila and Gawain, for the things Bob is not yet fluent in. 
-  * Packaging script (and accompanying docs) need updating.
+  * Packaging script (and accompanying docs) needs updating.
   * Setting a date for Beta! (23rd?)
 
 Log
