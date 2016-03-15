@@ -1,6 +1,5 @@
 * [Bolt Wiki Home](https://github.com/bolt/bolt/wiki)
-* [Dev Meeting](https://github.com/bolt/bolt/wiki/dev-meetings)
-  * [Dev meetings minutes](https://github.com/bolt/bolt/wiki/dev-meetings-minutes)
+* [Tuesday Dev meetings](https://github.com/bolt/bolt/wiki/Tuesday-Dev-meetings)
 * [Curated list of articles and tutorials](https://github.com/bolt/bolt/wiki/A-curated-list-of-articles-&-tutorials-about-Bolt-from-external-sources)
 * [Bolt internationalisation (i18n)](https://github.com/bolt/bolt/wiki/Adding-a-translation)
   * [Bolt i18n proposal](https://github.com/bolt/bolt/wiki/bolt-i18n-proposal)
