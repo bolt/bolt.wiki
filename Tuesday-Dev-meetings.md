@@ -1,5 +1,7 @@
 The Bolt team has weekly development meetings. The dev-meeting is held in our public IRC channel (#boltcms on Freenode), every Tuesday at 18:30 UTC.
 
+The meetings are public, and you're free to attend. But please stay on subject, for the duration of the meeting. 
+
 ## Past dev meetings minutes
 
 * [Dev meeting 2016-03-15](https://github.com/bolt/bolt/wiki/Dev-meeting-2016-03-15)
