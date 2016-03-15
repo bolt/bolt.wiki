@@ -12,6 +12,7 @@ Agenda
   * Getting a new Base theme 'in beta'.
     * Bob's Bolt-Foundation is almost good to go: https://github.com/bobdenotter/bolt-foundation-theme
     * Would Sahassar have time to help with styling it, this weekend?
+  * Upcoming Blog posts: Help needed from Carson, Ross, Rarila and Gawain, for the things Bob is not yet fluent in. 
 
 Log
 ===
