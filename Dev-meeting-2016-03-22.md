@@ -6,6 +6,7 @@ Agenda
 * [RFC] Translate with an online translation platform #5042 https://github.com/bolt/bolt/issues/5042
 * [RFC] Translation stuff #5056 https://github.com/bolt/bolt/issues/5056
 * Regenerated translation files #5031 https://github.com/bolt/bolt/issues/5031
+* Tagging bolt/thumbs & bolt/filesystem
 
 Log
 ===
