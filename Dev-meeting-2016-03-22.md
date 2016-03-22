@@ -8,7 +8,7 @@ Agenda
 * Regenerated translation files [#5031](https://github.com/bolt/bolt/issues/5031)
 * Tagging bolt/thumbs & bolt/filesystem
 * Should we revert [#3005](https://github.com/bolt/bolt/issues/3005 ? (see [#5071](https://github.com/bolt/bolt/issues/5071)
-* New docs coming together: docs-v3.bolt.cm
+* New docs coming together: https://docs-v3.bolt.cm
 * New Base theme in progress
 
 
