@@ -7,6 +7,7 @@ Agenda
 * [RFC] Translation stuff #5056 https://github.com/bolt/bolt/issues/5056
 * Regenerated translation files #5031 https://github.com/bolt/bolt/issues/5031
 * Tagging bolt/thumbs & bolt/filesystem
+* Should we revert #3005? (see #5071)
 
 Log
 ===
