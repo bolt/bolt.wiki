@@ -15,7 +15,17 @@ Agenda
 Actionable Items
 ================
 
-* 
+* Bopp
+  * [#5084 notices in frontend on first pageview after cache clear](https://github.com/bolt/bolt/issues/5084)
+  * [#5085 [BUG][UX] back-end publish process quirks](https://github.com/bolt/bolt/issues/5085)
+* rossriley
+  * [#5072 [BUG] Uniqueness of field names in repeater field](https://github.com/bolt/bolt/issues/5072)
+* GL, CF, BdO, RR — docs
+* slick0 — fleeing back to Reddit
+* phillipp — search stuff
+* Gawain & Carson — Extension error handling for v2 extensions
+* Gawain — Extension docs
+* Gawain — Reach out to top 20 extension authors
 
 Log
 ===
