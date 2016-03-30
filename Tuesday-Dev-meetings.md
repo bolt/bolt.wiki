@@ -2,6 +2,10 @@ The Bolt team has weekly development meetings. The dev-meeting is held in our pu
 
 The meetings are public, and you're free to attend. But please stay on subject, for the duration of the meeting. 
 
+## Next dev meeting
+
+* [Dev meeting 2016-04-05](https://github.com/bolt/bolt/wiki/Dev-meeting-2016-04-05)
+
 ## Past dev meetings minutes
 
 * [Dev meeting 2016-03-29](https://github.com/bolt/bolt/wiki/Dev-meeting-2016-03-29)
