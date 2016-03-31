@@ -1,7 +1,7 @@
 Agenda
 ======
 
-* Removing `{{ fileds() }}`
+* Removing `{{ fields() }}`
 
 Actionable Items
 ================
