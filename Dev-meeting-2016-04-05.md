@@ -198,4 +198,41 @@ Log
 <bopp> :-)
 <SahAssar> I'mma let yall finish, but i'm getting back in this when i get home 😊
 <bopp> https://github.com/bolt/bolt/labels/Beta-blocker <- 5 issues. 
+bopp> one sec..
+<bopp> argh. 
+<bopp> :-)
+<SahAssar> I'mma let yall finish, but i'm getting back in this when i get home 😊
+<bopp> https://github.com/bolt/bolt/labels/Beta-blocker <- 5 issues. 
+<bopp> That seems like a reasonable list, right? Two of them have PR's in the queue
+<phillipp> especially the last one, with the broken admin links bugs me :)
+<gawainlynch> I don't object at all, but I don't think #5104 rates as a beta blocker… that said it should take me a few minutes, so shut-up, Gawain! 
+-[BoltIssueBall]/#boltcms- #5104 [open] Assets queue doesn't filter duplicates anymore. https://github.com/bolt/bolt/issues/5104  — assigned to GawainLynch
+<rixbeck> I'll fix the pager stuff as carsonfull suggested
+<gawainlynch> Thanks mate
+<bopp> #5063 is on rarila's plate, right? 
+-[BoltIssueBall]/#boltcms- #5063 [open] [BUG] Dashboard settings menu broken links https://github.com/bolt/bolt/issues/5063  — assigned to GawainLynch
+<gawainlynch> Nah… that's one of mine
+<bopp> I can have a shot at #5124.
+-[BoltIssueBall]/#boltcms- #5124 [open] Templates output `{{ dump() }}` when not logged in, and more. https://github.com/bolt/bolt/issues/5124 
+<gawainlynch> Ugh… I must have had a line about that in-and-out of buffer so many damn times before
+<carsonfull> bopp: Did you see my comment on that?
+<gawainlynch> ^w^w^w
+<bopp> carsonfull: don't recall
+* bopp (~Bopp@a82-161-179-99.adsl.xs4all.nl) has left #boltcms
+* bopp (~Bopp@a82-161-179-99.adsl.xs4all.nl) has joined #boltcms
+<bopp> sorry!
+<gawainlynch> It was not long before the meeting I think
+<bopp> was eating :-)
+<gawainlynch> bopp: OK… who signed for clearance on that one! :-D
+<bopp> Unilateral BDFL.. ;-)
+<gawainlynch> HAHA!
+<bopp> anyhow, what's with the dump() issue?
+<carsonfull> I don't think debug_show_loggedoff should override debug
+<carsonfull> It should only override the logged in check
+<bopp> carsonfull: Yes, that makes sense. 
+<bopp> I'll update my PR in a bit. 
+<gawainlynch> Yeah… sometimes you wan… ^w^w^w^w
+<carsonfull> Cool
+<bopp> :-)
+<carsonfull> gawainlynch agrees :)
 ```
