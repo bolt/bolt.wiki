@@ -4,7 +4,8 @@ Agenda
 * Blockers
   * Beta 3 or RC 1
 * Templatefields (and repeaters) should NOT allow templateselect. #5143
-* Talk over new branching
+* Talk over first week of new branching
+* Remove `serve` from the git repo and add to docs. c.f. https://github.com/bolt/docs/pull/358
 
 Actionable Items
 ================
