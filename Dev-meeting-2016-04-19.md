@@ -14,6 +14,7 @@ Actionable Items
 ================
 
 * Document templateselect in TemplateFields (and repeaters) @SahAssar
+* Update "Developing Bolt with PHPStorm" for Composer installs
 
 Log
 ===
