@@ -13,7 +13,7 @@ Agenda
 Actionable Items
 ================
 
-* Document templateselect in TemplateFields (and repeaters) @SahAssar>
+* Document templateselect in TemplateFields (and repeaters) @SahAssar
 
 Log
 ===
