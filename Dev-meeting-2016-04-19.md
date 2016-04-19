@@ -2,9 +2,6 @@ Agenda
 ======
 
 * Blockers
-  * Beta 3?
-  * RC? 
-
 * 3.1-dev planning
 * Talk over first week of new branching
 * Templatefields (and repeaters) should NOT allow templateselect. [#5143](https://github.com/bolt/bolt/issues/5143)
