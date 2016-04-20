@@ -32,7 +32,13 @@ Create the file `dump.php` in your Bolt directory and add:
 require_once getenv('HOME') . '/.composer/vendor/autoload.php';
 
 /** @var \Silex\Application $app */
-$app = require_once __DIR__ . '/app/bootstrap.php';
+if (file_exists(__DIR__ . '/app/bootstrap.php')) {
+    $app = require_once __DIR__ . '/app/bootstrap.php';
+} elseif (file_exists(__DIR__ . '/vendor/bolt/bolt/app/bootstrap.php')) {
+    $app = require_once __DIR__ . '/vendor/bolt/bolt/app/bootstrap.php';
+} else {
+    echo "ABORTING: bootstrap.php not found\n";
+}
 $app['pimpledump.output_dir'] = __DIR__;
 
 $pdp = new Sorien\Provider\PimpleDumpProvider();
