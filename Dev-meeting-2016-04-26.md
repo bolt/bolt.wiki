@@ -8,7 +8,6 @@ Agenda
   * Blockers:
     * #4095 Thumbnails/Uploads/FileManager with remote filesystems
     * #5199 [Upgrade] Fatal error in dashboard from getLatest()
-    * #5240 Assets and paths in extensions
     * #5242 More v2 extensions showing up on v3 extend page
 
 Actionable Items
