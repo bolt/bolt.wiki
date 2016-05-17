@@ -1,8 +1,13 @@
 Agenda
 ======
 
+* meet
+
 Actionable Items
 ================
+
+* Perhaps have a meeting
+* Plan to have another meeting
 
 Log
 ===
