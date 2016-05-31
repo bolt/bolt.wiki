@@ -7,7 +7,7 @@ Agenda
 Actionable Items
 ================
 
-* 
+* Clarify release schedule (Gawain)
 
 Log
 ===
