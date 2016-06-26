@@ -2,7 +2,11 @@ Agenda
 ======
 
 * Vision for 3.x, 4.x & 5.x
-  * Need for an otherwise churn free (bc breaking) major
+  * Need for an otherwise churn free (BC breaking) major
+    * What qualifies for removal/BC break:
+      * Marked as deprecated as at 3.0.0 to be removed in 4.0?
+      * Nothing except phputil … and minor library's major version bumps, e.g. slugify v1 to v2
+      * Nothing
 * Policy changes
   * Large features and BC breaking refactors should go under heavier review and discussion
 * Where can team members time be better used, i.e. 
