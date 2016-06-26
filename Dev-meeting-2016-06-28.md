@@ -5,6 +5,10 @@ Agenda
   * Config
   * Exception
   * Storage
+* Vision for 3.x, 4.x & 5.x
+  * Need for an otherwise churn free (bc breaking) major
+* Policy changes
+  * Large features and BC breaking refactors should go under heavier review and discussion
 
 
 Actionable Items
