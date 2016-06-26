@@ -9,7 +9,8 @@ Agenda
   * Is there something that people would like to collectively see done by someone (e.g. Gawain, or Bob, or `<insert name here>`). 
   * Possibilities might include:
     * Config
-    * Exception
+    * Documentation
+    * Exception handling
     * Storage
 
 Actionable Items
