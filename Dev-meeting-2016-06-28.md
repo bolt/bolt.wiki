@@ -16,6 +16,7 @@ Agenda
     * Documentation
     * Exception handling
     * Storage
+* Google Street Maps requiring API key
 
 Actionable Items
 ================
