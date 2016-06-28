@@ -22,7 +22,7 @@ Agenda
 Actionable Items
 ================
 
-* 
+* Policy changes written up (Gawain)
 
 Log
 ===
