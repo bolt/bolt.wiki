@@ -23,6 +23,7 @@ Actionable Items
 ================
 
 * Policy changes written up (Gawain)
+* Maps PR (Svante)
 
 Log
 ===
