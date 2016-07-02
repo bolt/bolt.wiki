@@ -10,6 +10,7 @@ Agenda
     * Exception handling
     * Storage
 * Google Street Maps requiring API key
+* Dropping the "composer install" part of the Travis acceptance test runs
 
 Actionable Items
 ================
