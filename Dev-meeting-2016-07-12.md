@@ -25,10 +25,6 @@ Log
 ===
 
 ```
-<insert fish sticks and carrots here>
-```
-
-```
 <gawainlynch> ping Bopp carsonfull dantleech_ gawainlynch phillipp rarila rixbeck rossriley SahAssar slick0 
 <phillipp> here
 <SahAssar> GOOOOOOOOOOOD EVENING VIETNAM
