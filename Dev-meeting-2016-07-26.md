@@ -1,6 +1,7 @@
 Agenda
 ======
 
+* End of 2.2 LTS … set a date
 * Interest in a CMF content type component? (Dan)
 * Team pages
 * Job pages
