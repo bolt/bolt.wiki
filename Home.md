@@ -1,4 +1,4 @@
-![Bolt logo](https://docs.bolt.cm/images/bolt.png)
+![Bolt logo](https://bolt.cm/files/2016-07/bolt-logo.png)
 
 Bolt is a simple CMS written in PHP. It is based on Silex and Symfony components, uses Twig and either SQLite, MySQL or PostgreSQL.
 
