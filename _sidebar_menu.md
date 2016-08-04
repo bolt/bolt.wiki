@@ -10,3 +10,11 @@
   * [Bolt V2.X Refactoring](https://github.com/bolt/bolt/wiki/Bolt-2.x-Refactoring)
 * [Bolt Marketplace](https://github.com/bolt/bolt/wiki/Marketplace-Design)
 * [BöltCamp](https://github.com/bolt/bolt/wiki/Things-to-work-on%2C-during-B%C3%B6ltcamp)
+* Core Team
+  * Bug/feature Process
+    * [Assigned issues guidelines](https://github.com/bolt/bolt/wiki/%5BIssues-Process%5D-Assigned-issues-guidelines)
+  * [Release Process](https://github.com/bolt/bolt/wiki/%5BRelease-Process%5D-Overview)
+    * Branching
+      1. …
+      2. …
+      3. [Composer installer](https://github.com/bolt/bolt/wiki/%5BRelease-Process%5D-Branching:-Composer-installer)
