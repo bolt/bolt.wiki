@@ -8,6 +8,8 @@ Agenda
  * jQuery 3.x being added to 3.1
     * Has a lot of BC breaks… should it be in a minor release
     * Should we keep our shipped jQuery loadable for FE users
+ * JavaScript debug logging
+    * Should we add a bolt.log() function, so that we can distinguish between dev only console output and error message like logging
 
 Actionable Items
 ================
