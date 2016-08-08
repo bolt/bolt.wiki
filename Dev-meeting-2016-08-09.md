@@ -5,6 +5,9 @@ Agenda
     * 3.2 — Exception handling, caching, request cycle (presently in clean up phase)
     * 3.3 — Meow, unit/functional split, more tests written/replaced
     * 3.4 — Ross vs Storage Layer: The Penultimate Showdown
+* jQuery 3.x being added to 3.1
+    * Correct time? (has a lot of BC breaks)
+    * Should we keep our shipped jQuery loadable for FE users
 
 Actionable Items
 ================
