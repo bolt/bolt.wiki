@@ -10,6 +10,7 @@ Agenda
     * Should we keep our shipped jQuery loadable for FE users
  * JavaScript debug logging
     * Should we add a bolt.log() function, so that we can distinguish between dev only console output and error message like logging
+ * 3.0.12 and 3.1 beta 2 releases. Good to go? Later this week? 
 
 Actionable Items
 ================
