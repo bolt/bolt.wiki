@@ -34,7 +34,7 @@
 ### Approved Features
 
 * Exception handling (@GawainLynch) **[in progress]**
-* Response caching with Symfony HTTP Proxy component  **[in progress]**
+* Response caching with Symfony HTTP Proxy component (@GawainLynch) **[in progress]**
 
 ## Bolt 3.3
 
