@@ -1,11 +1,64 @@
 
-* Allow or disallow `<script>` in content (Bob)
-* Sortable relations/selects (Ross)
-* Translations phase I (Gawain)
+## Bolt 3.1
+
+### Estimated Dates
+
+| Window   | Open (09:00 UTC)  | Close (midnight UTC)  |
+|----------|-------------------|-----------------------|
+| Feature  | n/a               | 17 July 2016          |
+| Bug Fix  | 18 July 2016      | 21 August 2016        |
+| Release  | 22 August 2016    | n/a                   |
+
+### Proposed Features
+
+### Approved Features
+
+* Extend page UI refresh (@GawainLynch) **[complete]**
+* Extensions Composer options (@GawainLynch) **[complete]**
+* Nut command to enable, disable, and list details for a user (@GawainLynch) **[complete]**
+
+# Planning: 
+
+## Bolt 3.2
+
+### Estimated Dates
+
+| Window   | Open (09:00 UTC)  | Close (midnight UTC)  |
+|----------|-------------------|-----------------------|
+| Feature  | n/a               | 21 August 2016        |
+| Bug Fix  | 22 August 2016    | 05 September 2016     |
+| Release  | 05 September 2016 | n/a                   |
+
+### Proposed Features
+
+### Approved Features
+
+* Exception handling (@GawainLynch) **[in progress]**
+* Response caching with Symfony HTTP Proxy component  **[in progress]**
+
+## Bolt 3.3
+
+### Estimated Dates
+
+| Window   | Open (09:00 UTC)  | Close (midnight UTC)  |
+|----------|-------------------|-----------------------|
+| Feature  | n/a               |                       |
+| Bug Fix  |                   |                       |
+| Release  |                   | n/a                   |
+
+### Proposed Features
+
+* Translations phase I (@GawainLynch)
+
+### Approved Features
+
+
+
+# Previous:
 
 ## Bolt 3.0
 
-### Estimated Dates
+### Dates
 
 | Window       | Open (09:00 UTC)  | Close (midnight UTC)  |
 |--------------|-------------------|-----------------------|
@@ -17,28 +70,12 @@
 
 ### Proposed Features
 
-
 ### Approved Features
+
 * TaxonomyType object (@rossriley) **[complete]**
 * ContentType object (@rossriley) **[complete]**
 * EntityManager (@rossriley) **[complete]**
 * QueryBuilder queries (@rossriley & @GawainLynch) **[complete]**
 * Controller, Request/Response refactor (@CarsonF & @GawainLynch) **[complete]**
 * Refactoring Widgets (@bobdenotter) **[complete]**
-* New extension model (@CarsonF & @GawainLynch) **[in progress]**
-
-# Planning: 
-
-## Bolt 3.1
-
-### Estimated Dates
-
-| Window   | Open (09:00 UTC) | Close (midnight UTC) |
-|----------|------------------|----------------------|
-| Feature  | 15 February 2016 | 06 March 2016        |
-| Bug Fix  | 07 March 2016    | 20 March 2016        |
-| Release  | 21 March 2016    | n/a                  |
-
-### Proposed Features
-
-### Approved Features
+* New extension model (@CarsonF & @GawainLynch) **[complete]**
