@@ -49,6 +49,7 @@
 ### Proposed Features
 
 * Translations phase I (@GawainLynch)
+* JavaScript debug log (@rarila)
 
 ### Approved Features
 
