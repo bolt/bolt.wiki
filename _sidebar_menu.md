@@ -1,7 +1,7 @@
 * [Bolt Wiki Home](https://github.com/bolt/bolt/wiki)
+* [Bolt 3.x Roadmap](https://github.com/bolt/bolt/wiki/Bolt-3.x-Roadmap)
 * [Tuesday Dev meetings](https://github.com/bolt/bolt/wiki/Tuesday-Dev-meetings)
 * [Curated list of articles and tutorials](https://github.com/bolt/bolt/wiki/A-curated-list-of-articles-&-tutorials-about-Bolt-from-external-sources)
-* [Bolt 3.x Roadmap](https://github.com/bolt/bolt/wiki/Bolt-3.x-Roadmap)
 * [Bolt internationalisation (i18n)](https://github.com/bolt/bolt/wiki/Adding-a-translation)
   * [Bolt i18n proposal](https://github.com/bolt/bolt/wiki/bolt-i18n-proposal)
   * [Bolt i18n for twig template designers](https://github.com/bolt/bolt/wiki/i18n-for-twig-template-writers)
