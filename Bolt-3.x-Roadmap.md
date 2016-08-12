@@ -74,7 +74,7 @@
 * Replace `$app['storage']->getContent` with new storage engine version (@rossriley)
 * Replace legacy search with new storage engine version (@rossriley)
 * Introduce new relation/taxonomy definition syntax (@rossriley)
-* Backend UI refactor (Splitting 'structural' and 'visual' CSS, Updating to Bootstrap 4, allowing backend themes)
+* Backend UI refactor: Splitting 'structural' and 'visual' CSS, Updating to Bootstrap 4, allowing backend themes (@bobdenotter and others)
 
 ### Approved Features
 
