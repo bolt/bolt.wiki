@@ -21,6 +21,15 @@ The following assumptions are made in this guideline.
 
 ² *Secondary, as-needed, branches*
 
+## Goals
+
+Management of branching and release schedules is done with the following goals in mind:
+
+  * Features are (generally) always able to me merged into master
+  * Beta (bug-fix) branches ideally run for 14 days, but adapt to longer requirements as appropriate
+  * Minor releases should be minimal on features
+  * Next major release development branches should be able to be run on the branch stack in parallel with the leading `X.y` & `X.z` branches.
+
 ## Process
 
 ### Large Feature Workflow
