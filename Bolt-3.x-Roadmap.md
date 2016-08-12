@@ -35,6 +35,9 @@
 
 * Exception handling (@GawainLynch) **[in progress]**
 * Response caching with Symfony HTTP Proxy component (@GawainLynch) **[in progress]**
+* Refactor / Improvement of mapping, move to Mapping class rather than array (@rossriley)
+* Improve repeaters to allow custom fields and complex internal fields to work correctly (@rossriley)
+* Fixes to new content search (@rossriley)
 
 ## Bolt 3.3
 
@@ -50,6 +53,7 @@
 
 * Translations phase I (@GawainLynch)
 * JavaScript debug log (@rarila)
+* Dynamic Named Repeater Blocks (@rossriley)
 
 ### Approved Features
 
@@ -67,7 +71,9 @@
 
 ### Proposed Features
 
-* 
+* Replace `$app['storage']->getContent` with new storage engine version (@rossriley)
+* Replace legacy search with new storage engine version (@rossriley)
+* Introduce new relation/taxonomy definition syntax (@rossriley)
 
 ### Approved Features
 
