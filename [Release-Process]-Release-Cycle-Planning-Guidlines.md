@@ -45,8 +45,6 @@ The following assumptions are made in this guideline.
      * Can run concurrently to a major release branch
    * Major release branch
      * as needed
-     * 
-     * 
 3. Release
 
 
