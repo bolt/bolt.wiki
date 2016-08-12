@@ -5,7 +5,7 @@
   * [Bolt i18n proposal](https://github.com/bolt/bolt/wiki/bolt-i18n-proposal)
   * [Bolt i18n for twig template designers](https://github.com/bolt/bolt/wiki/i18n-for-twig-template-writers)
 * [Bolt Style Guide](https://github.com/bolt/bolt/wiki/style-guide)
-* [Bolt V3.x](https://github.com/bolt/bolt/wiki/Bolt-3.x-Roadmap)
+* [Bolt V3.x Roadmap](https://github.com/bolt/bolt/wiki/Bolt-3.x-Roadmap)
 * [Bolt Marketplace](https://github.com/bolt/bolt/wiki/Marketplace-Design)
 * [BöltCamp](https://github.com/bolt/bolt/wiki/Things-to-work-on%2C-during-B%C3%B6ltcamp)
 * Core Team
