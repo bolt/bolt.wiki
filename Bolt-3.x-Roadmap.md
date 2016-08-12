@@ -53,7 +53,25 @@
 
 ### Approved Features
 
+* 
 
+## Bolt 3.4
+
+### Estimated Dates
+
+| Window   | Open (09:00 UTC)  | Close (midnight UTC)  |
+|----------|-------------------|-----------------------|
+| Feature  | n/a               |                       |
+| Bug Fix  |                   |                       |
+| Release  |                   | n/a                   |
+
+### Proposed Features
+
+* 
+
+### Approved Features
+
+* 
 
 # Previous:
 
