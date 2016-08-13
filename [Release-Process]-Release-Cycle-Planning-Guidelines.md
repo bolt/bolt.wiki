@@ -37,6 +37,9 @@ The stacking logic for merges would then look like:
              master [feature target]
 ```
 
+Where `release/A.B` would be merged into `release/X.x`, which would then be merged into
+`release/X.y`, and so on until `master`.
+
 ## Goals
 
 Management of branching and release schedules is done with the following goals in mind:
