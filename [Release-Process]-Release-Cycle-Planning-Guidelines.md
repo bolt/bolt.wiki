@@ -21,6 +21,22 @@ The following assumptions are made in this guideline.
 
 ² *Secondary, as-needed, branches*
 
+The stacking logic for merges would then look like:
+
+```
+           release/A.B
+               |
+           release/X.x [default]
+               |
+           release/X.y
+               |
+           release/X.z
+               |
+           release/N.G
+               |
+             master [feature target]
+```
+
 ## Goals
 
 Management of branching and release schedules is done with the following goals in mind:
