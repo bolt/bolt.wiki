@@ -1,3 +1,4 @@
+For details on scheduling, see the [Release Cycle Planning Guidelines](https://github.com/bolt/bolt/wiki/%5BRelease-Process%5D-Release-Cycle-Planning-Guidelines)
 
 ## Bolt 3.1
 
