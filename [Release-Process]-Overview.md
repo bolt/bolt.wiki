@@ -28,7 +28,7 @@ Open
 Closed
 ---------
 
-- ~~#1111 Dude, where's my car?~~ **[Fixed in #2000]**
+- ~~#911 Dude, where's my car?~~ **[Fixed in #2000]**
 
 Moved
 ---------
