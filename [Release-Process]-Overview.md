@@ -8,6 +8,8 @@ This is intended to document the steps involved in doing a release of Bolt.
  * X.Y -> X.Z -> master
 1. Setting `release/X.Z` to be default branch
 1. Branch `release/X.Z + 1`
+  * Update branch aliases for both `release/X.Z + 1` and `master`
+  * Push new branches
 1. Tag X.Z.0
 1. Release
 
