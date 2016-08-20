@@ -2,6 +2,14 @@
 
 This is intended to document the steps involved in doing a release of Bolt.
 
+1. Declaring `release/X.Y` End of Life,i.e. all PRs to `release/X.Z`
+2. Merging branches
+ * X.Y -> X.Z -> master
+3. Setting `release/X.Z` to be default branch
+4. Branch `release/X.Z + 1`
+5. Tag X.Z.0
+6. Release
+
 ### Assumptions
 
 #### Tracker
