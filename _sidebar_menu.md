@@ -14,6 +14,6 @@
     * [Assigned issues guidelines](https://github.com/bolt/bolt/wiki/%5BIssues-Process%5D-Assigned-issues-guidelines)
   * [Release Process](https://github.com/bolt/bolt/wiki/%5BRelease-Process%5D-Overview)
     * Branching
-      1. …
+      1. [Core](https://github.com/bolt/bolt/wiki/%5BRelease-Process%5D-Branching:-Core)
       2. …
       3. [Composer installer](https://github.com/bolt/bolt/wiki/%5BRelease-Process%5D-Branching:-Composer-installer)
