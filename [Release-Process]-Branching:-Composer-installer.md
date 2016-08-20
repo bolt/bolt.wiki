@@ -5,9 +5,9 @@ Update Composer Install
 -----------------------
 
 This process describes required steps in the Bolt release process, specifically 
-the [bolt/composer-install](https://github.com/bolt/composer-install).
+the [bolt/composer-install](https://github.com/bolt/composer-install) repository.
 
-Assuming the folowing in examples below:
+Assuming the following in examples below:
 - Local `origin` is git@github.com:bolt/composer-install.git
 - Release branch for bolt/bolt stable is master, until the next beta, then 
   branched from master if not previously
