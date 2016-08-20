@@ -22,7 +22,7 @@ Closed
 Moved
 ---------
 
-- #1 Port Bolt to Go to keep [BoltIssueBall] happy https://github.com/bolt/bolt/issues/1 **[Moved to X.Y]**
+- #1 Port Bolt to Go to keep [BoltIssueBall] happy **[Moved to X.Y]**
 ```
 
 * Tracker cleared
