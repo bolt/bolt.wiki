@@ -1,11 +1,8 @@
 New branch preparation
 ======================
 
-Update Composer Install 
------------------------
-
 This process describes required steps in the Bolt release process, specifically 
-the [bolt/composer](https://github.com/bolt/composer) repository.
+the [bolt/composer](https://github.com/bolt/bolt) repository.
 
 Assuming the following in examples below:
 - Local `origin` is git@github.com:bolt/bolt.git
