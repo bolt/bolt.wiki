@@ -1,25 +1,5 @@
 For details on scheduling, see the [Release Cycle Planning Guidelines](https://github.com/bolt/bolt/wiki/%5BRelease-Process%5D-Release-Cycle-Planning-Guidelines)
 
-## Bolt 3.1
-
-### Estimated Dates
-
-| Window   | Open (09:00 UTC)  | Close (midnight UTC)  |
-|----------|-------------------|-----------------------|
-| Feature  | n/a               | 17 July 2016          |
-| Bug Fix  | 18 July 2016      | 21 August 2016        |
-| Release  | 22 August 2016    | n/a                   |
-
-### Proposed Features
-
-### Approved Features
-
-* Extend page UI refresh (@GawainLynch) **[complete]**
-* Extensions Composer options (@GawainLynch) **[complete]**
-* Nut command to enable, disable, and list details for a user (@GawainLynch) **[complete]**
-
-# Planning: 
-
 ## Bolt 3.2
 
 ### Estimated Dates
@@ -27,8 +7,8 @@ For details on scheduling, see the [Release Cycle Planning Guidelines](https://g
 | Window   | Open (09:00 UTC)  | Close (midnight UTC)  |
 |----------|-------------------|-----------------------|
 | Feature  | n/a               | 21 August 2016        |
-| Bug Fix  | 22 August 2016    | 05 September 2016     |
-| Release  | 05 September 2016 | n/a                   |
+| Bug Fix  | 22 August 2016    | 18 September 2016     |
+| Release  | 19 September 2016 | n/a                   |
 
 ### Proposed Features
 
@@ -39,6 +19,8 @@ For details on scheduling, see the [Release Cycle Planning Guidelines](https://g
 * Refactor / Improvement of mapping, move to Mapping class rather than array (@rossriley) **[in progress]**
 * Improve repeaters to allow custom fields and complex internal fields to work correctly (@rossriley)
 * Fixes to new content search (@rossriley)
+
+# Planning: 
 
 ## Bolt 3.3
 
@@ -52,6 +34,7 @@ For details on scheduling, see the [Release Cycle Planning Guidelines](https://g
 
 ### Proposed Features
 
+* Configuration loading (@GawainLynch)
 * Translations phase I (@GawainLynch)
 * JavaScript debug log (@rarila)
 * Dynamic Named Repeater Blocks (@rossriley)
@@ -106,3 +89,22 @@ For details on scheduling, see the [Release Cycle Planning Guidelines](https://g
 * Controller, Request/Response refactor (@CarsonF & @GawainLynch) **[complete]**
 * Refactoring Widgets (@bobdenotter) **[complete]**
 * New extension model (@CarsonF & @GawainLynch) **[complete]**
+
+## Bolt 3.1
+
+### Estimated Dates
+
+| Window   | Open (09:00 UTC)  | Close (midnight UTC)  |
+|----------|-------------------|-----------------------|
+| Feature  | n/a               | 17 July 2016          |
+| Bug Fix  | 18 July 2016      | 21 August 2016        |
+| Release  | 22 August 2016    | n/a                   |
+
+### Proposed Features
+
+### Approved Features
+
+* Extend page UI refresh (@GawainLynch) **[complete]**
+* Extensions Composer options (@GawainLynch) **[complete]**
+* Nut command to enable, disable, and list details for a user (@GawainLynch) **[complete]**
+
