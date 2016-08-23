@@ -99,6 +99,11 @@ sh package.sh ^3.2@beta
 After running the script, which might take a minute or two, you'll have the
 packaged files in the folder `.files/`.
 
+If you're packaging a _stable_ version, you'll need to manually copy the
+`.tar.gz` and `.zip` with the version numbers to `bolt-latest.tar.gz` and
+`bolt-latest.zip` respectively. Doing this will allow people to copy/paste the
+snippet from docs.bolt.cm to easily install Bolt.
+
 Upload the files to bolt.cm/distribution
 ----------------------------------------
 
