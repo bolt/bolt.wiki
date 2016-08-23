@@ -12,6 +12,7 @@ This is intended to document the steps involved in doing a release of Bolt.
   * Push new branches
 1. Tag X.Z.0
 1. Release
+1. Update roadmap (on major or minor releases)
 
 ### Assumptions
 
