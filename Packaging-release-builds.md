@@ -136,18 +136,28 @@ Update the twitter feed @boltcm, to announce the new release there. If you don't
 
 We should also update the newsfeed that's shown in Bolt's backend. To do this, create a new post in https://bolt.cm/pilex. As with the regular news postings, we don't do this for every single 0.0.1 update, but it doesn't hurt to keep it updated regularly. 
 
-
-Update the topics in the IRC channel and Slack channel
+Update the topics in IRC and Slack
+----------------------------------
 
 Finally, we should update the topics in the IRC channel and Slack channel. 
 
-For Slack this is trivial. Just click the message on the top of the screen and edit it. 
-For IRC you'll need to 'op' yourself in order to change it: 
+For Slack this is trivial. Just click the message on the top of the screen and edit it. For IRC you'll need to 'op' yourself in order to change it: 
 
+```
+/msg ChanServ op #boltcms Bopp 
+/topic Message-goes-here.
+```
+
+A good boilerplate for the message is this, but feel free to tweak it to circumstances: 
+
+```
+Welcome to the Bolt CMS community | http://bolt.cm/ | Latest news: Bolt 3.0.12 stable released | Next dev meeting Aug 16 2016 @ 17:30 UTC | 3.1 release scheduled for 22/08 — Testing welcome.
+```
 
 Done
 ----
 
 After all these steps you're done. Grab yourselves a beer, wine or whatever you fancy. 🍻 🍷 🍵
+
 
 [releases]: https://github.com/bolt/bolt/releases
