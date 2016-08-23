@@ -93,7 +93,7 @@ sh package.sh ^3.2@beta
 
 After running the script, which might take a minute or two, you'll have the packaged files in the folder `.files/`. 
 
-Upload the files to bolt.cm/distrubution
+Upload the files to bolt.cm/distribution
 ----------------------------------------
 
 You can upload the files to bolt.cm, using scp: 
@@ -102,6 +102,52 @@ You can upload the files to bolt.cm, using scp:
 scp files/* bolt@bolt.cm:/home/bolt/sites/bolt.cm/distribution/
 ```
 
-This assumes - of course - bolt.cm has your SSH key. If it doesn't, one of the core members
+This assumes - of course - bolt.cm has your SSH key. If it doesn't, one of the core members will get you set up. 
+
+Add the binaries to the release on Github
+-----------------------------------------
+
+On the Github [Releases][releases] page, you can add the binaries to a specific release. The main reason we're doing this, is to prevent people from downloading a tarball directly from github, expecting it to work. 
+
+To do this, edit the release you've just created, and upload the files near the bottom of the page. After uploading, save the page, and you'll have a result similar to this: 
+
+![screen shot 2016-08-23 at 19 02 59](https://cloud.githubusercontent.com/assets/1833361/17901590/5b563c98-6964-11e6-9946-186ea8575e5a.png)
+
+Post about the release on bolt.cm
+---------------------------------
+
+We don't post about every 0.0.1 release on Bolt.cm's news section, because it'd most likely overwhelm people with the amount of releases. We're doing one every week, two weeks tops on average. 
+
+For some releases, we _do_ post on Bolt.cm. Mainly if it's either a Major or Minor release (x.0.0, x.y.0) or a security-related release. 
+
+The easiest way to do this, is to Duplicate one of the news items present in Bolt. The login is at https://bolt.cm/backend. If you don't yet have access, ask one of the other core team members. 
+
+Regardless of whether or not we post a news item about it, we do need to update the 'latest version' in two locations: 
+
+  - https://bolt.cm/backend/editcontent/blocks/10
+  - https://bolt.cm/backend/editcontent/pages/2
+
+Both of those should mention the latest version we've just released. 
+
+Update Twitter and the backend newsfeed
+---------------------------------------
+
+Update the twitter feed @boltcm, to announce the new release there. If you don't have access, ask either Bob, Gawain or Phillip.
+
+We should also update the newsfeed that's shown in Bolt's backend. To do this, create a new post in https://bolt.cm/pilex. As with the regular news postings, we don't do this for every single 0.0.1 update, but it doesn't hurt to keep it updated regularly. 
+
+
+Update the topics in the IRC channel and Slack channel
+
+Finally, we should update the topics in the IRC channel and Slack channel. 
+
+For Slack this is trivial. Just click the message on the top of the screen and edit it. 
+For IRC you'll need to 'op' yourself in order to change it: 
+
+
+Done
+----
+
+After all these steps you're done. Grab yourselves a beer, wine or whatever you fancy. 🍻 🍷 🍵
 
 [releases]: https://github.com/bolt/bolt/releases
