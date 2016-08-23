@@ -1,7 +1,7 @@
 Agenda
 ======
 
- * 
+ * Release process
 
 Actionable Items
 ================
