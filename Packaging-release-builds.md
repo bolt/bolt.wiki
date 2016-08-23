@@ -45,8 +45,11 @@ We use the following format for the naming:
  - `Minor release Bolt X.X.0.` for minor releases according to Semver.
  - `Major release Bolt X.0.0.` for major releases according to Semver.
 
-In the textfield for the description, paste the raw Markdown list of all
-changes, copied from the Changelog.md.
+Make sure the 'Target:'-pulldown is set to the correct version of Bolt that you
+wish to tag a release for. In the textfield for the description, paste the raw
+Markdown list of all changes, copied from the Changelog.md.
+
+If it's a beta release, be sure to check the 'This is a pre-release'-button. 
 
 Setting up the packaging script
 -------------------------------
@@ -66,7 +69,8 @@ is 3.1.2, at the time of this writing.
 Packaging the distribution
 --------------------------
 
-Edit `package.sh` to edit the line at the top that determines the actual filename of the packaged `.zip` and `.tgz` files that will be generated.
+Edit `package.sh` to edit the line at the top that determines the actual
+filename of the packaged `.zip` and `.tgz` files that will be generated.
 
 ```
 VERSION="3.1.0"
@@ -77,7 +81,8 @@ VERSION="3.2.0-beta3"
 
 ```
 
-The next step is to run the packaging script, passing in the version you'd want to package, in the form of a Composer version constraint:
+The next step is to run the packaging script, passing in the version you'd want
+to package, in the form of a Composer version constraint:
 
 ```
 sh package.sh 3.0.x
@@ -91,7 +96,8 @@ or
 sh package.sh ^3.2@beta
 ```
 
-After running the script, which might take a minute or two, you'll have the packaged files in the folder `.files/`. 
+After running the script, which might take a minute or two, you'll have the
+packaged files in the folder `.files/`.
 
 Upload the files to bolt.cm/distribution
 ----------------------------------------
@@ -102,27 +108,38 @@ You can upload the files to bolt.cm, using scp:
 scp files/* bolt@bolt.cm:/home/bolt/sites/bolt.cm/distribution/
 ```
 
-This assumes - of course - bolt.cm has your SSH key. If it doesn't, one of the core members will get you set up. 
+This assumes - of course - bolt.cm has your SSH key. If it doesn't, one of the
+core members will get you set up.
 
 Add the binaries to the release on Github
 -----------------------------------------
 
-On the Github [Releases][releases] page, you can add the binaries to a specific release. The main reason we're doing this, is to prevent people from downloading a tarball directly from github, expecting it to work. 
+On the Github [Releases][releases] page, you can add the binaries to a specific
+release. The main reason we're doing this, is to prevent people from
+downloading a tarball directly from github, expecting it to work.
 
-To do this, edit the release you've just created, and upload the files near the bottom of the page. After uploading, save the page, and you'll have a result similar to this: 
+To do this, edit the release you've just created, and upload the files near the
+bottom of the page. After uploading, save the page, and you'll have a result
+similar to this:
 
 ![screen shot 2016-08-23 at 19 02 59](https://cloud.githubusercontent.com/assets/1833361/17901590/5b563c98-6964-11e6-9946-186ea8575e5a.png)
 
 Post about the release on bolt.cm
 ---------------------------------
 
-We don't post about every 0.0.1 release on Bolt.cm's news section, because it'd most likely overwhelm people with the amount of releases. We're doing one every week, two weeks tops on average. 
+We don't post about every 0.0.1 release on Bolt.cm's news section, because it'd
+most likely overwhelm people with the amount of releases. We're doing one every
+week, two weeks tops on average.
 
-For some releases, we _do_ post on Bolt.cm. Mainly if it's either a Major or Minor release (x.0.0, x.y.0) or a security-related release. 
+For some releases, we _do_ post on Bolt.cm. Mainly if it's either a Major or
+Minor release (x.0.0, x.y.0) or a security-related release.
 
-The easiest way to do this, is to Duplicate one of the news items present in Bolt. The login is at https://bolt.cm/backend. If you don't yet have access, ask one of the other core team members. 
+The easiest way to do this, is to Duplicate one of the news items present in
+Bolt. The login is at https://bolt.cm/backend. If you don't yet have access,
+ask one of the other core team members.
 
-Regardless of whether or not we post a news item about it, we do need to update the 'latest version' in two locations: 
+Regardless of whether or not we post a news item about it, we do need to update
+the 'latest version' in two locations:
 
   - https://bolt.cm/backend/editcontent/blocks/10
   - https://bolt.cm/backend/editcontent/pages/2
@@ -132,32 +149,41 @@ Both of those should mention the latest version we've just released.
 Update Twitter and the backend newsfeed
 ---------------------------------------
 
-Update the twitter feed @boltcm, to announce the new release there. If you don't have access, ask either Bob, Gawain or Phillip.
+Update the twitter feed @boltcm, to announce the new release there. If you
+don't have access, ask either Bob, Gawain or Phillip.
 
-We should also update the newsfeed that's shown in Bolt's backend. To do this, create a new post in https://bolt.cm/pilex. As with the regular news postings, we don't do this for every single 0.0.1 update, but it doesn't hurt to keep it updated regularly. 
+We should also update the newsfeed that's shown in Bolt's backend. To do this,
+create a new post in https://bolt.cm/pilex. As with the regular news postings,
+we don't do this for every single 0.0.1 update, but it doesn't hurt to keep it
+updated regularly.
 
 Update the topics in IRC and Slack
 ----------------------------------
 
 Finally, we should update the topics in the IRC channel and Slack channel. 
 
-For Slack this is trivial. Just click the message on the top of the screen and edit it. For IRC you'll need to 'op' yourself in order to change it: 
+For Slack this is trivial. Just click the message on the top of the screen and
+edit it. For IRC you'll need to 'op' yourself in order to change it:
 
 ```
 /msg ChanServ op #boltcms Bopp 
 /topic Message-goes-here.
 ```
 
-A good boilerplate for the message is this, but feel free to tweak it to circumstances: 
+A good boilerplate for the message is this, but feel free to tweak it to
+circumstances:
 
 ```
-Welcome to the Bolt CMS community | http://bolt.cm/ | Latest news: Bolt 3.0.12 stable released | Next dev meeting Aug 16 2016 @ 17:30 UTC | 3.1 release scheduled for 22/08 — Testing welcome.
+Welcome to the Bolt CMS community | http://bolt.cm/ | Latest news: Bolt 3.0.12
+stable released | Next dev meeting Aug 16 2016 @ 17:30 UTC | 3.1 release
+scheduled for 22/08 — Testing welcome.
 ```
 
 Done
 ----
 
-After all these steps you're done. Grab yourselves a beer, wine or whatever you fancy. 🍻 🍷 🍵
+After all these steps you're done. Grab yourselves a beer, wine or whatever you
+fancy. 🍻 🍷 🍵
 
 
 [releases]: https://github.com/bolt/bolt/releases
