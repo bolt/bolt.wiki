@@ -17,8 +17,8 @@ For details on scheduling, see the [Release Cycle Planning Guidelines](https://g
 * Exception handling (@GawainLynch) **[in progress]**
 * Response caching with Symfony HTTP Proxy component (@GawainLynch) **[in progress]**
 * Refactor / Improvement of mapping, move to Mapping class rather than array (@rossriley) **[in progress]**
-* Improve repeaters to allow custom fields and complex internal fields to work correctly (@rossriley)
-* Fixes to new content search (@rossriley) **[got into 3.1]**
+* Improve repeaters to allow custom fields and complex internal fields to work correctly (@rossriley) **[got into 3.1]**
+* Fixes to new content search (@rossriley)
 
 # Planning: 
 
