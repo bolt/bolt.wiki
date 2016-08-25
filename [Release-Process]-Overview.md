@@ -10,6 +10,10 @@ This is intended to document the steps involved in doing a release of Bolt.
 1. Branch `release/X.Z + 1`
   * Update branch aliases for both `release/X.Z + 1` and `master`
   * Push new branches
+  * Update:
+    * `dev.bolt.cm/repository`
+    * `dev.bolt.cm/sami/sami-config-bolt-api.php`
+    * `dev.bolt.cm/sami/sami-config-bolt-api-internal.php`
 1. Tag X.Z.0
 1. Release
 1. Update roadmap (on major or minor releases)
