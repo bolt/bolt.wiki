@@ -7,7 +7,7 @@ Agenda
 Actionable Items
 ================
 
- * 
+ * Simple yes/no vote on having translation maintainers: https://github.com/bolt/bolt/wiki/Translation-maintainers
 
 Outcomes
 ========
