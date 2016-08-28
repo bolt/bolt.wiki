@@ -1,6 +1,6 @@
 This is a list of maintainers of translations of Bolt.
 
-If you want to help maintain a translation that is not already assigned please contact one of the core members and we'll put your name up here. If you want to change (in a major way) a translation that is already assigned we ask that you coordinate with the person assigned to it to avoid any misunderstandings or overlaps. We don't bite, so don't be afraid :)
+If you want to help maintain a translation that is not already assigned please contact one of the core members and we'll put your name up here. If you want to make major changes to a translation that is already assigned we ask that you coordinate with the person assigned to it to avoid any misunderstandings or overlaps. We don't bite, so don't be afraid :)
 
 | Locale/language | Maintainer      |
 | ----------------| --------------- |
