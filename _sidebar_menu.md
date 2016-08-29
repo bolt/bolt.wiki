@@ -18,3 +18,4 @@
       1. [Core](https://github.com/bolt/bolt/wiki/%5BRelease-Process%5D-Branching:-Core)
       2. …
       3. [Composer installer](https://github.com/bolt/bolt/wiki/%5BRelease-Process%5D-Branching:-Composer-installer)
+    * [Packaging](https://github.com/bolt/bolt/wiki/%5BRelease-Process%5D-Packaging:-Release-builds)
