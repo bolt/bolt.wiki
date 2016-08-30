@@ -7,5 +7,6 @@ If you want to help maintain a translation that is not already assigned please c
 | en_GB           | N/A (see below) |
 | nl_NL           | bobdenotter     |
 | sv_SE           | SahAssar        |
+| de_DE           | PhillippOhlandt |
 
 Since en_GB is the source language we do not keep a point person on it. Any changes will usually first be committed to en_GB before being translated in other locales.
