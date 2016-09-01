@@ -1,5 +1,5 @@
 Issues will be assigned to core members if they fit within that members
-expertise.
+expertise and if the issue is not a major feature.
 
 The issue will then be expected to have a followup (as a comment on progress
 or lack thereof) or close within a reasonable time.
