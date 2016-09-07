@@ -102,7 +102,7 @@ packaged files in the folder `.files/`.
 If you're packaging a _stable_ version, you'll need to manually copy the
 `.tar.gz` and `.zip` with the version numbers to `bolt-latest.tar.gz` and
 `bolt-latest.zip` respectively. Doing this will allow people to copy/paste the
-snippet from docs.bolt.cm to easily install Bolt.
+snippet from [docs.bolt.cm][docs] to easily install Bolt.
 
 Upload the files to bolt.cm/distribution
 ----------------------------------------
@@ -139,7 +139,7 @@ week, two weeks tops on average.
 For some releases, we _do_ post on Bolt.cm. Mainly if it's either a Major or
 Minor release (x.0.0, x.y.0) or a security-related release.
 
-The easiest way to do this, is to Duplicate one of the news items present in
+The easiest way to do this, is to duplicate one of the news items present in
 Bolt. The login is at https://bolt.cm/backend. If you don't yet have access,
 ask one of the other core team members.
 
@@ -154,8 +154,8 @@ Both of those should mention the latest version we've just released.
 Update Twitter and the backend newsfeed
 ---------------------------------------
 
-Update the twitter feed @boltcm, to announce the new release there. If you
-don't have access, ask either Bob, Gawain or Phillip.
+Update the twitter feed @boltcm to announce the new release there. If you
+don't have access: ask either Bob, Gawain or Phillip.
 
 We should also update the newsfeed that's shown in Bolt's backend. To do this,
 create a new post in https://bolt.cm/pilex. As with the regular news postings,
@@ -192,3 +192,4 @@ fancy. 🍻 🍷 🍵
 
 
 [releases]: https://github.com/bolt/bolt/releases
+[docs]: https://docs.bolt.cm
