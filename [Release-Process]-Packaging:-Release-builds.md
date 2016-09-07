@@ -158,7 +158,7 @@ Update the twitter feed @boltcm to announce the new release there. If you
 don't have access: ask either Bob, Gawain or Phillip.
 
 We should also update the newsfeed that's shown in Bolt's backend. To do this,
-create a new post in https://bolt.cm/pilex. As with the regular news postings,
+create a new post in https://news.bolt.cm/pilex. As with the regular news postings,
 we don't do this for every single 0.0.1 update, but it doesn't hurt to keep it
 updated regularly.
 
