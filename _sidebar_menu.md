@@ -12,10 +12,9 @@
 * Core Team
   * Bug/feature Process
     * [Assigned issues guidelines](https://github.com/bolt/bolt/wiki/%5BIssues-Process%5D-Assigned-issues-guidelines)
-  * [Packaging release builds](https://github.com/bolt/bolt/wiki/Packaging-release-builds)
   * [Release Process](https://github.com/bolt/bolt/wiki/%5BRelease-Process%5D-Overview)
     * Branching
       1. [Core](https://github.com/bolt/bolt/wiki/%5BRelease-Process%5D-Branching:-Core)
       2. …
       3. [Composer installer](https://github.com/bolt/bolt/wiki/%5BRelease-Process%5D-Branching:-Composer-installer)
-    * [Packaging](https://github.com/bolt/bolt/wiki/%5BRelease-Process%5D-Packaging:-Release-builds)
+  * [Packaging release builds](https://github.com/bolt/bolt/wiki/%5BRelease-Process%5D-Packaging:-Release-builds)
