@@ -171,7 +171,7 @@ For Slack this is trivial. Just click the message on the top of the screen and
 edit it. For IRC you'll need to 'op' yourself in order to change it:
 
 ```
-/msg ChanServ op #boltcms Bopp 
+/msg ChanServ op #boltcms YourNameHere 
 /topic Message-goes-here.
 ```
 
@@ -179,7 +179,7 @@ A good boilerplate for the message is this, but feel free to tweak it to
 circumstances:
 
 ```
-Welcome to the Bolt CMS community | http://bolt.cm/ | Latest news: Bolt 3.0.12
+Welcome to the Bolt CMS community | https://bolt.cm/ | Latest news: Bolt 3.0.12
 stable released | Next dev meeting Aug 16 2016 @ 17:30 UTC | 3.1 release
 scheduled for 22/08 — Testing welcome.
 ```
