@@ -5,6 +5,7 @@
   * [Bolt i18n proposal](https://github.com/bolt/bolt/wiki/bolt-i18n-proposal)
   * [Bolt i18n for twig template designers](https://github.com/bolt/bolt/wiki/i18n-for-twig-template-writers)
 * [Bolt Style Guide](https://github.com/bolt/bolt/wiki/style-guide)
+* [Roadmap](https://github.com/bolt/bolt/wiki/Bolt-3.x-Roadmap)
 * TODOs
   * [Tests] [Unit & Functional Split](https://github.com/bolt/bolt/wiki/%5BTODO%5D%5BTests%5D-Unit-&-Functional-Split)
   * [Tests] [Code Coverage](https://github.com/bolt/bolt/wiki/%5BTODO%5D%5BTests%5D-Code-Coverage)
