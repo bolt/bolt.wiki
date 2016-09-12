@@ -1,7 +1,7 @@
 Agenda
 ======
 
- * How to fix our install procedure for Frontend Developers?
+ * How to fix our install procedure for Frontend Developers? See [#5752](https://github.com/bolt/bolt/issues/5752)
 
 Actionable Items
 ================
