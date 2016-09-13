@@ -9,7 +9,8 @@ Agenda
 Actionable Items
 ================
 
- * 
+ * Release 3.1.2 — Approved
+ * @CarsonF to share Config work and collaborate with @rossriley
 
 Outcomes
 ========
