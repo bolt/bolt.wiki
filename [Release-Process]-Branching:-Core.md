@@ -86,3 +86,16 @@ Master branch should be now set to alpha0 of the next minor version number.
     const VERSION = '3.2.0 alpha 0';
 ```
 
+### Update changelog.md
+
+Add the new development version title
+
+```
+Bolt 3.2-dev
+-----------
+
+- 
+
+Bolt 3.1.0
+-----------
+```
