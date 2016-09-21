@@ -24,20 +24,9 @@ git push --set-upstream origin release/3.0
 git checkout master
 ```
 
-### Update `composer.json`
+## New release branch
 
-Start in the `master` branch.
-
-```
-git checkout master
-```
-
-#### Update branch alias 
-
-Update the branch alias for `dev-master` to match the constraint in core,
-i.e. `bolt/bolt`
-
-##### New release branch
+### Update `composer.json` branch alias 
 
 From:
 ```
@@ -57,7 +46,19 @@ To:
     }
 ```
 
-##### Master branch
+### Update Version.php
+
+Once the branch has been merged initially, the alpha number should be bumped. Usually this 
+will be from 0 to 1.
+
+```
+    const VERSION = '3.1.0 alpha 1';
+```
+
+
+## Master branch
+
+### Update `composer.json` branch alias 
 
 From:
 ```
@@ -76,3 +77,12 @@ From:
         }
     }
 ```
+
+### Update Version.php
+
+Master branch should be now set to alpha0 of the next minor version number.
+
+```
+    const VERSION = '3.2.0 alpha 0';
+```
+
