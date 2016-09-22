@@ -40,6 +40,7 @@ For details on scheduling, see the [Release Cycle Planning Guidelines](https://g
 * Dynamic Named Repeater Blocks (@rossriley)
 * Stack & file UIs remote filesystems compatibility (@CarsonF)
 * Migrate filesystem urls to use Symfony Assets instead of our ResourceManager (@CarsonF)
+* Log deprecations to Symfony Profiler (maybe PHPUnit too) (@CarsonF)
 
 ### Approved Features
 
