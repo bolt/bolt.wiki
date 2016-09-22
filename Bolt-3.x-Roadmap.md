@@ -38,6 +38,8 @@ For details on scheduling, see the [Release Cycle Planning Guidelines](https://g
 * Translations phase I (@GawainLynch)
 * JavaScript debug log (@rarila)
 * Dynamic Named Repeater Blocks (@rossriley)
+* Stack & file UIs remote filesystems compatibility (@CarsonF)
+* Migrate filesystem urls to use Symfony Assets instead of our ResourceManager (@CarsonF)
 
 ### Approved Features
 
