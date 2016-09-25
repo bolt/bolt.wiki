@@ -108,4 +108,4 @@ In the `dev.bolt.cm` directory, the following scripts need the new branch added:
  * `sami/sami-config-bolt-api-internal.php` 
 
 
-
+Also a local release branch tracking origin needs to be created in the `repository/` directory (clone of `bolt/bolt`)
