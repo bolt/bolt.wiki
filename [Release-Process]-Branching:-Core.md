@@ -99,3 +99,13 @@ Bolt 3.2-dev
 Bolt 3.1.0
 -----------
 ```
+
+Updating Bolt.cm
+================
+
+In the `dev.bolt.cm` directory, the following scripts need the new branch added:
+ * `sami/sami-config-bolt-api.php`
+ * `sami/sami-config-bolt-api-internal.php` 
+
+
+
