@@ -14,9 +14,8 @@ For details on scheduling, see the [Release Cycle Planning Guidelines](https://g
 
 ### Approved Features
 
-* Exception handling (@GawainLynch) **[in progress]**
-* Response caching with Symfony HTTP Proxy component (@GawainLynch) **[in progress]**
-* Refactor / Improvement of mapping, move to Mapping class rather than array (@rossriley) **[in progress]**
+* Exception handling (@GawainLynch)
+* Response caching with Symfony HTTP Proxy component (@GawainLynch)
 * Improve repeaters to allow custom fields and complex internal fields to work correctly (@rossriley) **[got into 3.1]**
 * Fixes to new content search (@rossriley)
 
@@ -34,17 +33,17 @@ For details on scheduling, see the [Release Cycle Planning Guidelines](https://g
 
 ### Proposed Features
 
-* Configuration loading (@GawainLynch)
 * Translations phase I (@GawainLynch)
 * JavaScript debug log (@rarila)
 * Dynamic Named Repeater Blocks (@rossriley)
-* Stack & file UIs remote filesystems compatibility (@CarsonF)
-* Migrate filesystem urls to use Symfony Assets instead of our ResourceManager (@CarsonF)
 * Log deprecations to Symfony Profiler (maybe PHPUnit too) (@CarsonF)
 
 ### Approved Features
 
-* 
+* Refactor / Improvement of mapping, move to Mapping class rather than array (@rossriley) **[in progress]**
+* Configuration loading (@GawainLynch)
+* Stack & file UIs remote filesystems compatibility (@CarsonF)
+* Migrate filesystem urls to use Symfony Assets instead of our ResourceManager (@CarsonF)
 
 ## Bolt 3.4
 
