@@ -10,7 +10,7 @@ Agenda
    * #5272 https://github.com/bolt/bolt/pull/5272
    * #5531 https://github.com/bolt/bolt/pull/5531
    * #5560 https://github.com/bolt/bolt/pull/5560
- * Removing backend from core, and making a separate project based on a defined API (@GawainLynch)
+ * Project UI-Beam (was Removing backend from core, and making a separate project based on a defined API) (@GawainLynch)
    * Proof of concept work:
      * https://github.com/bolt/bolt/compare/master...feature/new-backend
      * https://github.com/bolt/backend
