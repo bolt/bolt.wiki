@@ -13,6 +13,7 @@ Agenda
    * Older proof of concept work:
      * https://github.com/bolt/bolt/compare/master...feature/new-backend
      * https://github.com/bolt/backend
+ * Bolt 3.2 beta 1. This time i'd like it if people actually tested it. (@Bob)
 
 e.g.
  * Status on drop bear invasion (@YourGitHubID)
