@@ -16,6 +16,7 @@ Agenda
  * Bolt 3.2 beta 1. This time i'd like it if people actually tested it. (@Bob)
    * See also: [#5686](https://github.com/bolt/bolt/issues/5686) and [Milestone 3.1](https://github.com/bolt/bolt/milestone/20)
  * Certificates on *.bolt.cm (@Bob)
+ * Should we add a `Due for closing` tag to the Issue Tracker, to keep track of issues that we're going to close soon-ish, if there is no progress/feedback on them? 
 
 e.g.
  * Status on drop bear invasion (@YourGitHubID)
