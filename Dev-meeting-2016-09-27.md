@@ -1,7 +1,6 @@
 Agenda
 ======
 
-
  * Closing older inactive PRs (@GawainLynch)
    * #5257 https://github.com/bolt/bolt/pull/5257
    * #5272 https://github.com/bolt/bolt/pull/5272
@@ -27,7 +26,7 @@ e.g.
 Actionable Items
 ================
 
- * 
+ * Add "due for close" tag to tracker (@SahAssar)
 
 Outcomes
 ========
