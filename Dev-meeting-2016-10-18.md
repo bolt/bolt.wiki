@@ -2,7 +2,8 @@ Agenda
 ======
 
  * How to better communicate things like deprecation and replacements among the team, c.f. `{{ asset() }}` (@GawainLynch)
- * The road to 4.0 (@GawainLynch)
+ * Testing of 3.2 beta and release of 3.2 RC. (@bob)
+ * The road to 4.0 (@GawainLynch) 
    * Branch development/4.0 circa 3.5 or 3.6
    * Continue minor feature development in 3.x
    * Continue minor & patch release in 3.x as needed
