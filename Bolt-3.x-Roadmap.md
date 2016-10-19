@@ -8,7 +8,8 @@ For details on scheduling, see the [Release Cycle Planning Guidelines](https://g
 |----------|-------------------|-----------------------|
 | Feature  | n/a               | 20 September 2016     |
 | Bug Fix  | 21 September 2016 | 9 October 2016        |
-| Release  | 10 October 2016   | n/a                   |
+| Release  |~~10 October 2016~~| n/a                   |
+|          | 24 October 2016   | n/a                   |
 
 ### Proposed Features
 
@@ -27,9 +28,9 @@ For details on scheduling, see the [Release Cycle Planning Guidelines](https://g
 
 | Window   | Open (09:00 UTC)  | Close (midnight UTC)  |
 |----------|-------------------|-----------------------|
-| Feature  | n/a               | 31 October 2016       |
-| Bug Fix  | 1 November 2016   | 20 November 2016      |
-| Release  | 21 November 2016  | n/a                  |
+| Feature  | n/a               | 20 November 2016      |
+| Bug Fix  | 21 November 2016  | 11 December 2016      |
+| Release  | 12 December 2016  | n/a                   |
 
 ### Proposed Features
 
