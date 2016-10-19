@@ -33,10 +33,7 @@ For details on scheduling, see the [Release Cycle Planning Guidelines](https://g
 
 ### Proposed Features
 
-* Translations phase I (@GawainLynch)
-* JavaScript debug log (@rarila)
 * Dynamic Named Repeater Blocks (@rossriley)
-* Log deprecations to Symfony Profiler (maybe PHPUnit too) (@CarsonF)
 
 ### Approved Features
 
@@ -57,9 +54,28 @@ For details on scheduling, see the [Release Cycle Planning Guidelines](https://g
 
 ### Proposed Features
 
+* Introduce new relation/taxonomy definition syntax (@rossriley)
+* Translations phase I (@GawainLynch)
+* Log deprecations to Symfony Profiler (maybe PHPUnit too) (@CarsonF)
+
+### Approved Features
+
 * Replace `$app['storage']->getContent` with new storage engine version (@rossriley)
 * Replace legacy search with new storage engine version (@rossriley)
-* Introduce new relation/taxonomy definition syntax (@rossriley)
+* Configuration phase II (@GawainLynch & @CarsonF)
+
+## Bolt 3.5
+
+### Estimated Dates
+
+| Window   | Open (09:00 UTC)  | Close (midnight UTC)  |
+|----------|-------------------|-----------------------|
+| Feature  | n/a               |                       |
+| Bug Fix  |                   |                       |
+| Release  |                   | n/a                   |
+
+### Proposed Features
+
 * Backend UI refactor: Splitting 'structural' and 'visual' CSS, Updating to Bootstrap 4, allowing backend themes (@bobdenotter and others)
 
 ### Approved Features
