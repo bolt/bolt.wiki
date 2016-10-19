@@ -15,9 +15,8 @@ For details on scheduling, see the [Release Cycle Planning Guidelines](https://g
 
 ### Approved Features
 
-* Exception handling (@GawainLynch)
-* Response caching with Symfony HTTP Proxy component (@GawainLynch)
-* Improve repeaters to allow custom fields and complex internal fields to work correctly (@rossriley) **[got into 3.1]**
+* Exception handling (@GawainLynch) **[complete]**
+* Response caching with Symfony HTTP Proxy component (@GawainLynch) **[complete]**
 * Fixes to new content search (@rossriley)
 
 # Planning: 
@@ -126,4 +125,5 @@ For details on scheduling, see the [Release Cycle Planning Guidelines](https://g
 * Extend page UI refresh (@GawainLynch) **[complete]**
 * Extensions Composer options (@GawainLynch) **[complete]**
 * Nut command to enable, disable, and list details for a user (@GawainLynch) **[complete]**
+* Improve repeaters to allow custom fields and complex internal fields to work correctly (@rossriley) **[complete]**
 
