@@ -1,7 +1,7 @@
 Agenda
 ======
 
- *      
+ * Merging PRs … fear not (@GawainLynch)
 
 e.g.
  * Status on drop bear invasion (@YourGitHubID)
