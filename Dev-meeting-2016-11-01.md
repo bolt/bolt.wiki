@@ -14,7 +14,7 @@ Actionable Items
 Outcomes
 ========
 
- * 
+ * 3.2.0 Bumped to November 7th
 
 Log
 ===
