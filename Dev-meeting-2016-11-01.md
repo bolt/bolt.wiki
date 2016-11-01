@@ -80,10 +80,6 @@ Log
 19:49	gawainlynch	OK … things to raise on anyone's part?
 19:49	NicolasN_	quit
 19:50	phillipp	my updated article about bolt and pusher went online today https://blog.pusher.com/how-to-publish-new-content-in-realtime-with-bolt-and-pusher/
-···
- 
-How to Publish New Content in Real-Time with Bolt CMS
-Learn how to publish posts in real-time with Bolt and Pusher from a core member of the Bolt team
 19:51	phillipp	i hope it gets us a few new users
 19:51	gawainlynch	rossriley: Added a calendar invite … time was somewhat random … but put it in for us nonetheless
 19:51	+rossriley	we mentioned some tutorials / walk throughs of how to setup an app in an extensible way
