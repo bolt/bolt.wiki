@@ -1,7 +1,7 @@
 Agenda
 ======
 
- * 
+ * Bumping 3.2.0 until 7 November (@GawainLynch c/o @bobdenotter)
 
 e.g.
  * Status on drop bear invasion (@YourGitHubID)
