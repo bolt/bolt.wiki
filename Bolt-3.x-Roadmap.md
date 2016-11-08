@@ -6,9 +6,9 @@ For details on scheduling, see the [Release Cycle Planning Guidelines](https://g
 
 | Window   | Open (09:00 UTC)  | Close (midnight UTC)  |
 |----------|-------------------|-----------------------|
-| Feature  | n/a               | 20 November 2016      |
-| Bug Fix  | 21 November 2016  | 11 December 2016      |
-| Release  | 12 December 2016  | n/a                   |
+| Feature  | n/a               | 11 December 2016      |
+| Bug Fix  | 12 December 2016  | 15 January 2017       |
+| Release  | 16 January 2016   | n/a                   |
 
 ### Proposed Features
 
