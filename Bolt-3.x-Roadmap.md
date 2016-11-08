@@ -1,26 +1,5 @@
 For details on scheduling, see the [Release Cycle Planning Guidelines](https://github.com/bolt/bolt/wiki/%5BRelease-Process%5D-Release-Cycle-Planning-Guidelines)
 
-## Bolt 3.2
-
-### Estimated Dates
-
-| Window   | Open (09:00 UTC)  | Close (midnight UTC)  |
-|----------|-------------------|-----------------------|
-| Feature  | n/a               | 20 September 2016     |
-| Bug Fix  | 21 September 2016 | 9 October 2016        |
-| Release  |~~10 October 2016~~| n/a                   |
-|          | 24 October 2016   | n/a                   |
-
-### Proposed Features
-
-### Approved Features
-
-* Exception handling (@GawainLynch) **[complete]**
-* Response caching with Symfony HTTP Proxy component (@GawainLynch) **[complete]**
-* Fixes to new content search (@rossriley)
-
-# Planning: 
-
 ## Bolt 3.3
 
 ### Estimated Dates
@@ -41,6 +20,8 @@ For details on scheduling, see the [Release Cycle Planning Guidelines](https://g
 * Configuration loading (@GawainLynch)
 * Stack & file UIs remote filesystems compatibility (@CarsonF)
 * Migrate filesystem urls to use Symfony Assets instead of our ResourceManager (@CarsonF)
+
+# Future releases
 
 ## Bolt 3.4
 
@@ -127,3 +108,21 @@ For details on scheduling, see the [Release Cycle Planning Guidelines](https://g
 * Nut command to enable, disable, and list details for a user (@GawainLynch) **[complete]**
 * Improve repeaters to allow custom fields and complex internal fields to work correctly (@rossriley) **[complete]**
 
+## Bolt 3.2
+
+### Estimated Dates
+
+| Window   | Open (09:00 UTC)  | Close (midnight UTC)  |
+|----------|-------------------|-----------------------|
+| Feature  | n/a               | 20 September 2016     |
+| Bug Fix  | 21 September 2016 | 9 October 2016        |
+| Release  |~~10 October 2016~~| n/a                   |
+|          | 7 november 2016   | n/a                   |
+
+### Proposed Features
+
+### Approved Features
+
+* Exception handling (@GawainLynch) **[complete]**
+* Response caching with Symfony HTTP Proxy component (@GawainLynch) **[complete]**
+* Fixes to new content search (@rossriley)
