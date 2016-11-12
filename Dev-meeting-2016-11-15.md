@@ -1,7 +1,7 @@
 Agenda
 ======
 
- * 
+ * Thumbnail aliases in back end, better approach (@GawainLynch)
 
 e.g.
  * Status on drop bear invasion (@YourGitHubID)
