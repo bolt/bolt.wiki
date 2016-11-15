@@ -7,6 +7,7 @@ Agenda
    * Concern: `master` would become "unknown" on remote, and anyone with write access could accidentally recreate it
  * Local file system handling (@GawainLynch)
  * Local Extension Replacement Plan #5964 (@GawainLynch)
+ * Diagram for the Boot-request-thingamajig-response cycle (@Bob)
 
 e.g.
  * Status on drop bear invasion (@YourGitHubID)
