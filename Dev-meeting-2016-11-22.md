@@ -26,10 +26,7 @@ Log
 19:30	+gawainlynch	ping carsonfull gawainlynch Bopp rossriley rixbeck SahAssar slick0
 19:30	+SahAssar	pong
 19:30	Bopp	pong
-19:30	@ChanServ	mode +vvv gawainlynch
-19:30	rarilaDroid	join
 19:31	+Bopp	hey rarilaDroid
-19:31	@ChanServ	mode +vvvv gawainlynch
 19:31	+rarilaDroid	Pong
 19:31	+gawainlynch	Nice timing
 19:31	+rarilaDroid	is now known as dinnerRarila
@@ -65,7 +62,6 @@ Log
 19:38	+rossriley	I thought the string approach initially, but it does remove the ability to do any searches including a s;ash
 19:38	+rossriley	slash
 19:38	+rossriley	so a trade off for simplicity
-19:38	doom99	join
 19:38	+rixbeck	*hey, guys
 19:38	+Bopp	Hey rixbeck
 19:38	+rossriley	hey rixbeck
@@ -76,15 +72,11 @@ Log
 19:39	+rossriley	I’ll RFC it and have a think about a workaround
 19:39	+rossriley	we could indeed yes
 19:39	+SahAssar	Bopp: I agree, but it also feels less extendible for the future, and I assume that this will be used by people a step up from novice
-19:40	doom99	hi - having an issue getting published entries to show on front page. entry does not show in 'overview' but does in 'last modified entries' side panel. What should I be looking for?
 19:40	+SahAssar	Not "advanced", but a step up
 19:40	+Bopp	I do recall that allowing the twig lexer to read _either_ a string _or_ an array was a bit of a minefield though.
-19:40	+gawainlynch	doom99: Can you hang back for a bit, we're having the weekly dev meeting right now
 19:41	+Bopp	but, that may be remedied by either twig updates in the meantime, or by reading the docs.. :-)
-19:41	+Bopp	doom99: Check that it's set to "published"
 19:41	+rarilaDroid	Bopp: reading the docs… uhhh ;-)
 19:42	+rossriley	I guess I’ll have to take that bullet
-19:42	doom99	part
 19:42	+gawainlynch	Next one from rossriley then
 19:42	+gawainlynch	Breaking up the workload for Config refactor. We need a base abstract class for all configs, a rewrite of $app['config']->get() to use the new config classes (@rossriley)
 19:43	+gawainlynch	rossriley: I am presuming like above it's a call to figure out best approach?
