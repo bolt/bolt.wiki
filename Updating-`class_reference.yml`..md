@@ -11,7 +11,7 @@ To update the `class_reference.yml` file, do the following:
 
 Contents of `class_reference.yml`:
 
-```
+```php
 <?php
 
 // Note: before use, make sure you've run `php dump.php` first, to generate an
