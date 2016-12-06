@@ -1,7 +1,7 @@
 Agenda
 ======
 
- * How to make the "starter kit" work.
+ * How to make the "starter kit" work. (@Bob)
 
 e.g.
  * Status on drop bear invasion (@YourGitHubID)
