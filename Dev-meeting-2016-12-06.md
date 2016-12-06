@@ -11,12 +11,13 @@ e.g.
 Actionable Items
 ================
 
- * 
+ * Delay beta as we agree the we don't agree with what we agreed with, well some do, some don't
 
 Outcomes
 ========
 
- * 
+ * LE's inbound this week
+ * Bob has starter-kit under control
 
 Log
 ===
