@@ -9,7 +9,7 @@ To update the `class_reference.yml` file, do the following:
 
 --- 
 
-Contents of `class_reference.yml`:
+Contents of `dump_classreference.php`:
 
 ```php
 <?php
