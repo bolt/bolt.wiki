@@ -12,12 +12,13 @@ e.g.
 Actionable Items
 ================
 
- * 
+ * Local extension porting guide (@SahAssar & @rossriley)
 
 Outcomes
 ========
 
- * Green light on 3.3 beta 
+ * Green light on 3.3 beta
+ * `$base-2017 === 'on hold'` 
 
 Log
 ===
