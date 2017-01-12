@@ -14,3 +14,4 @@ A](http://leftontheweb.com/blog/2015/10/23/Creating_a_Bolt_theme_from_a_template
  - [Migrating Bolt CMS from SQLite to MySQL (MariaDB)](https://www.symfony.fi/entry/migrating-bolt-cms-from-sqlite-to-mysql-mariadb)- By Jani Tarvainen
  - [Bolt CMS is WordPress done right(er)](https://www.symfony.fi/entry/bolt-is-wordpress-done-right-er) - By Jani Tarvainen
  - [Learn Symfony and modern PHP with Bolt 3.0 - a Silex powered CMS](https://www.symfony.fi/entry/learn-symfony-and-modern-php-with-bolt-3-0-a-silex-powered-cms) - By Jani Tarvainen
+ - [Building a conference registration app step-by-step using Bolt CMS](https://dev.to/martin_betz/bolt-cms-conference-registration-app-step-by-step) - By Martin Betz
