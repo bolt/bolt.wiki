@@ -2,8 +2,7 @@ This page contains some interesting links to interesting articles or tutorials o
 
 Wish to add something? Let us know! 
 
- - [Creating a Bolt theme from a template
-A](http://leftontheweb.com/blog/2015/10/23/Creating_a_Bolt_theme_from_a_template/) - By Stefan Koompanschap.
+ - [Creating a Bolt theme from a template](http://leftontheweb.com/blog/2015/10/23/Creating_a_Bolt_theme_from_a_template/) - By Stefan Koompanschap.
  - [Dealing With Themes And Layouts With Twig](http://hugogiraudel.com/2013/11/12/themes-layouts-twig/) - By Hugo Giraudel
  - [Extending Twig Templates: Inheritance, Filters, and Functions](http://www.sitepoint.com/extending-twig-templates-inheritance-filters-and-functions/)
  - [Using BoltCMS to Build a Small Business Website](http://www.sitepoint.com/using-boltcms-build-small-business-website/) - By Nick Salloum
