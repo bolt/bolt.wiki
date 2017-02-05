@@ -1,7 +1,8 @@
 Agenda
 ======
 
- * 
+ * Installer progress (@GawainLynch)
+ * Beta progress (@GawainLynch)
 
 e.g.
  * Status on drop bear invasion (@YourGitHubID)
