@@ -46,9 +46,10 @@ For details on scheduling, see the [Release Cycle Planning Guidelines](https://g
 * Replace `$app['storage']->getContent` with new storage engine version (@rossriley)
 * Replace legacy search with new storage engine version (@rossriley)
 * Configuration phase II (@GawainLynch & @CarsonF)
-* Base-2017 theme (@Bob)
+* New Base-2017 theme (@Bob)
 * Create users via invitation Feature request (#4555/ @Gawainlynch)
 * Re-ordering records in the backend via Drag'n'Drop (@Sahassar)
+* Allow for Contenttypes with only one record (Singletons) (@Sahassar)
 
 ## Bolt 3.5
 
