@@ -7,8 +7,8 @@ For details on scheduling, see the [Release Cycle Planning Guidelines](https://g
 | Window   | Open (09:00 UTC)  | Close (midnight UTC)  |
 |----------|-------------------|-----------------------|
 | Feature  | n/a               | 11 December 2016      |
-| Bug Fix  | 12 December 2016  | 15 January 2017       |
-| Release  | 16 January 2016   | n/a                   |
+| Bug Fix  | 12 December 2016  | February 2017         |
+| Release  | February 2016     | n/a                   |
 
 ### Proposed Features
 
@@ -47,6 +47,8 @@ For details on scheduling, see the [Release Cycle Planning Guidelines](https://g
 * Replace legacy search with new storage engine version (@rossriley)
 * Configuration phase II (@GawainLynch & @CarsonF)
 * Base-2017 theme (@Bob)
+* Create users via invitation Feature request (#4555/ @Gawainlynch)
+* Re-ordering records in the backend via Drag'n'Drop (@Sahassar)
 
 ## Bolt 3.5
 
