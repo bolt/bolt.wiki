@@ -12,7 +12,7 @@ For details on scheduling, see the [Release Cycle Planning Guidelines](https://g
 
 ### Proposed Features
 
-* Dynamic Named Repeater Blocks (@rossriley)
+- 
 
 ### Approved Features
 
@@ -21,7 +21,6 @@ For details on scheduling, see the [Release Cycle Planning Guidelines](https://g
 * Stack & file UIs remote filesystems compatibility (@CarsonF)
 * Migrate filesystem urls to use Symfony Assets instead of our ResourceManager (@CarsonF)
 * Fixes to new content search (@rossriley)
-* Base-2017 theme (@Bob)
 
 # Future releases
 
@@ -43,9 +42,11 @@ For details on scheduling, see the [Release Cycle Planning Guidelines](https://g
 
 ### Approved Features
 
+* Dynamic Named Repeater Blocks (@rossriley)
 * Replace `$app['storage']->getContent` with new storage engine version (@rossriley)
 * Replace legacy search with new storage engine version (@rossriley)
 * Configuration phase II (@GawainLynch & @CarsonF)
+* Base-2017 theme (@Bob)
 
 ## Bolt 3.5
 
