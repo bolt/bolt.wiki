@@ -8,7 +8,7 @@ For details on scheduling, see the [Release Cycle Planning Guidelines](https://g
 |----------|-------------------|-----------------------|
 | Feature  | n/a               | 11 December 2016      |
 | Bug Fix  | 12 December 2016  | February 2017         |
-| Release  | February 2016     | n/a                   |
+| Release  | February 2017     | n/a                   |
 
 ### Proposed Features
 
