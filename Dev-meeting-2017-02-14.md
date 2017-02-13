@@ -2,6 +2,7 @@ Agenda
 ======
 
  * Beta progress
+ * Feature flags to enable experimental features (@rossriley)
  
 
 e.g.
