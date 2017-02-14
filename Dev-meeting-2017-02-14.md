@@ -16,7 +16,7 @@ Actionable Items
 Outcomes
 ========
 
- * 
+ * Skipped dev meeting, all points moved to next week.
 
 Log
 ===
