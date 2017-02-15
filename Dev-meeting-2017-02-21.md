@@ -3,6 +3,7 @@ Agenda
 
  * Beta progress
  * Feature flags to enable experimental features (@rossriley)
+ * Moving weekly meetings to #development on Slack (@GawainLynch)
  
 
 e.g.
