@@ -17,7 +17,7 @@ Actionable Items
 Outcomes
 ========
 
- * 
+ * Dev meetings moved to Slack
 
 Log
 ===
