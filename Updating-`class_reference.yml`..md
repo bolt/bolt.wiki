@@ -2,7 +2,9 @@ To update the `class_reference.yml` file, do the following:
 
  - Make a checkout of the version you'd like to update the `class_reference.yml` file for
  - Make sure it doesn't have any extensions installed. 
- - Update `pimple.json`, as described [here](https://github.com/bolt/bolt/wiki/Developing-Bolt-in-PHPStorm).
+ - Update `pimple.json`:
+   - Bolt 3.2 or earlier [see the IDE Tools](https://docs.bolt.cm/3.2/core-development/ide-tools) section in the docs
+   - Bolt 3.3 or later run `php ./app/nut pimple:dump`
  - Run `dump_classreference.php`
  - Overwrite the `class_reference.yml` file in the appropriate folder, like `var/versions/3.2/class_reference.yml`.
 
