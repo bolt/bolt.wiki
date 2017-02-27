@@ -63,7 +63,7 @@ For details on scheduling, see the [Release Cycle Planning Guidelines](https://g
 
 ### Proposed Features
 
-* Backend UI refactor: Splitting 'structural' and 'visual' CSS, Updating to Bootstrap 4, allowing backend themes (@bobdenotter and others)
+* Backend UI refactor: Splitting 'structural' and 'visual' CSS, Updating to Bootstrap 4, allowing backend themes (@bobdenotter and others) See: https://github.com/bolt/bolt/issues/6229
 
 ### Approved Features
 
