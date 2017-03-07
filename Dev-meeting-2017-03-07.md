@@ -1,7 +1,7 @@
 Agenda
 ======
 
- * 3.3 Public Beta progress (@BobdenOtter)
+ * 3.3 Public Beta progress [@see](https://github.com/bolt/bolt/issues/6001) (@BobdenOtter) 
  * Live editor modals (#6192) — reject or move to v4 (@GawainLynch)
    * lot of functionality requires new layer
    * no sponsor and last update 11 January
