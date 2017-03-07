@@ -9,7 +9,7 @@ Agenda
      * Last agreement was to remove LE unless a new product owner stepped up, nobody has
      * LE still needs a lot of work
      * At the very least regular communication via a team sponsor should happen if we carry this forward
- * Approval process for organization extensions (@CarsonF)
+ * ~~Approval process for organization extensions (@CarsonF)~~ — Move to next week due to Gawain's absence 
 
 e.g.
  * Status on drop bear invasion (@YourGitHubID)
