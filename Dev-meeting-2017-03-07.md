@@ -424,9 +424,9 @@ Like `general/deprecated_code/frontend_template_view` or something
 Sure that works
 
 [8:09]  
- ```general/compatability_modes/frontend_twig_globals
+general/compatability_modes/frontend_twig_globals
 general/compatability_modes/frontend_template_view
-```
+
 
 [8:09]  
 @here That work for everyone?
