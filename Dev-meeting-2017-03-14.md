@@ -6,6 +6,7 @@ Agenda
    * #6437 - Investigate impact more, before deciding on way forward. (Action @Bob)
  * Live editor modals (#6192) — reject or move to v4 (@GawainLynch)
  * Approval process for organisation extensions (@CarsonF & @GawainLynch)
+ * Twig 2 — Revisit "yes/no" (previously "yes) (@GawainLynch)
 
 e.g.
  * Status on drop bear invasion (@YourGitHubID)
