@@ -6,7 +6,8 @@ Agenda
    * #6437 - Investigate impact more, before deciding on way forward. (Action: @BobdenOtter)
  * Live editor modals (#6192) — reject or move to v4 (@GawainLynch)
  * Approval process for organisation extensions (@CarsonF & @GawainLynch)
- * Twig 2 — Revisit "yes/no" (previously "yes) (@GawainLynch)
+ * Twig 2 — Revisit "yes/no" (previously "yes") (@GawainLynch)
+ * Consistent way to get 'parsed' field data from Records and Repeaters (see #6472, #6473, #6474) (@Bob)
 
 e.g.
  * Status on drop bear invasion (@YourGitHubID)
