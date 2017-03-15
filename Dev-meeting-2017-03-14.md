@@ -345,7 +345,7 @@ bob Looks nice, but overkill
 
 [19:59]  
 carson
-```twig_sandbox_security_policy: # nicer name plz?
+twig_sandbox_security_policy: # nicer name plz?
     # Twig functions
     functions:
         - passwordform
@@ -362,7 +362,6 @@ carson
             - has
     # PHP properties
     properties:
-```
 
 [19:59]  
 bob I'm for doing what we discussed, and if this is turns out to be a complicated thing for users, we'll improve in 3.4 or 3.5.
