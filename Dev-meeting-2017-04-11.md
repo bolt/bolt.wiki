@@ -26,10 +26,8 @@ ping @bob @carson @ross @sahassar @jkazimir
 bob [7:28 PM] 
 Yo!!
 
-[7:29] 
 You're _WAY_ too early!
 
-[7:29] 
 :wink:
 
 gawainlynch [7:29 PM] 
@@ -93,7 +91,6 @@ I’ll get TemplateView up today or tomorrow. Just finishing up a dependency
 bob [7:35 PM] 
 Hey Carson,
 
-[7:35] 
 And the last one on that list: #6504
 
 boltissueball [7:35 PM] 
@@ -102,13 +99,11 @@ boltissueball [7:35 PM]
 bob [7:36 PM] 
 I don't want to keep more on your plate than necessary, and i'd still be happy to revert to the previous working-but-less-savvy solution, to get it in.
 
-[7:36] 
 (being: Not inserting HTML, but trhowing an exception.. Just not a _specific_ exception)
 
 carson [7:37 PM] 
 Yeah I would be fine with that for now
 
-[7:38] 
 Feel free to rebase my commit out of that branch I still have a local copy
 
 bob [7:38 PM] 
@@ -123,7 +118,6 @@ Yes please. :slightly_smiling_face:
 carson [7:39 PM] 
 You can just remove the entire catch block
 
-[7:41] 
 I’m looking at 6557 right now
 
 
@@ -152,7 +146,6 @@ Yup
 carson [7:46 PM] 
 This is very much in scope of the PR
 
-[7:47] 
 You’re going to have double exception messages in the log with how it currently is
 
 bob [7:48 PM] 
@@ -179,10 +172,8 @@ Can you revert the quote changes in SecurityPolicy file as well?
 bob [7:51 PM] 
 No!
 
-[7:52] 
 They look better with single quotes.
 
-[7:52] 
 It's the small things that matter.
 
 gawainlynch [7:53 PM] 
@@ -191,7 +182,6 @@ Singles are grammatically correct too, FWIW
 carson [7:53 PM] 
 Ok I’m not going to fight that. I’ll keep that in mind when I’m coding so I can be consistent
 
-[7:54] 
 Can the commit message be updated to reflect what’s actually being changed?
 
 bob [7:54 PM] 
@@ -236,13 +226,10 @@ gawainlynch [8:02 PM]
 bob [8:02 PM] 
 I hopefully have a full set of wireframes by next week.
 
-[8:02] 
 .. for discussion.
 
-[8:02] 
 .. if needed.
 
-[8:02] 
 #meeting
 
 boltissueball [8:02 PM] 
