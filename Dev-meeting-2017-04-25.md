@@ -348,9 +348,8 @@ bob I think it can be much less lines, but there will be _a_ .bolt.yml for the f
 
 [19:40] 
 carson Yeah you only need
-```paths:
+paths:
     web: .
-```
 
 [19:40] 
 bob That, plus one other line.
