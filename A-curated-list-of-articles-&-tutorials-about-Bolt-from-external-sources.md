@@ -15,3 +15,4 @@ Wish to add something? Let us know!
  - [Learn Symfony and modern PHP with Bolt 3.0 - a Silex powered CMS](https://www.symfony.fi/entry/learn-symfony-and-modern-php-with-bolt-3-0-a-silex-powered-cms) - By Jani Tarvainen
  - [Building a conference registration app step-by-step using Bolt CMS](https://dev.to/martin_betz/bolt-cms-conference-registration-app-step-by-step) - By Martin Betz
  - [How to add a carousel to your Bolt CMS homepage](https://dev.to/martin_betz/how-to-add-a-carousel-to-your-bolt-cms-homepage) - By Martin Betz
+ - [Getting stuck upgrading Bolt and what to do about it.](https://drwho.virtadpt.net/entries/getting-stuck-upgrading-bolt-and-what-to-do-about-it) - By The Doctor
