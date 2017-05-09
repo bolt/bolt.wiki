@@ -2,7 +2,7 @@ This page contains some interesting links to interesting articles or tutorials o
 
 Wish to add something? Let us know! 
 
- - [Creating a Bolt theme from a template](http://leftontheweb.com/blog/2015/10/23/Creating_a_Bolt_theme_from_a_template/) - By Stefan Koompanschap.
+ - [Creating a Bolt theme from a template](http://leftontheweb.com/blog/2015/10/23/Creating_a_Bolt_theme_from_a_template/) - By Stefan Koopmanschap.
  - [Dealing With Themes And Layouts With Twig](http://hugogiraudel.com/2013/11/12/themes-layouts-twig/) - By Hugo Giraudel
  - [Extending Twig Templates: Inheritance, Filters, and Functions](http://www.sitepoint.com/extending-twig-templates-inheritance-filters-and-functions/)
  - [Using BoltCMS to Build a Small Business Website](http://www.sitepoint.com/using-boltcms-build-small-business-website/) - By Nick Salloum
@@ -15,4 +15,4 @@ Wish to add something? Let us know!
  - [Learn Symfony and modern PHP with Bolt 3.0 - a Silex powered CMS](https://www.symfony.fi/entry/learn-symfony-and-modern-php-with-bolt-3-0-a-silex-powered-cms) - By Jani Tarvainen
  - [Building a conference registration app step-by-step using Bolt CMS](https://dev.to/martin_betz/bolt-cms-conference-registration-app-step-by-step) - By Martin Betz
  - [How to add a carousel to your Bolt CMS homepage](https://dev.to/martin_betz/how-to-add-a-carousel-to-your-bolt-cms-homepage) - By Martin Betz
- - [Getting stuck upgrading Bolt and what to do about it.](https://drwho.virtadpt.net/entries/getting-stuck-upgrading-bolt-and-what-to-do-about-it) - By The Doctor
+ - [Getting stuck upgrading Bolt and what to do about it](https://drwho.virtadpt.net/entries/getting-stuck-upgrading-bolt-and-what-to-do-about-it) - By The Doctor
