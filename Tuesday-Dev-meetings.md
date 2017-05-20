@@ -4,10 +4,11 @@ The meetings are public, and you're free to attend. But please stay on subject, 
 
 ## Next dev meeting
 
-* [Dev meeting 2017-05-16](https://github.com/bolt/bolt/wiki/Dev-meeting-2017-05-16)
+* [Dev meeting 2017-05-23](https://github.com/bolt/bolt/wiki/Dev-meeting-2017-05-23)
 
 ## Past dev meetings minutes
 
+* [Dev meeting 2017-05-16](https://github.com/bolt/bolt/wiki/Dev-meeting-2017-05-16)
 * [Dev meeting 2017-05-09](https://github.com/bolt/bolt/wiki/Dev-meeting-2017-05-09)
 * [Dev meeting 2017-05-02](https://github.com/bolt/bolt/wiki/Dev-meeting-2017-05-02)
 * [Dev meeting 2017-04-25](https://github.com/bolt/bolt/wiki/Dev-meeting-2017-04-25)
