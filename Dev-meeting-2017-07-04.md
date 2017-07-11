@@ -3,7 +3,7 @@ Agenda
 
  * 3.3 beta/release progress [see tracker #6001](https://github.com/bolt/bolt/issues/6001) (@Bob)
  * [RFC] Twig relationship/taxonomy/contentype functions & filters [#6774](https://github.com/bolt/bolt/pull/6774)
- * Proposal: Permanently ban all self-merges that do not have a approve review from another member of the team (@SahAssar)
+ * Proposal: Require PR's to get approved/commented by other team members before merge (Exceptions can be made for small readme/changelog/typo fixes or urgent PR's when no one was around to approve/comment) (@SahAssar)
  * Removing `{{ fields() }}` in v4
    - [#6780](https://github.com/bolt/bolt/pull/6780)
    - [#6781](https://github.com/bolt/bolt/pull/6781)
