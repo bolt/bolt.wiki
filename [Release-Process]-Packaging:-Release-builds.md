@@ -22,7 +22,11 @@ Update Changelog.md
 Changelog.md should be updated to reflect the latest changes. This can be done
 periodically, as we go along, or all in one go, before release.
 
+When putting together the changelog, we link to the relevant PR. You can do this with the following regex:
+
 `#(\d+)` => `[#\1](https://github.com/bolt/bolt/pull/\1)`
+
+All lines should have a prefix like `Added:`, `Fixed:`, `Changed:`, `Deprecation:` or `Tests:`, and should be in alphabetical order. 
 
 Before you tag a release, make sure you've changed the line right below the
 version number from 'Not yet released' to 'Released 201X-XX-XX. Notable
@@ -69,49 +73,32 @@ is 3.1.2, at the time of this writing.
 Packaging the distribution
 --------------------------
 
-Edit `package.sh` to edit the line at the top that determines the actual
-filename of the packaged `.zip` and `.tgz` files that will be generated.
-
-```
-VERSION="3.1.0"
-
-or 
-
-VERSION="3.2.0-beta3"
-
-```
-
 The next step is to run the packaging script, passing in the version you'd want
-to package, in the form of a Composer version constraint:
+to package. See these examples to pack the latest 3.2.x stable tag or the latest 3.3 beta tag:
 
 ```
-sh package.sh 3.0.x
+sh package.sh 3.2
 
 or 
 
-sh package.sh ^3.1
-
-or
-
-sh package.sh ^3.2@beta
+sh package.sh -s beta 3.3
 ```
 
 After running the script, which might take a minute or two, you'll have the
-packaged files in the folder `.files/`.
-
-If you're packaging a _stable_ version, you'll need to manually copy the
-`.tar.gz` and `.zip` with the version numbers to `bolt-latest.tar.gz` and
-`bolt-latest.zip` respectively. Doing this will allow people to copy/paste the
-snippet from [docs.bolt.cm][docs] to easily install Bolt.
+packaged files in the folder `files/`.
 
 Upload the files to bolt.cm/distribution
 ----------------------------------------
 
-You can upload the files to bolt.cm, using scp: 
+You can upload the files to bolt.cm, using the provided script: 
 
 ```
-scp files/* bolt@bolt.cm:/home/bolt/sites/bolt.cm/distribution/
+sh publish.sh
 ```
+
+This will upload the latest build from `files/` to https://bolt.cm/distribution. 
+If you've packaged a _stable_ release, it will automatically link them to 
+`bolt-latest.tgz` (and `.zip`, as well the 'flat' files.
 
 This assumes - of course - bolt.cm has your SSH key. If it doesn't, one of the
 core members will get you set up.
