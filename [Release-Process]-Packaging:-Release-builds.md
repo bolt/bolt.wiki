@@ -130,19 +130,13 @@ The easiest way to do this, is to duplicate one of the news items present in
 Bolt. The login is at https://bolt.cm/backend. If you don't yet have access,
 ask one of the other core team members.
 
-Regardless of whether or not we post a news item about it, we do need to update
-the 'latest version' in two locations:
-
-  - https://bolt.cm/backend/editcontent/blocks/10
-  - https://bolt.cm/backend/editcontent/pages/2
-
-Both of those should mention the latest version we've just released. 
+Regardless of whether or not we post a news item about it, the "latest version" on the site is updated automatically. This is done by the 'publish' process.
 
 Update Twitter and the backend newsfeed
 ---------------------------------------
 
 Update the twitter feed @boltcm to announce the new release there. If you
-don't have access: ask either Bob, Gawain or Phillip.
+don't have access: ask either Bob or Gawain.
 
 We should also update the newsfeed that's shown in Bolt's backend. To do this,
 create a new post in https://news.bolt.cm/pilex. As with the regular news postings,
