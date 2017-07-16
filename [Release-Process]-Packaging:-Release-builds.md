@@ -58,10 +58,12 @@ If it's a beta release, be sure to check the 'This is a pre-release'-button.
 Setting up the packaging script
 -------------------------------
 
+The packaging script has its own repo on Github: https://github.com/bolt/bolt-distribution
+
 Run: 
 
 ```
-https://github.com/bolt/bolt-distribution.git
+git clone https://github.com/bolt/bolt-distribution.git
 cd bolt-distribution
 ```
 
