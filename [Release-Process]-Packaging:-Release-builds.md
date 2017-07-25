@@ -22,6 +22,13 @@ Update Changelog.md
 Changelog.md should be updated to reflect the latest changes. This can be done
 periodically, as we go along, or all in one go, before release.
 
+To find out the changes by merge between two versions, check git log. e.g. to
+list the merge commits between Bolt 3.3.3 and 3.3.4 simply run:
+
+```
+git log --merges --oneline v3.3.3..v3.3.4
+```
+
 When putting together the changelog, we link to the relevant PR. You can do this
 with the following regex:
 
