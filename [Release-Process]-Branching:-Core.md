@@ -105,3 +105,5 @@ Updating Bolt.cm
 
 In the `docs.bolt.cm/api-docs-generator/app/config/config.yml` file, the new branch(es) added.
 
+In the `docs.bolt.cm/production/app/config/config.yml` file, the new stable version set.
+
