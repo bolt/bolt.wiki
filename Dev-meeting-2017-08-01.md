@@ -2,6 +2,7 @@ Agenda
 ======
 
  * 3.4.0 beta (@Bob)
+ * Tentative date for 3.2 EoL August 24 (@GawainLynch)
 
 
 e.g.
