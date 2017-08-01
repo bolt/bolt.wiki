@@ -578,12 +578,13 @@ Yeah I mean it gets pretty hairy pretty quick. I say we either pass directly tho
 But I guess we won’t always know at that point if we need to change something
 
 gawainlynch [8:26 PM] 
-```services:
-    dbal:
-        db.options: ~
-    swiftmailer:
-        something: ~
-```
+
+    services:
+        dbal:
+            db.options: ~
+        swiftmailer:
+            something: ~
+
 … gets hairy … what Carson said
 
 carson [8:26 PM] 
@@ -615,11 +616,12 @@ Yes!
 
 ross [8:28 PM] 
 just i'd prefer:
-```database:
-    db1:
-        username: joe
-        password: bloggs
-```
+
+    database:
+        db1:
+            username: joe
+            password: bloggs
+
 
 [8:28] 
 etc
