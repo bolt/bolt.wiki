@@ -6,6 +6,7 @@ Agenda
    * rough time schedule
    * So, what ever shall we do for Bolt 4.0, now that Silex is officially confirmed dead?
  * Opinions on _"The magic image doesn't work anymore."_ [#7194](https://github.com/bolt/bolt/issues/7194), please? (@bob)
+ * Would you look at that neat and tidy Issues list!! 👍 (@bob)
 
 
 
