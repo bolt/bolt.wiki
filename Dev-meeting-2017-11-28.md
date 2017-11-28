@@ -1,7 +1,7 @@
 Agenda
 ======
 
- * Bolt 3.5 (@bob)
+ * Bolt 3.5: https://github.com/bolt/bolt/issues/7220 (@bob)
  * Ash said: "Can we make `AbstractExtension::$name` and `AbstractionExtensions::$vendor` protected instead of private?" (@ross)
 
 
